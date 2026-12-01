@@ -756,6 +756,7 @@ public class Startup
 		services.AddScoped<IPluginTrustRecordRepository, PluginTrustRecordRepository>();
 		services.AddScoped<IPluginTrustBaseline, PluginTrustBaseline>();
 		services.AddHostedService<PluginTrustBaselineBackgroundService>();
+		// Allow HTTPS redirects so GitHub Releases download URLs (302 -> objects.githubusercontent.com) work.
 		services.AddHttpClient(PluginArtifactAcquirer.HttpClientName,
 				client =>
 				{
@@ -763,7 +764,7 @@ public class Startup
 			.ConfigurePrimaryHttpMessageHandler(() => new HttpClientHandler
 			{
 				UseProxy = false,
-				AllowAutoRedirect = false
+				AllowAutoRedirect = true
 			});
 
 		// Extension store (issue #517): default to the DeckLink Store Registry fork with multi-anchor
@@ -779,7 +780,7 @@ public class Startup
 			.ConfigurePrimaryHttpMessageHandler(() => new HttpClientHandler
 			{
 				UseProxy = false,
-				AllowAutoRedirect = false
+				AllowAutoRedirect = true
 			});
 		services.AddHttpClient("store-artifact",
 				client =>
@@ -788,7 +789,7 @@ public class Startup
 			.ConfigurePrimaryHttpMessageHandler(() => new HttpClientHandler
 			{
 				UseProxy = false,
-				AllowAutoRedirect = false
+				AllowAutoRedirect = true
 			});
 		services.AddSingleton<IStoreCatalog, StoreCatalog>();
 		services.AddSingleton<IStoreCatalogQueryService, StoreCatalogQueryService>();
