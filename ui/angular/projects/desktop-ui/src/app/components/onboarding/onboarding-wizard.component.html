@@ -8,11 +8,25 @@
       @case ('connect') {
         <p class="ob-lead">{{ appStrings.Onboarding.Connect.Subtitle | translate }}</p>
 
-        <div class="ob-option">
+        <div class="ob-option ob-option-featured">
           <div class="ob-option-text">
-            <span class="ob-option-title">{{ appStrings.Shell.ConnectionPanel.ConfigurationUi | translate }}</span>
-            <span class="ob-option-description">{{ appStrings.Onboarding.Connect.DesktopUiDescription | translate }}</span>
+            <span class="ob-option-title">Connect Your Phone or Android Tablet (DeckLink Mobile)</span>
+            <span class="ob-option-description">
+              1. Install the free DeckLink Android APK (works on phones &amp; older Android 5.0+ tablets).
+              2. Tap <strong>Scan QR</strong> in DeckLink Mobile and scan the code below, or type the 6-digit pairing code.
+              You can always reopen this panel anytime via the <strong>Connect Device</strong> button in the top-right bar.
+            </span>
+            <div style="margin-top: 8px;">
+              <shared-button variant="primary" size="compact" (click)="openLink('https://github.com/Yeek-Ltd/DeckLink-Mobile/releases/latest')">
+                Download DeckLink Android APK
+              </shared-button>
+            </div>
           </div>
+          @if (connection(); as info) {
+            @if (!info.publicListenerUnavailable) {
+              <app-connect-qr class="ob-qr" [info]="info" [hint]="null" />
+            }
+          }
         </div>
 
         <div class="ob-option">
@@ -24,14 +38,9 @@
 
         <div class="ob-option">
           <div class="ob-option-text">
-            <span class="ob-option-title">{{ appStrings.Onboarding.Connect.NativeAppTitle | translate }}</span>
-            <span class="ob-option-description">{{ appStrings.Onboarding.Connect.NativeAppDescription | translate }}</span>
+            <span class="ob-option-title">{{ appStrings.Shell.ConnectionPanel.ConfigurationUi | translate }}</span>
+            <span class="ob-option-description">{{ appStrings.Onboarding.Connect.DesktopUiDescription | translate }}</span>
           </div>
-          @if (connection(); as info) {
-            @if (!info.publicListenerUnavailable) {
-              <app-connect-qr class="ob-qr" [info]="info" [hint]="null" />
-            }
-          }
         </div>
 
         <span class="ob-section-label">{{ appStrings.Shell.ConnectionPanel.Addresses | translate }}</span>

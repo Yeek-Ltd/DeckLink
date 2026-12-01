@@ -20,15 +20,28 @@
   </div>
 
   <div class="statusbar-right" [attr.data-tauri-drag-region]="isShell ? '' : null">
+    @if (updateService.availableRelease(); as rel) {
+      @if (!updateService.dismissed()) {
+        <button
+          type="button"
+          class="update-pill-btn"
+          [title]="'Download DeckLink ' + rel.tagName"
+          (click)="openUpdateRelease()">
+          <span class="update-pill-dot" aria-hidden="true"></span>
+          <span>Update {{ rel.tagName }}</span>
+        </button>
+      }
+    }
     <button
       type="button"
-      class="toggle-btn"
+      class="connect-pill-btn"
       [class.active]="isConnectionPanelOpen"
       [attr.aria-pressed]="isConnectionPanelOpen"
       [attr.aria-label]="appStrings.Shell.ConnectionPanel.Title | translate"
       [title]="appStrings.Shell.ConnectionPanel.Title | translate"
       (click)="toggleConnectionPanel.emit()">
-      <span class="icon icon-wifi icon-lg"></span>
+      <span class="icon icon-wifi icon-sm" aria-hidden="true"></span>
+      <span>Connect Device</span>
     </button>
   </div>
 </header>
