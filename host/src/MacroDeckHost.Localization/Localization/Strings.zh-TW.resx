@@ -526,13 +526,13 @@
     <comment>[date:string]</comment>
   </data>
   <data name="Auth.ForgotPasswordHint" xml:space="preserve">
-    <value>忘記密碼？請在執行 Macro Deck 的電腦上，前往「設定 &gt; 安全性」重設。</value>
+    <value>忘記密碼？請在執行 DeckLink 的電腦上，前往「設定 &gt; 安全性」重設。</value>
   </data>
   <data name="Auth.PairingCode" xml:space="preserve">
     <value>配對代碼</value>
   </data>
   <data name="Auth.PairingCodeHint" xml:space="preserve">
-    <value>在執行 Macro Deck 的電腦上，按一下右上角的 Wi-Fi 圖示開啟「網路」面板，然後輸入其中顯示的配對代碼。</value>
+    <value>在執行 DeckLink 的電腦上，按一下右上角的 Wi-Fi 圖示開啟「網路」面板，然後輸入其中顯示的配對代碼。</value>
   </data>
   <data name="Auth.PairingCodeInvalid" xml:space="preserve">
     <value>配對代碼錯誤或已過期。請檢查「網路」面板中的配對代碼，然後再試一次。</value>
@@ -765,7 +765,7 @@
     <value>包含</value>
   </data>
   <data name="Backup.Preview.MacroDeckVersionLabel" xml:space="preserve">
-    <value>Macro Deck 版本</value>
+    <value>DeckLink 版本</value>
   </data>
   <data name="Backup.Preview.SizeLabel" xml:space="preserve">
     <value>大小</value>
@@ -820,7 +820,7 @@
     <value>儲存您的復原金鑰</value>
   </data>
   <data name="Backup.RecoveryKey.CreatedWarning" xml:space="preserve">
-    <value>此金鑰是在其他安裝上還原備份的唯一方式，或在此安裝自身的金鑰環遺失時使用。Macro Deck 不會將它儲存在其他地方，請立即儲存。</value>
+    <value>此金鑰是在其他安裝上還原備份的唯一方式，或在此安裝自身的金鑰環遺失時使用。DeckLink 不會將它儲存在其他地方，請立即儲存。</value>
   </data>
   <data name="Backup.RecoveryKey.DownloadButton" xml:space="preserve">
     <value>下載為檔案</value>
@@ -862,7 +862,7 @@
     <value>選擇要還原的項目</value>
   </data>
   <data name="Backup.Trigger.BeforeHostUpdate" xml:space="preserve">
-    <value>Macro Deck 更新前</value>
+    <value>DeckLink 更新前</value>
   </data>
   <data name="Backup.Trigger.BeforePluginUpdate" xml:space="preserve">
     <value>外掛更新前</value>
@@ -922,97 +922,97 @@
     <value>還原指令碼時不會還原整合與機密。需要已儲存密碼或權杖的步驟將不會執行。</value>
   </data>
   <data name="Bootstrapper.Errors.CouldNotBeMovedTitle" xml:space="preserve">
-    <value>無法移動 Macro Deck</value>
+    <value>無法移動 DeckLink</value>
   </data>
   <data name="Bootstrapper.Errors.CouldNotRestartTitle" xml:space="preserve">
-    <value>無法重新啟動 Macro Deck</value>
+    <value>無法重新啟動 DeckLink</value>
   </data>
   <data name="Bootstrapper.Errors.CouldNotStartTitle" xml:space="preserve">
-    <value>無法啟動 Macro Deck</value>
+    <value>無法啟動 DeckLink</value>
   </data>
   <data name="Bootstrapper.Errors.CryptographyUnavailable" xml:space="preserve">
-    <value>Macro Deck 無法使用作業系統的加密服務。在 Windows 上，請確認 CNG Key Isolation (KeyIso) 服務正在執行，或重新啟動電腦。</value>
+    <value>DeckLink 無法使用作業系統的加密服務。在 Windows 上，請確認 CNG Key Isolation (KeyIso) 服務正在執行，或重新啟動電腦。</value>
   </data>
   <data name="Bootstrapper.Errors.DatabaseFromNewerVersion" xml:space="preserve">
-    <value>此資料資料夾上次由較新版本的 Macro Deck 使用。請重新安裝該版本；資料未被變更。</value>
+    <value>此資料資料夾上次由較新版本的 DeckLink 使用。請重新安裝該版本；資料未被變更。</value>
   </data>
   <data name="Bootstrapper.Errors.HostBinaryMissing" xml:space="preserve">
-    <value>缺少 Macro Deck 主機執行檔：
+    <value>缺少 DeckLink 主機執行檔：
 {paths}</value>
   </data>
   <data name="Bootstrapper.Errors.HostDidNotStart" xml:space="preserve">
-    <value>Macro Deck 主機程序未能啟動。</value>
+    <value>DeckLink 主機程序未能啟動。</value>
   </data>
   <data name="Bootstrapper.Errors.HostPortNotResolved" xml:space="preserve">
-    <value>無法解析 Macro Deck 主機的連接埠，因此無法建立視窗。</value>
+    <value>無法解析 DeckLink 主機的連接埠，因此無法建立視窗。</value>
   </data>
   <data name="Bootstrapper.Errors.HostProcessCouldNotStart" xml:space="preserve">
-    <value>無法啟動 Macro Deck 主機程序：
+    <value>無法啟動 DeckLink 主機程序：
 {error}</value>
   </data>
   <data name="Bootstrapper.Errors.InstallLocationUnknown" xml:space="preserve">
-    <value>無法判斷 Macro Deck 的安裝位置。
+    <value>無法判斷 DeckLink 的安裝位置。
 
-請自行在 Finder 中將 Macro Deck 拖曳至「應用程式」資料夾，然後從那裡開啟。</value>
+請自行在 Finder 中將 DeckLink 拖曳至「應用程式」資料夾，然後從那裡開啟。</value>
   </data>
   <data name="Bootstrapper.Errors.MoveButtonMoveToApplications" xml:space="preserve">
     <value>移至「應用程式」</value>
   </data>
   <data name="Bootstrapper.Errors.MoveCopyFailed" xml:space="preserve">
-    <value>無法複製 Macro Deck：{error}</value>
+    <value>無法複製 DeckLink：{error}</value>
   </data>
   <data name="Bootstrapper.Errors.MoveFailed" xml:space="preserve">
     <value>{detail}
 
-請自行在 Finder 中將 Macro Deck 拖曳至「應用程式」資料夾（或您使用者資料夾中的「應用程式」資料夾），然後從那裡開啟。</value>
+請自行在 Finder 中將 DeckLink 拖曳至「應用程式」資料夾（或您使用者資料夾中的「應用程式」資料夾），然後從那裡開啟。</value>
   </data>
   <data name="Bootstrapper.Errors.MoveInstallFailed" xml:space="preserve">
-    <value>無法安裝 Macro Deck：{error}</value>
+    <value>無法安裝 DeckLink：{error}</value>
   </data>
   <data name="Bootstrapper.Errors.MoveNoDestinationFileName" xml:space="preserve">
-    <value>Macro Deck 的安裝目的地沒有檔案名稱</value>
+    <value>DeckLink 的安裝目的地沒有檔案名稱</value>
   </data>
   <data name="Bootstrapper.Errors.MovePrompt" xml:space="preserve">
-    <value>Macro Deck 目前正從磁碟映像執行。
+    <value>DeckLink 目前正從磁碟映像執行。
 
-請將它移至「應用程式」資料夾以完成安裝，之後 Macro Deck 便會從那裡開啟。
+請將它移至「應用程式」資料夾以完成安裝，之後 DeckLink 便會從那裡開啟。
 
-不支援從磁碟映像執行 Macro Deck：應用程式無法儲存設定，也無法安裝更新。</value>
+不支援從磁碟映像執行 DeckLink：應用程式無法儲存設定，也無法安裝更新。</value>
   </data>
   <data name="Bootstrapper.Errors.MovePromptReplacesExisting" xml:space="preserve">
-    <value>Macro Deck 目前正從磁碟映像執行。
+    <value>DeckLink 目前正從磁碟映像執行。
 
-請將它移至「應用程式」資料夾以完成安裝，之後 Macro Deck 便會從那裡開啟。
+請將它移至「應用程式」資料夾以完成安裝，之後 DeckLink 便會從那裡開啟。
 
-不支援從磁碟映像執行 Macro Deck：應用程式無法儲存設定，也無法安裝更新。
+不支援從磁碟映像執行 DeckLink：應用程式無法儲存設定，也無法安裝更新。
 
-這將取代「應用程式」資料夾中現有的 Macro Deck。</value>
+這將取代「應用程式」資料夾中現有的 DeckLink。</value>
   </data>
   <data name="Bootstrapper.Errors.MoveSetAsideFailed" xml:space="preserve">
-    <value>無法暫存現有的 Macro Deck：{error}</value>
+    <value>無法暫存現有的 DeckLink：{error}</value>
   </data>
   <data name="Bootstrapper.Errors.MoveToApplicationsTitle" xml:space="preserve">
-    <value>將 Macro Deck 移至「應用程式」</value>
+    <value>將 DeckLink 移至「應用程式」</value>
   </data>
   <data name="Bootstrapper.Errors.NoFreePort" xml:space="preserve">
-    <value>無法為 Macro Deck 主機配置可用的本機迴路連接埠。</value>
+    <value>無法為 DeckLink 主機配置可用的本機迴路連接埠。</value>
   </data>
   <data name="Bootstrapper.Errors.PortInUse" xml:space="preserve">
-    <value>Macro Deck 無法啟動，因為連接埠 {port} 已被其他應用程式使用。
-請關閉使用該連接埠的應用程式（或仍在執行的 Macro Deck）後再試一次，或以 MACRO_DECK_PORT 設定可用的連接埠來啟動 Macro Deck，以將其變更回來。</value>
+    <value>DeckLink 無法啟動，因為連接埠 {port} 已被其他應用程式使用。
+請關閉使用該連接埠的應用程式（或仍在執行的 DeckLink）後再試一次，或以 MACRO_DECK_PORT 設定可用的連接埠來啟動 DeckLink，以將其變更回來。</value>
   </data>
   <data name="Bootstrapper.Errors.RestartFailed" xml:space="preserve">
-    <value>Macro Deck 無法自行重新啟動。請結束後重新啟動，以套用變更。</value>
+    <value>DeckLink 無法自行重新啟動。請結束後重新啟動，以套用變更。</value>
   </data>
   <data name="Bootstrapper.Files.OpenDialogFilter" xml:space="preserve">
     <value>檔案</value>
   </data>
   <data name="Bootstrapper.HostError.Attempts.One" xml:space="preserve">
-    <value>Macro Deck 已嘗試重新啟動 {count} 次，但主機仍未恢復。</value>
+    <value>DeckLink 已嘗試重新啟動 {count} 次，但主機仍未恢復。</value>
     <comment>[plural]</comment>
   </data>
   <data name="Bootstrapper.HostError.Attempts.Other" xml:space="preserve">
-    <value>Macro Deck 已嘗試重新啟動 {count} 次，但主機仍未恢復。</value>
+    <value>DeckLink 已嘗試重新啟動 {count} 次，但主機仍未恢復。</value>
     <comment>[plural]</comment>
   </data>
   <data name="Bootstrapper.HostError.Copied" xml:space="preserve">
@@ -1031,67 +1031,67 @@
     <value>結束代碼：未知</value>
   </data>
   <data name="Bootstrapper.HostError.HeadingNotStarted" xml:space="preserve">
-    <value>Macro Deck 無法啟動其主機</value>
+    <value>DeckLink 無法啟動其主機</value>
   </data>
   <data name="Bootstrapper.HostError.HeadingStopped" xml:space="preserve">
-    <value>Macro Deck 無法維持其主機執行</value>
+    <value>DeckLink 無法維持其主機執行</value>
   </data>
   <data name="Bootstrapper.HostError.Help" xml:space="preserve">
     <value>請複製詳細資料，並在回報問題時一併附上，以便修正。</value>
   </data>
   <data name="Bootstrapper.HostError.InstallationDamaged" xml:space="preserve">
-    <value>Macro Deck 的部分檔案遺失，或與已安裝的版本不符。這通常發生在更新中斷時，例如防毒軟體扣留了部分檔案。請下載最新版 Macro Deck 並重新安裝。</value>
+    <value>DeckLink 的部分檔案遺失，或與已安裝的版本不符。這通常發生在更新中斷時，例如防毒軟體扣留了部分檔案。請下載最新版 DeckLink 並重新安裝。</value>
   </data>
   <data name="Bootstrapper.HostError.InstallationDamagedPackage" xml:space="preserve">
-    <value>Macro Deck 的部分檔案遺失，或與已安裝的版本不符。這通常發生在更新中斷時。請使用您安裝時所用的套件管理工具重新安裝 Macro Deck。</value>
+    <value>DeckLink 的部分檔案遺失，或與已安裝的版本不符。這通常發生在更新中斷時。請使用您安裝時所用的套件管理工具重新安裝 DeckLink。</value>
   </data>
   <data name="Bootstrapper.HostError.ReportIssue" xml:space="preserve">
     <value>在 GitHub 上回報問題</value>
   </data>
   <data name="Bootstrapper.HostError.RestartFailed" xml:space="preserve">
-    <value>Macro Deck 無法自行重新啟動。請結束後再重新啟動。</value>
+    <value>DeckLink 無法自行重新啟動。請結束後再重新啟動。</value>
   </data>
   <data name="Bootstrapper.HostError.RestartMacroDeck" xml:space="preserve">
-    <value>重新啟動 Macro Deck</value>
+    <value>重新啟動 DeckLink</value>
   </data>
   <data name="Bootstrapper.HostError.Unresponsive" xml:space="preserve">
     <value>主機未在 {seconds} 秒內回應。</value>
   </data>
   <data name="Bootstrapper.HostError.WindowTitle" xml:space="preserve">
-    <value>Macro Deck 已停止</value>
+    <value>DeckLink 已停止</value>
   </data>
   <data name="Bootstrapper.InstallationDamaged.Title" xml:space="preserve">
-    <value>Macro Deck 未完整更新</value>
+    <value>DeckLink 未完整更新</value>
   </data>
   <data name="Bootstrapper.Mcp.TokenMissing" xml:space="preserve">
     <value>未設定 {variable}。請在「設定 &gt; AI 用戶端」中重新安裝 Claude Desktop 擴充功能。</value>
   </data>
   <data name="Bootstrapper.Mcp.NotRunning" xml:space="preserve">
-    <value>Macro Deck 未在執行。請啟動 Macro Deck 後再試一次。</value>
+    <value>DeckLink 未在執行。請啟動 DeckLink 後再試一次。</value>
   </data>
   <data name="Bootstrapper.Mcp.TokenRejected" xml:space="preserve">
-    <value>存取權杖已被撤銷或刪除，Macro Deck 拒絕了它。請在「設定 &gt; AI 用戶端」中建立新權杖，然後重新安裝擴充功能。</value>
+    <value>存取權杖已被撤銷或刪除，DeckLink 拒絕了它。請在「設定 &gt; AI 用戶端」中建立新權杖，然後重新安裝擴充功能。</value>
   </data>
   <data name="Bootstrapper.Mcp.Unavailable" xml:space="preserve">
-    <value>Macro Deck 已鎖定或不支援 AI 用戶端，因此沒有可用的 MCP 伺服器。請解除鎖定 Macro Deck 後再試一次。</value>
+    <value>DeckLink 已鎖定或不支援 AI 用戶端，因此沒有可用的 MCP 伺服器。請解除鎖定 DeckLink 後再試一次。</value>
   </data>
   <data name="Bootstrapper.Mcp.Refused" xml:space="preserve">
-    <value>Macro Deck 拒絕了要求（HTTP {status}）。</value>
+    <value>DeckLink 拒絕了要求（HTTP {status}）。</value>
   </data>
   <data name="Bootstrapper.Mcp.ConnectionLost" xml:space="preserve">
-    <value>在收到回應之前，與 Macro Deck 的連線已中斷。要求可能已執行，重試前請先確認。</value>
+    <value>在收到回應之前，與 DeckLink 的連線已中斷。要求可能已執行，重試前請先確認。</value>
   </data>
   <data name="Bootstrapper.Mcp.NotInitialized" xml:space="preserve">
     <value>MCP 工作階段尚未初始化。</value>
   </data>
   <data name="Bootstrapper.Menu.About" xml:space="preserve">
-    <value>關於 Macro Deck</value>
+    <value>關於 DeckLink</value>
   </data>
   <data name="Bootstrapper.Menu.ArchiveFilter" xml:space="preserve">
-    <value>Macro Deck 封存檔</value>
+    <value>DeckLink 封存檔</value>
   </data>
   <data name="Bootstrapper.Menu.Discord" xml:space="preserve">
-    <value>Discord 上的 Macro Deck</value>
+    <value>Discord 上的 DeckLink</value>
   </data>
   <data name="Bootstrapper.Menu.Edit" xml:space="preserve">
     <value>編輯</value>
@@ -1106,7 +1106,7 @@
     <value>匯入…</value>
   </data>
   <data name="Bootstrapper.Menu.Quit" xml:space="preserve">
-    <value>結束 Macro Deck</value>
+    <value>結束 DeckLink</value>
   </data>
   <data name="Bootstrapper.Menu.Settings" xml:space="preserve">
     <value>設定…</value>
@@ -1134,34 +1134,34 @@
     <value>正在安裝更新。</value>
   </data>
   <data name="Bootstrapper.Update.AptAvailable" xml:space="preserve">
-    <value>Macro Deck {version} 已推出。
+    <value>DeckLink {version} 已推出。
 
-Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件庫後，請執行 sudo apt update &amp;&amp; sudo apt upgrade。Beta 版本僅會透過 beta 套件組發佈。</value>
+DeckLink 是從其 APT 套件庫安裝的，因此新版本發佈至該套件庫後，請執行 sudo apt update &amp;&amp; sudo apt upgrade。Beta 版本僅會透過 beta 套件組發佈。</value>
     <comment>[version:string]</comment>
   </data>
   <data name="Bootstrapper.Update.AptManaged" xml:space="preserve">
-    <value>Macro Deck 是從其 APT 套件庫安裝的，並由 apt 更新。請執行 sudo apt update &amp;&amp; sudo apt upgrade。</value>
+    <value>DeckLink 是從其 APT 套件庫安裝的，並由 apt 更新。請執行 sudo apt update &amp;&amp; sudo apt upgrade。</value>
   </data>
   <data name="Bootstrapper.Update.AvailableTitle" xml:space="preserve">
     <value>有可用的更新</value>
   </data>
   <data name="Bootstrapper.Update.BackupFailed" xml:space="preserve">
-    <value>Macro Deck 無法在更新前建立備份，因此未安裝更新。{error}</value>
+    <value>DeckLink 無法在更新前建立備份，因此未安裝更新。{error}</value>
   </data>
   <data name="Bootstrapper.Update.BackupGenericFailure" xml:space="preserve">
     <value>更新前的備份失敗。</value>
   </data>
   <data name="Bootstrapper.Update.BackupHostUnreachable" xml:space="preserve">
-    <value>無法連線至 Macro Deck 主機，因此無法建立備份。</value>
+    <value>無法連線至 DeckLink 主機，因此無法建立備份。</value>
   </data>
   <data name="Bootstrapper.Update.BackupUnconfirmed" xml:space="preserve">
-    <value>Macro Deck 無法確認備份是否已建立。</value>
+    <value>DeckLink 無法確認備份是否已建立。</value>
   </data>
   <data name="Bootstrapper.Update.CheckFailed" xml:space="preserve">
     <value>無法檢查更新：{error}</value>
   </data>
   <data name="Bootstrapper.Update.ConfirmDownload" xml:space="preserve">
-    <value>Macro Deck {version} 已推出。
+    <value>DeckLink {version} 已推出。
 
 要立即下載並安裝嗎？</value>
   </data>
@@ -1172,12 +1172,12 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法下載更新：{error}</value>
   </data>
   <data name="Bootstrapper.Update.ExternalAvailable" xml:space="preserve">
-    <value>Macro Deck {version} 已推出。
+    <value>DeckLink {version} 已推出。
 
-請從 Macro Deck 官方網站下載，並更新您安裝的 AppImage、DEB 或 RPM。Macro Deck 將繼續執行。</value>
+請從 DeckLink 官方網站下載，並更新您安裝的 AppImage、DEB 或 RPM。DeckLink 將繼續執行。</value>
   </data>
   <data name="Bootstrapper.Update.HostStopFailed" xml:space="preserve">
-    <value>無法停止 Macro Deck 主機，因此未安裝更新。請完全結束 Macro Deck 後再試一次。</value>
+    <value>無法停止 DeckLink 主機，因此未安裝更新。請完全結束 DeckLink 後再試一次。</value>
   </data>
   <data name="Bootstrapper.Update.InstallFailed" xml:space="preserve">
     <value>無法安裝更新：{error}</value>
@@ -1189,7 +1189,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>由於備份已取消，因此未安裝更新。</value>
   </data>
   <data name="Bootstrapper.Update.LinuxNotSupported" xml:space="preserve">
-    <value>Linux 上的 Macro Deck 不會自行安裝更新。請從 {downloadPageUrl} 下載新版本，並更新您安裝的 AppImage、DEB 或 RPM。</value>
+    <value>Linux 上的 DeckLink 不會自行安裝更新。請從 {downloadPageUrl} 下載新版本，並更新您安裝的 AppImage、DEB 或 RPM。</value>
   </data>
   <data name="Bootstrapper.Update.NoUpdateAvailable" xml:space="preserve">
     <value>目前沒有可用的更新。</value>
@@ -1198,7 +1198,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此版本不提供更新功能。</value>
   </data>
   <data name="Bootstrapper.Update.NotInstalled" xml:space="preserve">
-    <value>Macro Deck 目前從磁碟映像或暫存副本執行，因此無法自行更新。請將 Macro Deck 移至「應用程式」資料夾，並從那裡開啟。</value>
+    <value>DeckLink 目前從磁碟映像或暫存副本執行，因此無法自行更新。請將 DeckLink 移至「應用程式」資料夾，並從那裡開啟。</value>
   </data>
   <data name="Bootstrapper.Update.OpenDownloadPage" xml:space="preserve">
     <value>開啟下載頁面</value>
@@ -1252,10 +1252,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <comment>[plural][count:int] Remaining time of the backup before an update, under a minute.</comment>
   </data>
   <data name="Bootstrapper.UpdateWindow.InstallOnQuitStatus" xml:space="preserve">
-    <value>更新已下載。Macro Deck 將於結束時安裝更新。</value>
+    <value>更新已下載。DeckLink 將於結束時安裝更新。</value>
   </data>
   <data name="Bootstrapper.UpdateWindow.InstallingStatus" xml:space="preserve">
-    <value>正在安裝更新，Macro Deck 即將重新啟動。</value>
+    <value>正在安裝更新，DeckLink 即將重新啟動。</value>
   </data>
   <data name="Bootstrapper.UpdateWindow.NoChangelog" xml:space="preserve">
     <value>此版本未發佈版本說明。</value>
@@ -1264,7 +1264,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>正在準備下載…</value>
   </data>
   <data name="Bootstrapper.UpdateWindow.ReadyStatus" xml:space="preserve">
-    <value>更新已下載。請重新啟動 Macro Deck 以安裝更新。</value>
+    <value>更新已下載。請重新啟動 DeckLink 以安裝更新。</value>
   </data>
   <data name="Bootstrapper.UpdateWindow.ReleaseNotesLink" xml:space="preserve">
     <value>在 GitHub 上閱讀版本說明</value>
@@ -1276,11 +1276,11 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>再試一次</value>
   </data>
   <data name="Bootstrapper.UpdateWindow.VersionHeading" xml:space="preserve">
-    <value>Macro Deck {version}</value>
+    <value>DeckLink {version}</value>
     <comment>[version:string]</comment>
   </data>
   <data name="ClientTargets.CarThing.Configure.Description" xml:space="preserve">
-    <value>Macro Deck 會在裝置既有的目錄中放置一個頁面，將它指向用戶端。若您的韌體將這些設定放在其他位置，請調整這些項目。</value>
+    <value>DeckLink 會在裝置既有的目錄中放置一個頁面，將它指向用戶端。若您的韌體將這些設定放在其他位置，請調整這些項目。</value>
   </data>
   <data name="ClientTargets.CarThing.Configure.ManagerDescription" xml:space="preserve">
     <value>韌體如何啟動與停止其服務。</value>
@@ -1298,7 +1298,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>systemd</value>
   </data>
   <data name="ClientTargets.CarThing.Configure.PathDescription" xml:space="preserve">
-    <value>資訊站瀏覽器提供服務的目錄。Macro Deck 會在此放置重新導向頁面。</value>
+    <value>資訊站瀏覽器提供服務的目錄。DeckLink 會在此放置重新導向頁面。</value>
   </data>
   <data name="ClientTargets.CarThing.Configure.PathLabel" xml:space="preserve">
     <value>裝置上的網頁根目錄</value>
@@ -1313,7 +1313,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>資訊站服務</value>
   </data>
   <data name="ClientTargets.CarThing.Configure.Title" xml:space="preserve">
-    <value>將裝置指向 Macro Deck</value>
+    <value>將裝置指向 DeckLink</value>
   </data>
   <data name="ClientTargets.CarThing.Configure.WriteFailed" xml:space="preserve">
     <value>無法在裝置上寫入 {path}。請確認該路徑存在，且韌體允許寫入。</value>
@@ -1322,7 +1322,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>裝置上的位址</value>
   </data>
   <data name="ClientTargets.CarThing.Connect.Description" xml:space="preserve">
-    <value>Macro Deck 會將連接埠轉送至裝置，讓 Car Thing 能透過其自身的本機迴路位址連線至此主機。</value>
+    <value>DeckLink 會將連接埠轉送至裝置，讓 Car Thing 能透過其自身的本機迴路位址連線至此主機。</value>
   </data>
   <data name="ClientTargets.CarThing.Connect.NoTunnel" xml:space="preserve">
     <value>連接埠轉送尚未建立。請確認已在「設定 › ADB」下啟用 USB 連線，然後再試一次。</value>
@@ -1334,7 +1334,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>請以 USB 線將 Car Thing 連接至此電腦。</value>
   </data>
   <data name="ClientTargets.CarThing.Detect.Description" xml:space="preserve">
-    <value>Macro Deck 透過 ADB 與 Car Thing 通訊。請連接裝置，並確認已授權。</value>
+    <value>DeckLink 透過 ADB 與 Car Thing 通訊。請連接裝置，並確認已授權。</value>
   </data>
   <data name="ClientTargets.CarThing.Detect.EnableAdb" xml:space="preserve">
     <value>請在「設定 › ADB」下開啟 ADB 與 USB 連線。</value>
@@ -1349,13 +1349,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>尋找 Car Thing</value>
   </data>
   <data name="ClientTargets.CarThing.Done.Description" xml:space="preserve">
-    <value>Car Thing 現在會開啟 Macro Deck。若螢幕仍顯示舊頁面，請重新啟動裝置。</value>
+    <value>Car Thing 現在會開啟 DeckLink。若螢幕仍顯示舊頁面，請重新啟動裝置。</value>
   </data>
   <data name="ClientTargets.CarThing.Done.Title" xml:space="preserve">
     <value>準備就緒</value>
   </data>
   <data name="ClientTargets.CarThing.Prepare.Description" xml:space="preserve">
-    <value>原廠 Car Thing 無法開啟網頁應用程式。請先刷寫自訂韌體。Macro Deck 無法代您完成此步驟，因為它需要在裝置本身按住特定的按鍵組合。</value>
+    <value>原廠 Car Thing 無法開啟網頁應用程式。請先刷寫自訂韌體。DeckLink 無法代您完成此步驟，因為它需要在裝置本身按住特定的按鍵組合。</value>
   </data>
   <data name="ClientTargets.CarThing.Prepare.EnterUsbMode" xml:space="preserve">
     <value>插入 Car Thing 時按住按鈕 1 和 4，以進入 USB 模式。</value>
@@ -1373,7 +1373,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>Car Thing 刷寫工具</value>
   </data>
   <data name="ClientTargets.CarThing.Waiting" xml:space="preserve">
-    <value>等待 Macro Deck…</value>
+    <value>等待 DeckLink…</value>
   </data>
   <data name="ConditionBuilder.AddCondition" xml:space="preserve">
     <value>+ 條件</value>
@@ -1451,10 +1451,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>授權完成</value>
   </data>
   <data name="ConfigFlow.OAuthCallback.CompleteMessage" xml:space="preserve">
-    <value>可以關閉此視窗並返回 Macro Deck。</value>
+    <value>可以關閉此視窗並返回 DeckLink。</value>
   </data>
   <data name="ConfigFlow.OAuthCallback.FailedMessage" xml:space="preserve">
-    <value>請返回 Macro Deck 查看原因並重試。可以關閉此視窗。</value>
+    <value>請返回 DeckLink 查看原因並重試。可以關閉此視窗。</value>
   </data>
   <data name="ConfigFlow.OAuthCallback.UnmatchedTitle" xml:space="preserve">
     <value>無法比對此授權</value>
@@ -1895,7 +1895,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>記錄</value>
   </data>
   <data name="Developer.Maintenance.DataDirectoryDescription" xml:space="preserve">
-    <value>Macro Deck 在此電腦上儲存設定檔、指令碼、圖示、記錄與設定的位置。</value>
+    <value>DeckLink 在此電腦上儲存設定檔、指令碼、圖示、記錄與設定的位置。</value>
   </data>
   <data name="Developer.Maintenance.DataDirectoryHeading" xml:space="preserve">
     <value>資料目錄</value>
@@ -1910,16 +1910,16 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>開啟</value>
   </data>
   <data name="Developer.Maintenance.RestartConfirmHeading" xml:space="preserve">
-    <value>要重新啟動 Macro Deck 嗎？</value>
+    <value>要重新啟動 DeckLink 嗎？</value>
   </data>
   <data name="Developer.Maintenance.RestartConfirmMessage" xml:space="preserve">
-    <value>所有仍在執行的項目都會停止。Macro Deck 重新啟動後，已連線的裝置會自動重新連線。</value>
+    <value>所有仍在執行的項目都會停止。DeckLink 重新啟動後，已連線的裝置會自動重新連線。</value>
   </data>
   <data name="Developer.Maintenance.RestartDescription" xml:space="preserve">
     <value>停止主機並再次啟動。整合會重新連線，已連線的裝置會中斷後自動恢復連線。</value>
   </data>
   <data name="Developer.Maintenance.RestartHeading" xml:space="preserve">
-    <value>重新啟動 Macro Deck</value>
+    <value>重新啟動 DeckLink</value>
   </data>
   <data name="Developer.Maintenance.RestartNowAction" xml:space="preserve">
     <value>立即重新啟動</value>
@@ -1979,7 +1979,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>受管理的外掛</value>
   </data>
   <data name="Developer.ManagedPlugins.UnmanagedReason" xml:space="preserve">
-    <value>此外掛會自行啟動與停止。Macro Deck 只會監看其工作階段，因此無法在此啟動、停止或重新啟動它。</value>
+    <value>此外掛會自行啟動與停止。DeckLink 只會監看其工作階段，因此無法在此啟動、停止或重新啟動它。</value>
   </data>
   <data name="Developer.ManagedPlugins.TakenOverBadge" xml:space="preserve">
     <value>開發版本已啟用</value>
@@ -2173,7 +2173,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>建立時間</value>
   </data>
   <data name="Developer.Tokens.Description" xml:space="preserve">
-    <value>開發人員權杖可讓您自行執行的應用程式以外掛身分註冊，適用於開發外掛時，或由 Macro Deck 以外的程序管理的外掛。透過 Macro Deck 安裝的外掛不需要在此設定權杖：主機每次啟動外掛時，都會為其發行專屬的短期權杖。</value>
+    <value>開發人員權杖可讓您自行執行的應用程式以外掛身分註冊，適用於開發外掛時，或由 DeckLink 以外的程序管理的外掛。透過 DeckLink 安裝的外掛不需要在此設定權杖：主機每次啟動外掛時，都會為其發行專屬的短期權杖。</value>
   </data>
   <data name="Developer.Tokens.EmptyHeading" xml:space="preserve">
     <value>尚無外掛權杖</value>
@@ -2250,7 +2250,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法移除憑證</value>
   </data>
   <data name="Developer.Tokens.RevealWarning" xml:space="preserve">
-    <value>這是唯一會顯示 {name} 值的時機。Macro Deck 只會儲存其雜湊值，之後無法再次顯示。請立即複製並妥善保存。</value>
+    <value>這是唯一會顯示 {name} 值的時機。DeckLink 只會儲存其雜湊值，之後無法再次顯示。請立即複製並妥善保存。</value>
     <comment>[name:string]</comment>
   </data>
   <data name="Developer.Tokens.RevokeAction" xml:space="preserve">
@@ -2371,7 +2371,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>取得 Android platform-tools</value>
   </data>
   <data name="Dialogs.PluginAdbConsent.AdbMissingMessage" xml:space="preserve">
-    <value>ADB 已開啟，但 Macro Deck 在此電腦上找不到 adb。要立即下載 Android platform-tools，讓外掛能與您的 Android 裝置搭配使用嗎？</value>
+    <value>ADB 已開啟，但 DeckLink 在此電腦上找不到 adb。要立即下載 Android platform-tools，讓外掛能與您的 Android 裝置搭配使用嗎？</value>
   </data>
   <data name="Dialogs.PluginPairing.Approve" xml:space="preserve">
     <value>核准</value>
@@ -2413,7 +2413,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>未回報</value>
   </data>
   <data name="Dialogs.PluginPairing.NotVerifiedHint" xml:space="preserve">
-    <value>Macro Deck 未驗證這些值，要求配對的程式會自行選擇所有數值。</value>
+    <value>DeckLink 未驗證這些值，要求配對的程式會自行選擇所有數值。</value>
   </data>
   <data name="Dialogs.PluginPairing.PackageId" xml:space="preserve">
     <value>套件 ID</value>
@@ -2449,7 +2449,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>未知</value>
   </data>
   <data name="Dialogs.PluginPairing.Warning" xml:space="preserve">
-    <value>核准此要求，會讓要求的程式取得一個憑證，以此外掛身分運作，其存取權限與任何 Macro Deck 外掛對您的面板與自動化的存取權限相同。只有在您自己發起此配對時才核准。</value>
+    <value>核准此要求，會讓要求的程式取得一個憑證，以此外掛身分運作，其存取權限與任何 DeckLink 外掛對您的面板與自動化的存取權限相同。只有在您自己發起此配對時才核准。</value>
   </data>
   <data name="Errors.ActionButtons.EventTriggerNotClientExecutable" xml:space="preserve">
     <value>用戶端無法執行事件觸發器</value>
@@ -2524,7 +2524,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <comment>[parameterName:string][eventId:string]</comment>
   </data>
   <data name="Errors.Actions.PermissionDenied" xml:space="preserve">
-    <value>Macro Deck 無權執行此操作。</value>
+    <value>DeckLink 無權執行此操作。</value>
   </data>
   <data name="Errors.Actions.ProviderNotFound" xml:space="preserve">
     <value>動作「{integrationId}.{actionId}」不是狀態提供者</value>
@@ -2625,7 +2625,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法匯入備份</value>
   </data>
   <data name="Errors.Backup.IncompatibleVersion" xml:space="preserve">
-    <value>無法使用此版本的 Macro Deck 還原此備份</value>
+    <value>無法使用此版本的 DeckLink 還原此備份</value>
   </data>
   <data name="Errors.Backup.InspectFailed" xml:space="preserve">
     <value>無法檢查備份</value>
@@ -2637,7 +2637,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>備份封存檔未通過完整性驗證</value>
   </data>
   <data name="Errors.Backup.InvalidArchive" xml:space="preserve">
-    <value>此檔案不是有效的 Macro Deck 備份</value>
+    <value>此檔案不是有效的 DeckLink 備份</value>
   </data>
   <data name="Errors.Backup.LoadFailed" xml:space="preserve">
     <value>載入備份失敗</value>
@@ -2700,7 +2700,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此備份使用不支援的加密格式</value>
   </data>
   <data name="Errors.Backup.UnsupportedVersion" xml:space="preserve">
-    <value>此備份由較新版本的 Macro Deck 建立</value>
+    <value>此備份由較新版本的 DeckLink 建立</value>
   </data>
   <data name="Errors.Backup.ValidationError" xml:space="preserve">
     <value>要求無效</value>
@@ -2738,7 +2738,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <comment>[id:string]</comment>
   </data>
   <data name="Errors.Config.ReconfigureRequiresApp" xml:space="preserve">
-    <value>包含機密的設定只能在 Macro Deck 應用程式中變更。</value>
+    <value>包含機密的設定只能在 DeckLink 應用程式中變更。</value>
   </data>
   <data name="Errors.Device.LoadFailed" xml:space="preserve">
     <value>無法載入裝置</value>
@@ -2956,7 +2956,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法將金鑰儲存到此電腦的機密儲存區。</value>
   </data>
   <data name="Errors.KeyRing.Locked" xml:space="preserve">
-    <value>金鑰圈鎖定時，Macro Deck 無法執行此操作。</value>
+    <value>金鑰圈鎖定時，DeckLink 無法執行此操作。</value>
   </data>
   <data name="Errors.KeyRing.RecoveryKeyInvalid" xml:space="preserve">
     <value>此復原金鑰無法解鎖此安裝。</value>
@@ -2965,7 +2965,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此存取權杖已無法使用。請建立新權杖以下載擴充功能。</value>
   </data>
   <data name="Errors.Mcp.ExtensionUnavailable" xml:space="preserve">
-    <value>Claude Desktop 擴充功能僅適用於在 macOS 和 Windows 上安裝的 Macro Deck 應用程式。</value>
+    <value>Claude Desktop 擴充功能僅適用於在 macOS 和 Windows 上安裝的 DeckLink 應用程式。</value>
   </data>
   <data name="Errors.Mcp.PolicyProviderInvalid" xml:space="preserve">
     <value>請選擇一個提供者。</value>
@@ -3025,7 +3025,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法停止外掛，因此未移除任何內容。請再試一次。</value>
   </data>
   <data name="Errors.Plugins.HostShuttingDown" xml:space="preserve">
-    <value>Macro Deck 正在關閉，因此未啟動外掛。</value>
+    <value>DeckLink 正在關閉，因此未啟動外掛。</value>
   </data>
   <data name="Errors.Plugins.TakenOverByDevelopmentBuild" xml:space="preserve">
     <value>開發版本已接管此外掛。接管結束後，已安裝的版本會重新啟動。</value>
@@ -3043,7 +3043,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>{location} 的 JSON 資料無效。請檢查欄位類型和語法。</value>
   </data>
   <data name="Errors.Portability.InvalidArchive" xml:space="preserve">
-    <value>此檔案不是有效的 Macro Deck 封存檔</value>
+    <value>此檔案不是有效的 DeckLink 封存檔</value>
   </data>
   <data name="Errors.Portability.OperationFailed" xml:space="preserve">
     <value>作業失敗</value>
@@ -3483,16 +3483,16 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>設定檔 ID</value>
   </data>
   <data name="Events.Core.ProviderName" xml:space="preserve">
-    <value>Macro Deck</value>
+    <value>DeckLink</value>
   </data>
   <data name="Events.Core.ServerStartedDescription" xml:space="preserve">
-    <value>Macro Deck 已完成啟動。</value>
+    <value>DeckLink 已完成啟動。</value>
   </data>
   <data name="Events.Core.ServerStartedName" xml:space="preserve">
     <value>伺服器已啟動</value>
   </data>
   <data name="Events.Core.ServerStoppedDescription" xml:space="preserve">
-    <value>Macro Deck 正在關閉。長時間執行的動作可能無法完成。</value>
+    <value>DeckLink 正在關閉。長時間執行的動作可能無法完成。</value>
   </data>
   <data name="Events.Core.ServerStoppedName" xml:space="preserve">
     <value>伺服器已停止</value>
@@ -3685,7 +3685,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>每</value>
   </data>
   <data name="Events.Time.EveryXDescription" xml:space="preserve">
-    <value>只要 Macro Deck 持續執行，就以固定間隔重複執行。</value>
+    <value>只要 DeckLink 持續執行，就以固定間隔重複執行。</value>
   </data>
   <data name="Events.Time.EveryXName" xml:space="preserve">
     <value>每 X</value>
@@ -3766,7 +3766,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此回答未被接受。請檢查輸入內容後再試一次。</value>
   </data>
   <data name="Feedback.Notification.Source.System" xml:space="preserve">
-    <value>Macro Deck</value>
+    <value>DeckLink</value>
   </data>
   <data name="Feedback.Notification.Source.BuiltInIntegration" xml:space="preserve">
     <value>整合</value>
@@ -4216,7 +4216,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法新增外觀。</value>
   </data>
   <data name="IconPacks.Appearances.AutoHint" xml:space="preserve">
-    <value>Macro Deck 會依目前的佈景主題與動態設定顯示最合適的外觀；若沒有符合的外觀，則顯示預設外觀。</value>
+    <value>DeckLink 會依目前的佈景主題與動態設定顯示最合適的外觀；若沒有符合的外觀，則顯示預設外觀。</value>
   </data>
   <data name="IconPacks.Appearances.Badge.One" xml:space="preserve">
     <value>還有 {count} 種外觀</value>
@@ -4468,7 +4468,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>正在載入圖示包…</value>
   </data>
   <data name="IconPacks.ManagedByMacroDeck" xml:space="preserve">
-    <value>隨 Macro Deck 附帶，並會隨其更新</value>
+    <value>隨 DeckLink 附帶，並會隨其更新</value>
   </data>
   <data name="IconPacks.ManagedByPlugin" xml:space="preserve">
     <value>由 {name} 提供，並會隨其更新</value>
@@ -4787,10 +4787,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>沒有已連線的裝置</value>
   </data>
   <data name="Integrations.Adb.Issues.NoPermissionsDescription" xml:space="preserve">
-    <value>Macro Deck 沒有與此裝置通訊的作業系統權限。在 Linux 上請安裝 platform-tools 的 udev 規則；在 Windows 上請安裝該裝置的 OEM USB 驅動程式。</value>
+    <value>DeckLink 沒有與此裝置通訊的作業系統權限。在 Linux 上請安裝 platform-tools 的 udev 規則；在 Windows 上請安裝該裝置的 OEM USB 驅動程式。</value>
   </data>
   <data name="Integrations.Adb.Issues.UnauthorizedDescription" xml:space="preserve">
-    <value>請在裝置螢幕上接受 RSA 授權提示，以允許 Macro Deck 控制該裝置。</value>
+    <value>請在裝置螢幕上接受 RSA 授權提示，以允許 DeckLink 控制該裝置。</value>
   </data>
   <data name="Integrations.Adb.Issues.UnauthorizedTitle" xml:space="preserve">
     <value>{device} 需要授權</value>
@@ -4874,7 +4874,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>開啟 Window Spy</value>
   </data>
   <data name="Integrations.AutoHotkey.Actions.Restart.Description" xml:space="preserve">
-    <value>停止由 Macro Deck 啟動的 AutoHotkey 指令碼，並以新參數重新啟動。若指令碼未在執行，則直接啟動。</value>
+    <value>停止由 DeckLink 啟動的 AutoHotkey 指令碼，並以新參數重新啟動。若指令碼未在執行，則直接啟動。</value>
   </data>
   <data name="Integrations.AutoHotkey.Actions.Restart.Name" xml:space="preserve">
     <value>重新啟動 AutoHotkey 指令碼</value>
@@ -4898,13 +4898,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>執行 AutoHotkey 指令碼</value>
   </data>
   <data name="Integrations.AutoHotkey.Actions.Stop.Description" xml:space="preserve">
-    <value>停止由 Macro Deck 啟動的 AutoHotkey 指令碼。會先要求指令碼自行關閉，若未關閉則強制結束。</value>
+    <value>停止由 DeckLink 啟動的 AutoHotkey 指令碼。會先要求指令碼自行關閉，若未關閉則強制結束。</value>
   </data>
   <data name="Integrations.AutoHotkey.Actions.Stop.Name" xml:space="preserve">
     <value>停止 AutoHotkey 指令碼</value>
   </data>
   <data name="Integrations.AutoHotkey.Actions.Toggle.Description" xml:space="preserve">
-    <value>若 Macro Deck 未在執行該 AutoHotkey 指令碼，則啟動它；若正在執行，則停止它。</value>
+    <value>若 DeckLink 未在執行該 AutoHotkey 指令碼，則啟動它；若正在執行，則停止它。</value>
   </data>
   <data name="Integrations.AutoHotkey.Actions.Toggle.Name" xml:space="preserve">
     <value>切換 AutoHotkey 指令碼</value>
@@ -4913,7 +4913,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>自動尋找</value>
   </data>
   <data name="Integrations.AutoHotkey.Config.Description" xml:space="preserve">
-    <value>Macro Deck 會使用此電腦上安裝的 AutoHotkey v2 執行 AutoHotkey 指令碼。</value>
+    <value>DeckLink 會使用此電腦上安裝的 AutoHotkey v2 執行 AutoHotkey 指令碼。</value>
   </data>
   <data name="Integrations.AutoHotkey.Config.DetectedExecutableLabel" xml:space="preserve">
     <value>使用中的 AutoHotkey</value>
@@ -4940,7 +4940,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此檔案不存在。</value>
   </data>
   <data name="Integrations.AutoHotkey.Config.ExecutableNotVersion2" xml:space="preserve">
-    <value>這不是 AutoHotkey v2。Macro Deck 僅支援 AutoHotkey v2。</value>
+    <value>這不是 AutoHotkey v2。DeckLink 僅支援 AutoHotkey v2。</value>
   </data>
   <data name="Integrations.AutoHotkey.Config.ExecutablePathDescription" xml:space="preserve">
     <value>AutoHotkey v2 安裝（例如可攜版）中的 AutoHotkey64.exe 或 AutoHotkey32.exe。</value>
@@ -4949,7 +4949,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>執行檔</value>
   </data>
   <data name="Integrations.AutoHotkey.Config.GracePeriodDescription" xml:space="preserve">
-    <value>正在停止的 AutoHotkey 指令碼在被 Macro Deck 強制結束前，可執行其結束常式的時間長度。</value>
+    <value>正在停止的 AutoHotkey 指令碼在被 DeckLink 強制結束前，可執行其結束常式的時間長度。</value>
   </data>
   <data name="Integrations.AutoHotkey.Config.GracePeriodLabel" xml:space="preserve">
     <value>停止寬限期（秒）</value>
@@ -5055,7 +5055,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>結束代碼</value>
   </data>
   <data name="Integrations.AutoHotkey.Events.ExitedDescription" xml:space="preserve">
-    <value>由 Macro Deck 啟動的 AutoHotkey 指令碼已結束。</value>
+    <value>由 DeckLink 啟動的 AutoHotkey 指令碼已結束。</value>
   </data>
   <data name="Integrations.AutoHotkey.Events.ExitedName" xml:space="preserve">
     <value>AutoHotkey 指令碼已結束</value>
@@ -5085,27 +5085,27 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>AutoHotkey 指令碼</value>
   </data>
   <data name="Integrations.AutoHotkey.Events.StartedDescription" xml:space="preserve">
-    <value>由 Macro Deck 啟動的 AutoHotkey 指令碼正在執行。</value>
+    <value>由 DeckLink 啟動的 AutoHotkey 指令碼正在執行。</value>
   </data>
   <data name="Integrations.AutoHotkey.Events.StartedName" xml:space="preserve">
     <value>AutoHotkey 指令碼已啟動</value>
   </data>
   <data name="Integrations.AutoHotkey.Helper.NoAnswer" xml:space="preserve">
-    <value>Macro Deck 未能及時回應。</value>
+    <value>DeckLink 未能及時回應。</value>
   </data>
   <data name="Integrations.AutoHotkey.Helper.RequestRejected" xml:space="preserve">
-    <value>Macro Deck 拒絕了此要求，因為指令碼傳送的訊息過多或某則訊息過長。</value>
+    <value>DeckLink 拒絕了此要求，因為指令碼傳送的訊息過多或某則訊息過長。</value>
   </data>
   <data name="Integrations.AutoHotkey.Helper.VariableInvalidName" xml:space="preserve">
-    <value>{name} 不是有效的 Macro Deck 變數名稱。</value>
+    <value>{name} 不是有效的 DeckLink 變數名稱。</value>
     <comment>[name:string]</comment>
   </data>
   <data name="Integrations.AutoHotkey.Helper.VariableNotFound" xml:space="preserve">
-    <value>找不到 Macro Deck 變數 {name}。</value>
+    <value>找不到 DeckLink 變數 {name}。</value>
     <comment>[name:string]</comment>
   </data>
   <data name="Integrations.AutoHotkey.Helper.VariableUnavailable" xml:space="preserve">
-    <value>目前無法讀取 Macro Deck 變數 {name}。</value>
+    <value>目前無法讀取 DeckLink 變數 {name}。</value>
     <comment>[name:string]</comment>
   </data>
   <data name="Integrations.AutoHotkey.InlineCodeName" xml:space="preserve">
@@ -5131,7 +5131,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>重試</value>
   </data>
   <data name="Integrations.AutoHotkey.Issues.LibraryUnreadableDescription" xml:space="preserve">
-    <value>已儲存的 AutoHotkey 指令碼清單已損毀。在能再次讀取之前，Macro Deck 不會變更它；請還原備份以復原。</value>
+    <value>已儲存的 AutoHotkey 指令碼清單已損毀。在能再次讀取之前，DeckLink 不會變更它；請還原備份以復原。</value>
   </data>
   <data name="Integrations.AutoHotkey.Issues.LibraryUnreadableTitle" xml:space="preserve">
     <value>無法讀取 AutoHotkey 指令碼</value>
@@ -5149,7 +5149,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>AutoHotkey 無法啟動</value>
   </data>
   <data name="Integrations.AutoHotkey.Issues.NotVersion2Description" xml:space="preserve">
-    <value>在此電腦上找到的 AutoHotkey 不是第 2 版。Macro Deck 僅支援 AutoHotkey v2。</value>
+    <value>在此電腦上找到的 AutoHotkey 不是第 2 版。DeckLink 僅支援 AutoHotkey v2。</value>
   </data>
   <data name="Integrations.AutoHotkey.Issues.NotVersion2Title" xml:space="preserve">
     <value>需要 AutoHotkey v2</value>
@@ -5158,7 +5158,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>請啟用 AutoHotkey 整合並安裝 AutoHotkey v2。</value>
   </data>
   <data name="Integrations.AutoHotkey.Migration.TemplatePlaceholders" xml:space="preserve">
-    <value>此程式碼使用了 Macro Deck 2 的變數預留位置，這些預留位置已不再填入。請將值作為參數傳遞，並使用 MacroDeck.Params 或 MacroDeck.GetVar 讀取。</value>
+    <value>此程式碼使用了 DeckLink 2 的變數預留位置，這些預留位置已不再填入。請將值作為參數傳遞，並使用 MacroDeck.Params 或 MacroDeck.GetVar 讀取。</value>
   </data>
   <data name="Integrations.AutoHotkey.Page.CheckSyntaxButton" xml:space="preserve">
     <value>檢查語法</value>
@@ -5298,10 +5298,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法讀取此指令碼，因此無法變更。請還原備份以復原。</value>
   </data>
   <data name="Integrations.AutoHotkey.Page.StartWithMacroDeckDescription" xml:space="preserve">
-    <value>每次 Macro Deck 啟動時都啟動此指令碼，例如用於應隨時可用的熱鍵。</value>
+    <value>每次 DeckLink 啟動時都啟動此指令碼，例如用於應隨時可用的熱鍵。</value>
   </data>
   <data name="Integrations.AutoHotkey.Page.StartWithMacroDeckLabel" xml:space="preserve">
-    <value>隨 Macro Deck 一起啟動</value>
+    <value>隨 DeckLink 一起啟動</value>
   </data>
   <data name="Integrations.AutoHotkey.Page.StatusExited" xml:space="preserve">
     <value>已結束，代碼 {code}</value>
@@ -5336,7 +5336,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>指令碼大於 1 MiB，無法儲存。</value>
   </data>
   <data name="Integrations.AutoHotkey.Page.UploadFailed" xml:space="preserve">
-    <value>最新的變更未能送達 Macro Deck。在編輯器能傳送這些變更之前，無法儲存。</value>
+    <value>最新的變更未能送達 DeckLink。在編輯器能傳送這些變更之前，無法儲存。</value>
   </data>
   <data name="Integrations.AutoHotkey.Page.WorkingDirectoryDescription" xml:space="preserve">
     <value>指令碼啟動時所在的資料夾。留空則每次執行都使用暫存資料夾。</value>
@@ -5363,7 +5363,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>讓指令碼可以使用 MacroDeck.SetVar、GetVar、Notify、SetResult 和 Log。</value>
   </data>
   <data name="Integrations.AutoHotkey.Parameters.IncludeHelperLabel" xml:space="preserve">
-    <value>包含 Macro Deck 輔助功能</value>
+    <value>包含 DeckLink 輔助功能</value>
   </data>
   <data name="Integrations.AutoHotkey.Parameters.OutputVariableDescription" xml:space="preserve">
     <value>接收指令碼透過 MacroDeck.SetResult 設定的文字；若未設定，則接收指令碼的輸出。</value>
@@ -5399,7 +5399,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>指令碼庫中的 AutoHotkey 指令碼</value>
   </data>
   <data name="Integrations.AutoHotkey.Parameters.TimeoutDescription" xml:space="preserve">
-    <value>指令碼執行超過此時間時，Macro Deck 會將其停止。最長 9 分鐘。</value>
+    <value>指令碼執行超過此時間時，DeckLink 會將其停止。最長 9 分鐘。</value>
   </data>
   <data name="Integrations.AutoHotkey.Parameters.TimeoutLabel" xml:space="preserve">
     <value>逾時</value>
@@ -5487,7 +5487,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>開始時間範圍</value>
   </data>
   <data name="Integrations.Calendar.Actions.RefreshCalendars.Description" xml:space="preserve">
-    <value>立即讀取所有已連線行事曆的活動，而不是等待下一次更新。Macro Deck 通常每五分鐘更新一次。</value>
+    <value>立即讀取所有已連線行事曆的活動，而不是等待下一次更新。DeckLink 通常每五分鐘更新一次。</value>
   </data>
   <data name="Integrations.Calendar.Actions.RefreshCalendars.Name" xml:space="preserve">
     <value>重新整理行事曆</value>
@@ -5637,22 +5637,22 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>面板</value>
   </data>
   <data name="Integrations.Delegation.Actions.InstanceDescription" xml:space="preserve">
-    <value>由哪一台 Macro Deck 執行指令碼。留空時會使用唯一已設定的那一台。</value>
+    <value>由哪一台 DeckLink 執行指令碼。留空時會使用唯一已設定的那一台。</value>
   </data>
   <data name="Integrations.Delegation.Actions.InstanceLabel" xml:space="preserve">
-    <value>Macro Deck</value>
+    <value>DeckLink</value>
   </data>
   <data name="Integrations.Delegation.Actions.InstancePlaceholder" xml:space="preserve">
-    <value>第一台已設定的 Macro Deck</value>
+    <value>第一台已設定的 DeckLink</value>
   </data>
   <data name="Integrations.Delegation.Actions.RunRemoteScriptDescription" xml:space="preserve">
-    <value>在另一台 Macro Deck 上執行指令碼，並等待其完成。</value>
+    <value>在另一台 DeckLink 上執行指令碼，並等待其完成。</value>
   </data>
   <data name="Integrations.Delegation.Actions.RunRemoteScriptName" xml:space="preserve">
     <value>在另一台電腦上執行指令碼</value>
   </data>
   <data name="Integrations.Delegation.Actions.ScriptDescription" xml:space="preserve">
-    <value>要在該 Macro Deck 上執行的指令碼。</value>
+    <value>要在該 DeckLink 上執行的指令碼。</value>
   </data>
   <data name="Integrations.Delegation.Actions.ScriptLabel" xml:space="preserve">
     <value>指令碼</value>
@@ -5664,31 +5664,31 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>逾時</value>
   </data>
   <data name="Integrations.Delegation.Config.AddressDescription" xml:space="preserve">
-    <value>另一台 Macro Deck 的位址，例如 {example}。</value>
+    <value>另一台 DeckLink 的位址，例如 {example}。</value>
   </data>
   <data name="Integrations.Delegation.Config.AddressLabel" xml:space="preserve">
     <value>位址</value>
   </data>
   <data name="Integrations.Delegation.Config.AddressRequired" xml:space="preserve">
-    <value>請輸入另一台 Macro Deck 的位址，例如 {example}。</value>
+    <value>請輸入另一台 DeckLink 的位址，例如 {example}。</value>
   </data>
   <data name="Integrations.Delegation.Config.CertificateNotValidated" xml:space="preserve">
     <value>無法驗證 {host} 提供的憑證。請將它加入作業系統的憑證存放區並設為信任，或在本機網路上使用 http://。</value>
   </data>
   <data name="Integrations.Delegation.Config.ConnectionDescription" xml:space="preserve">
-    <value>在另一台執行 Macro Deck 的電腦上執行指令碼。請在另一台電腦的連線設定中查看其位址；密碼會以加密方式儲存，並在您繼續時傳送一次。</value>
+    <value>在另一台執行 DeckLink 的電腦上執行指令碼。請在另一台電腦的連線設定中查看其位址；密碼會以加密方式儲存，並在您繼續時傳送一次。</value>
   </data>
   <data name="Integrations.Delegation.Config.ConnectionTitle" xml:space="preserve">
-    <value>連線到另一台 Macro Deck</value>
+    <value>連線到另一台 DeckLink</value>
   </data>
   <data name="Integrations.Delegation.Config.Forbidden" xml:space="preserve">
-    <value>此帳戶無法管理該 Macro Deck。</value>
+    <value>此帳戶無法管理該 DeckLink。</value>
   </data>
   <data name="Integrations.Delegation.Config.InvalidCredentials" xml:space="preserve">
-    <value>另一台 Macro Deck 拒絕了此使用者名稱或密碼。</value>
+    <value>另一台 DeckLink 拒絕了此使用者名稱或密碼。</value>
   </data>
   <data name="Integrations.Delegation.Config.NotMacroDeck" xml:space="preserve">
-    <value>該位址有回應，但不是 Macro Deck。</value>
+    <value>該位址有回應，但不是 DeckLink。</value>
   </data>
   <data name="Integrations.Delegation.Config.PasswordDescription" xml:space="preserve">
     <value>以加密方式儲存。在您繼續時會透過本機網路傳送一次。</value>
@@ -5697,50 +5697,50 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>密碼</value>
   </data>
   <data name="Integrations.Delegation.Config.PasswordRequired" xml:space="preserve">
-    <value>請輸入用於登入另一台 Macro Deck 的密碼。</value>
+    <value>請輸入用於登入另一台 DeckLink 的密碼。</value>
   </data>
   <data name="Integrations.Delegation.Config.RateLimitedMinutes.One" xml:space="preserve">
-    <value>另一台 Macro Deck 因登入失敗次數過多已被鎖定。請在 {count} 分鐘後再試。</value>
+    <value>另一台 DeckLink 因登入失敗次數過多已被鎖定。請在 {count} 分鐘後再試。</value>
     <comment>[plural]</comment>
   </data>
   <data name="Integrations.Delegation.Config.RateLimitedMinutes.Other" xml:space="preserve">
-    <value>另一台 Macro Deck 因登入失敗次數過多已被鎖定。請在 {count} 分鐘後再試。</value>
+    <value>另一台 DeckLink 因登入失敗次數過多已被鎖定。請在 {count} 分鐘後再試。</value>
     <comment>[plural]</comment>
   </data>
   <data name="Integrations.Delegation.Config.RateLimitedSeconds.One" xml:space="preserve">
-    <value>另一台 Macro Deck 因登入失敗次數過多已被鎖定。請在 {count} 秒後再試。</value>
+    <value>另一台 DeckLink 因登入失敗次數過多已被鎖定。請在 {count} 秒後再試。</value>
     <comment>[plural]</comment>
   </data>
   <data name="Integrations.Delegation.Config.RateLimitedSeconds.Other" xml:space="preserve">
-    <value>另一台 Macro Deck 因登入失敗次數過多已被鎖定。請在 {count} 秒後再試。</value>
+    <value>另一台 DeckLink 因登入失敗次數過多已被鎖定。請在 {count} 秒後再試。</value>
     <comment>[plural]</comment>
   </data>
   <data name="Integrations.Delegation.Config.SameMachine" xml:space="preserve">
-    <value>這是此 Macro Deck。請輸入另一台電腦的位址。</value>
+    <value>這是此 DeckLink。請輸入另一台電腦的位址。</value>
   </data>
   <data name="Integrations.Delegation.Config.UnknownStepError" xml:space="preserve">
     <value>未知的步驟</value>
   </data>
   <data name="Integrations.Delegation.Config.Unreachable" xml:space="preserve">
-    <value>無法連線到 {host} 上的 Macro Deck。請檢查位址，並確認它正在執行。預設連接埠為 8193。</value>
+    <value>無法連線到 {host} 上的 DeckLink。請檢查位址，並確認它正在執行。預設連接埠為 8193。</value>
   </data>
   <data name="Integrations.Delegation.Config.UsernameDescription" xml:space="preserve">
-    <value>另一台 Macro Deck 上具有執行指令碼權限的帳戶。</value>
+    <value>另一台 DeckLink 上具有執行指令碼權限的帳戶。</value>
   </data>
   <data name="Integrations.Delegation.Config.UsernameLabel" xml:space="preserve">
     <value>使用者名稱</value>
   </data>
   <data name="Integrations.Delegation.Config.UsernameRequired" xml:space="preserve">
-    <value>請輸入用於登入另一台 Macro Deck 的使用者名稱。</value>
+    <value>請輸入用於登入另一台 DeckLink 的使用者名稱。</value>
   </data>
   <data name="Integrations.Delegation.Config.ImportSharedVariablesLabel" xml:space="preserve">
     <value>匯入共用變數</value>
   </data>
   <data name="Integrations.Delegation.Config.ImportSharedVariablesDescription" xml:space="preserve">
-    <value>讓另一台 Macro Deck 上共用的變數可在此使用，並以其電腦名稱命名，例如 otherpc_obs_streaming。</value>
+    <value>讓另一台 DeckLink 上共用的變數可在此使用，並以其電腦名稱命名，例如 otherpc_obs_streaming。</value>
   </data>
   <data name="Integrations.Delegation.Errors.Ambiguous" xml:space="preserve">
-    <value>請選擇要執行指令碼的 Macro Deck。</value>
+    <value>請選擇要執行指令碼的 DeckLink。</value>
   </data>
   <data name="Integrations.Delegation.Errors.CannotRunScripts" xml:space="preserve">
     <value>此帳戶無法在 {label} 上執行指令碼。</value>
@@ -5758,10 +5758,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>執行此操作會透過 {label} 形成委派循環。</value>
   </data>
   <data name="Integrations.Delegation.Errors.InputsNotApplied" xml:space="preserve">
-    <value>{label} 執行了「{script}」，但未套用輸入 {inputs}。這些輸入可能已在該電腦上被重新命名或移除，或該電腦執行的 Macro Deck 版本不支援指令碼輸入。</value>
+    <value>{label} 執行了「{script}」，但未套用輸入 {inputs}。這些輸入可能已在該電腦上被重新命名或移除，或該電腦執行的 DeckLink 版本不支援指令碼輸入。</value>
   </data>
   <data name="Integrations.Delegation.Errors.InstanceNotFound" xml:space="preserve">
-    <value>所選的 Macro Deck 已不再設定。</value>
+    <value>所選的 DeckLink 已不再設定。</value>
   </data>
   <data name="Integrations.Delegation.Errors.LockedOut" xml:space="preserve">
     <value>{label} 因多次登入失敗而暫時鎖定。請稍後再試。</value>
@@ -5770,10 +5770,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>未選取指令碼。</value>
   </data>
   <data name="Integrations.Delegation.Errors.NoneConfigured" xml:space="preserve">
-    <value>沒有已設定可委派的 Macro Deck。</value>
+    <value>沒有已設定可委派的 DeckLink。</value>
   </data>
   <data name="Integrations.Delegation.Errors.NotConfigured" xml:space="preserve">
-    <value>Macro Deck 委派未設定。</value>
+    <value>DeckLink 委派未設定。</value>
   </data>
   <data name="Integrations.Delegation.Errors.RunTimedOut" xml:space="preserve">
     <value>在 {label} 上執行指令碼逾時。</value>
@@ -5797,37 +5797,37 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>{label} 傳回了未預期的錯誤。</value>
   </data>
   <data name="Integrations.Delegation.Issues.CredentialsRejectedDescription" xml:space="preserve">
-    <value>Macro Deck 已無法登入 {label}。請使用目前的密碼重新執行設定。</value>
+    <value>DeckLink 已無法登入 {label}。請使用目前的密碼重新執行設定。</value>
   </data>
   <data name="Integrations.Delegation.Issues.CredentialsRejectedTitle" xml:space="preserve">
     <value>登入 {label} 遭到拒絕</value>
   </data>
   <data name="Integrations.Delegation.Issues.DuplicateDescription" xml:space="preserve">
-    <value>「{title}」是同一台 Macro Deck 較舊的連線，不會被使用。請在下方的設定清單中將其移除。</value>
+    <value>「{title}」是同一台 DeckLink 較舊的連線，不會被使用。請在下方的設定清單中將其移除。</value>
   </data>
   <data name="Integrations.Delegation.Issues.DuplicateTitle" xml:space="preserve">
-    <value>Macro Deck 被設定了兩次</value>
+    <value>DeckLink 被設定了兩次</value>
   </data>
   <data name="Integrations.Delegation.Issues.OpenSetupAction" xml:space="preserve">
     <value>開啟設定</value>
   </data>
   <data name="Integrations.Delegation.Issues.SelfDelegationDescription" xml:space="preserve">
-    <value>此設定指向它所在的 Macro Deck，會形成委派循環。請使用另一台電腦的位址重新執行設定。</value>
+    <value>此設定指向它所在的 DeckLink，會形成委派循環。請使用另一台電腦的位址重新執行設定。</value>
   </data>
   <data name="Integrations.Delegation.Issues.SelfDelegationTitle" xml:space="preserve">
-    <value>{label} 指向此 Macro Deck</value>
+    <value>{label} 指向此 DeckLink</value>
   </data>
   <data name="Integrations.Delegation.Issues.SignInAgainAction" xml:space="preserve">
     <value>重新登入</value>
   </data>
   <data name="Integrations.Delegation.Issues.ThrottledDescription" xml:space="preserve">
-    <value>登入失敗次數過多。鎖定期限過後，Macro Deck 會自動再次嘗試。</value>
+    <value>登入失敗次數過多。鎖定期限過後，DeckLink 會自動再次嘗試。</value>
   </data>
   <data name="Integrations.Delegation.Issues.ThrottledTitle" xml:space="preserve">
     <value>{label} 暫時被鎖定</value>
   </data>
   <data name="Integrations.Delegation.Issues.UnreachableDescription" xml:space="preserve">
-    <value>Macro Deck 已有一段時間無法連線到 {label}。Macro Deck 會在背景持續嘗試。</value>
+    <value>DeckLink 已有一段時間無法連線到 {label}。DeckLink 會在背景持續嘗試。</value>
   </data>
   <data name="Integrations.Delegation.Issues.UnreachableTitle" xml:space="preserve">
     <value>{label} 已長時間無法連線</value>
@@ -5844,7 +5844,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>名稱已被其他變數使用、名稱過長，或共用變數過多：{names}</value>
   </data>
   <data name="Integrations.Delegation.Name" xml:space="preserve">
-    <value>Macro Deck Delegate</value>
+    <value>DeckLink Delegate</value>
   </data>
   <data name="Integrations.Detail.ActionsTab" xml:space="preserve">
     <value>動作</value>
@@ -6031,7 +6031,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>自動增益控制</value>
   </data>
   <data name="Integrations.Discord.Actions.ClearRichPresence.Description" xml:space="preserve">
-    <value>移除 Macro Deck 設定在您個人資料上的活動</value>
+    <value>移除 DeckLink 設定在您個人資料上的活動</value>
   </data>
   <data name="Integrations.Discord.Actions.ClearRichPresence.Name" xml:space="preserve">
     <value>清除豐富狀態</value>
@@ -6280,16 +6280,16 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>開啟</value>
   </data>
   <data name="Integrations.Discord.Config.AccessDeniedBlocked" xml:space="preserve">
-    <value>儘管 Macro Deck 與 Discord 以相同權限執行，Windows 仍封鎖了與 Discord 的連線。可能是安全性軟體造成的：請在安全性軟體中允許 Macro Deck，然後再試一次。</value>
+    <value>儘管 DeckLink 與 Discord 以相同權限執行，Windows 仍封鎖了與 Discord 的連線。可能是安全性軟體造成的：請在安全性軟體中允許 DeckLink，然後再試一次。</value>
   </data>
   <data name="Integrations.Discord.Config.AccessDeniedOtherProgram" xml:space="preserve">
-    <value>{program} 佔用了 Discord 的連線，因此 Macro Deck 無法連線到 Discord。請關閉該程式，重新啟動 Discord 後再試一次。</value>
+    <value>{program} 佔用了 Discord 的連線，因此 DeckLink 無法連線到 Discord。請關閉該程式，重新啟動 Discord 後再試一次。</value>
   </data>
   <data name="Integrations.Discord.Config.AccessDeniedOtherSession" xml:space="preserve">
-    <value>Discord 正以其他 Windows 使用者身分或在其他 Windows 工作階段中執行。請以與 Macro Deck 相同的使用者身分並在同一工作階段中啟動 Discord，然後再試一次。</value>
+    <value>Discord 正以其他 Windows 使用者身分或在其他 Windows 工作階段中執行。請以與 DeckLink 相同的使用者身分並在同一工作階段中啟動 Discord，然後再試一次。</value>
   </data>
   <data name="Integrations.Discord.Config.AccessDeniedUnknown" xml:space="preserve">
-    <value>Discord 拒絕了連線，Macro Deck 無法判斷原因。請確認 Macro Deck 與 Discord 是否以相同使用者身分和相同權限執行，以及是否有安全性軟體封鎖 Macro Deck，然後再試一次。</value>
+    <value>Discord 拒絕了連線，DeckLink 無法判斷原因。請確認 DeckLink 與 Discord 是否以相同使用者身分和相同權限執行，以及是否有安全性軟體封鎖 DeckLink，然後再試一次。</value>
   </data>
   <data name="Integrations.Discord.Config.AuthorizationDeclined" xml:space="preserve">
     <value>Discord 拒絕了授權：{details}</value>
@@ -6352,10 +6352,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>Discord 登入失敗：{details}</value>
   </data>
   <data name="Integrations.Discord.Config.OnlyRichPresenceServer" xml:space="preserve">
-    <value>只找到 Discord 豐富狀態服務，未找到 Discord 桌面應用程式。Vesktop、Equibop 或 Legcord 等用戶端會分享遊戲活動，但 Macro Deck 無法控制它們。請啟動官方的 Discord 桌面應用程式後再試一次。</value>
+    <value>只找到 Discord 豐富狀態服務，未找到 Discord 桌面應用程式。Vesktop、Equibop 或 Legcord 等用戶端會分享遊戲活動，但 DeckLink 無法控制它們。請啟動官方的 Discord 桌面應用程式後再試一次。</value>
   </data>
   <data name="Integrations.Discord.Config.PrivilegeMismatch" xml:space="preserve">
-    <value>Discord 拒絕了連線。Macro Deck 與 Discord 必須以相同權限執行：若其中一方以「以系統管理員身分執行」啟動，請將兩者都以相同方式啟動。</value>
+    <value>Discord 拒絕了連線。DeckLink 與 Discord 必須以相同權限執行：若其中一方以「以系統管理員身分執行」啟動，請將兩者都以相同方式啟動。</value>
   </data>
   <data name="Integrations.Discord.Config.RedirectUriInstruction" xml:space="preserve">
     <value>請開啟 OAuth2，並新增此完全相同的重新導向 URI。系統絕不會開啟該位址，Discord 只會檢查它是否已登錄：</value>
@@ -6367,7 +6367,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>Discord 拒絕了此要求。請確認用戶端 ID 屬於既有的應用程式。</value>
   </data>
   <data name="Integrations.Discord.Config.ScopeProblem" xml:space="preserve">
-    <value>Discord 拒絕了 Macro Deck 所需的權限。請確認您位於您所輸入用戶端 ID 的應用程式團隊中，因為 RPC 權限只會授予您自己的應用程式。</value>
+    <value>Discord 拒絕了 DeckLink 所需的權限。請確認您位於您所輸入用戶端 ID 的應用程式團隊中，因為 RPC 權限只會授予您自己的應用程式。</value>
   </data>
   <data name="Integrations.Discord.Config.UnknownStep" xml:space="preserve">
     <value>未知的步驟</value>
@@ -6406,7 +6406,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>頻道</value>
   </data>
   <data name="Integrations.Discord.Events.ConnectedDescription" xml:space="preserve">
-    <value>Macro Deck 已連線到 Discord 用戶端。</value>
+    <value>DeckLink 已連線到 Discord 用戶端。</value>
   </data>
   <data name="Integrations.Discord.Events.ConnectedName" xml:space="preserve">
     <value>已連線</value>
@@ -6547,34 +6547,34 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>語音連線狀態已變更</value>
   </data>
   <data name="Integrations.Discord.Issues.AccessDeniedBlockedDescription" xml:space="preserve">
-    <value>儘管 Macro Deck 與 Discord 以相同權限執行，Windows 仍封鎖與 Discord 的連線。可能是安全性軟體造成的：請在安全性軟體中允許 Macro Deck。</value>
+    <value>儘管 DeckLink 與 Discord 以相同權限執行，Windows 仍封鎖與 Discord 的連線。可能是安全性軟體造成的：請在安全性軟體中允許 DeckLink。</value>
   </data>
   <data name="Integrations.Discord.Issues.AccessDeniedBlockedResolution" xml:space="preserve">
-    <value>請在安全性軟體中允許 Macro Deck，然後重新連線。</value>
+    <value>請在安全性軟體中允許 DeckLink，然後重新連線。</value>
   </data>
   <data name="Integrations.Discord.Issues.AccessDeniedOtherProgramDescription" xml:space="preserve">
-    <value>{program} 佔用了 Discord 的連線，因此 Macro Deck 無法連線到 Discord。請關閉該程式並重新啟動 Discord。</value>
+    <value>{program} 佔用了 Discord 的連線，因此 DeckLink 無法連線到 Discord。請關閉該程式並重新啟動 Discord。</value>
   </data>
   <data name="Integrations.Discord.Issues.AccessDeniedOtherProgramResolution" xml:space="preserve">
     <value>請關閉 {program}，重新啟動 Discord，然後重新連線。</value>
   </data>
   <data name="Integrations.Discord.Issues.AccessDeniedOtherSessionDescription" xml:space="preserve">
-    <value>Discord 正以其他 Windows 使用者身分或在其他 Windows 工作階段中執行，因此不會與 Macro Deck 通訊。請以與 Macro Deck 相同的使用者身分並在同一工作階段中啟動 Discord。</value>
+    <value>Discord 正以其他 Windows 使用者身分或在其他 Windows 工作階段中執行，因此不會與 DeckLink 通訊。請以與 DeckLink 相同的使用者身分並在同一工作階段中啟動 Discord。</value>
   </data>
   <data name="Integrations.Discord.Issues.AccessDeniedOtherSessionResolution" xml:space="preserve">
-    <value>請以與 Macro Deck 相同的 Windows 使用者身分並在同一工作階段中啟動 Discord，然後重新連線。</value>
+    <value>請以與 DeckLink 相同的 Windows 使用者身分並在同一工作階段中啟動 Discord，然後重新連線。</value>
   </data>
   <data name="Integrations.Discord.Issues.AccessDeniedUnknownDescription" xml:space="preserve">
-    <value>對 Discord 的存取遭到拒絕，Macro Deck 無法判斷原因。請確認 Macro Deck 與 Discord 是否以相同使用者身分和相同權限執行，以及是否有安全性軟體封鎖 Macro Deck。</value>
+    <value>對 Discord 的存取遭到拒絕，DeckLink 無法判斷原因。請確認 DeckLink 與 Discord 是否以相同使用者身分和相同權限執行，以及是否有安全性軟體封鎖 DeckLink。</value>
   </data>
   <data name="Integrations.Discord.Issues.AccessDeniedUnknownResolution" xml:space="preserve">
-    <value>請以相同使用者身分和相同權限執行 Macro Deck 與 Discord，檢查安全性軟體，然後重新連線。</value>
+    <value>請以相同使用者身分和相同權限執行 DeckLink 與 Discord，檢查安全性軟體，然後重新連線。</value>
   </data>
   <data name="Integrations.Discord.Issues.PrivilegeMismatchDescription" xml:space="preserve">
-    <value>Discord 正在執行，但不會與 Macro Deck 通訊。這是因為兩者以不同的權限執行：若其中一個以系統管理員身分啟動，請以相同方式啟動兩者。</value>
+    <value>Discord 正在執行，但不會與 DeckLink 通訊。這是因為兩者以不同的權限執行：若其中一個以系統管理員身分啟動，請以相同方式啟動兩者。</value>
   </data>
   <data name="Integrations.Discord.Issues.PrivilegeMismatchResolution" xml:space="preserve">
-    <value>請以相同權限重新啟動 Macro Deck 和 Discord，然後重新連線。</value>
+    <value>請以相同權限重新啟動 DeckLink 和 Discord，然後重新連線。</value>
   </data>
   <data name="Integrations.Discord.Issues.PrivilegeMismatchTitle" xml:space="preserve">
     <value>Discord 拒絕了連線</value>
@@ -6586,7 +6586,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>Discord 授權已過期</value>
   </data>
   <data name="Integrations.Discord.Issues.ReauthorizeResolution" xml:space="preserve">
-    <value>請在 Discord 中重新授權 Macro Deck。</value>
+    <value>請在 Discord 中重新授權 DeckLink。</value>
   </data>
   <data name="Integrations.Discord.Issues.ReconnectAction" xml:space="preserve">
     <value>重新連線</value>
@@ -7359,7 +7359,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>以加密方式儲存，且只會傳送給 Google。</value>
   </data>
   <data name="Integrations.GoogleCalendar.Config.ConnectDescription" xml:space="preserve">
-    <value>Macro Deck 會透過您自己的 Google Cloud OAuth 用戶端讀取您的行事曆。在您按下「繼續」前不會進行任何檢查；按下後會在瀏覽器中開啟 Google 登入頁面。</value>
+    <value>DeckLink 會透過您自己的 Google Cloud OAuth 用戶端讀取您的行事曆。在您按下「繼續」前不會進行任何檢查；按下後會在瀏覽器中開啟 Google 登入頁面。</value>
   </data>
   <data name="Integrations.GoogleCalendar.Config.ConnectTitle" xml:space="preserve">
     <value>連線 Google 行事曆</value>
@@ -7389,10 +7389,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>Google 未授予存取您行事曆的權限。請重試，並允許此應用程式查看您的行事曆。</value>
   </data>
   <data name="Integrations.GoogleCalendar.Config.MissingRefreshToken" xml:space="preserve">
-    <value>Google 未授予持續存取權，因此 Macro Deck 無法保持登入狀態。請重試；若仍發生，請先在您的 Google 帳戶中移除此應用程式的存取權。</value>
+    <value>Google 未授予持續存取權，因此 DeckLink 無法保持登入狀態。請重試；若仍發生，請先在您的 Google 帳戶中移除此應用程式的存取權。</value>
   </data>
   <data name="Integrations.GoogleCalendar.Config.RedirectUriInstruction" xml:space="preserve">
-    <value>Google 會將登入結果傳回本電腦上 Macro Deck 的此位址。桌面應用程式用戶端無需額外設定即可接受：</value>
+    <value>Google 會將登入結果傳回本電腦上 DeckLink 的此位址。桌面應用程式用戶端無需額外設定即可接受：</value>
   </data>
   <data name="Integrations.GoogleCalendar.Config.TokenExchangeFailed" xml:space="preserve">
     <value>Google 未接受此登入。請檢查用戶端 ID 與用戶端機密，然後重試。</value>
@@ -7419,7 +7419,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>Microsoft 登入已取消或未完成。請繼續以重新開啟。</value>
   </data>
   <data name="Integrations.MicrosoftCalendar.Config.CalendarsDescription" xml:space="preserve">
-    <value>只有您在此選擇的行事曆會顯示在 Macro Deck 中。日後若要新增或移除行事曆，請編輯此設定。</value>
+    <value>只有您在此選擇的行事曆會顯示在 DeckLink 中。日後若要新增或移除行事曆，請編輯此設定。</value>
   </data>
   <data name="Integrations.MicrosoftCalendar.Config.CalendarsLabel" xml:space="preserve">
     <value>行事曆</value>
@@ -7434,10 +7434,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>應用程式（用戶端）ID</value>
   </data>
   <data name="Integrations.MicrosoftCalendar.Config.ClientIdPlaceholder" xml:space="preserve">
-    <value>Macro Deck 的應用程式</value>
+    <value>DeckLink 的應用程式</value>
   </data>
   <data name="Integrations.MicrosoftCalendar.Config.ConnectDescription" xml:space="preserve">
-    <value>Macro Deck 會讀取您的 Outlook 與 Microsoft 365 行事曆。按下「繼續」後，會在瀏覽器中使用您的 Microsoft 帳戶登入，並允許 Macro Deck 讀取您的行事曆。個人、工作與學校帳戶皆可使用。</value>
+    <value>DeckLink 會讀取您的 Outlook 與 Microsoft 365 行事曆。按下「繼續」後，會在瀏覽器中使用您的 Microsoft 帳戶登入，並允許 DeckLink 讀取您的行事曆。個人、工作與學校帳戶皆可使用。</value>
   </data>
   <data name="Integrations.MicrosoftCalendar.Config.ConnectTitle" xml:space="preserve">
     <value>連線 Outlook 行事曆</value>
@@ -7446,7 +7446,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此應用程式尚未獲准讀取您的行事曆。請為應用程式新增 Calendars.Read 權限後重試；在組織中，可能需要系統管理員授予該權限。</value>
   </data>
   <data name="Integrations.MicrosoftCalendar.Config.EnterClientId" xml:space="preserve">
-    <value>請輸入有效的應用程式（用戶端）ID，或將欄位留空以使用 Macro Deck 的應用程式。</value>
+    <value>請輸入有效的應用程式（用戶端）ID，或將欄位留空以使用 DeckLink 的應用程式。</value>
   </data>
   <data name="Integrations.MicrosoftCalendar.Config.InvalidTenant" xml:space="preserve">
     <value>請輸入 common、organizations、consumers、租用戶 ID，或 contoso.com 之類的網域。</value>
@@ -7455,7 +7455,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>Microsoft 未授予存取您行事曆的權限。請重試，並允許此應用程式讀取您的行事曆。</value>
   </data>
   <data name="Integrations.MicrosoftCalendar.Config.MissingRefreshToken" xml:space="preserve">
-    <value>Microsoft 未授予持續存取權，因此 Macro Deck 無法保持登入狀態。請重試，並允許此應用程式保持登入。</value>
+    <value>Microsoft 未授予持續存取權，因此 DeckLink 無法保持登入狀態。請重試，並允許此應用程式保持登入。</value>
   </data>
   <data name="Integrations.MicrosoftCalendar.Config.PublicClientRequired" xml:space="preserve">
     <value>Microsoft 要求提供用戶端機密，表示重新導向 URI 被加到了錯誤的平台。請將它加到「行動與桌面應用程式」而非「網頁」下，然後重試。</value>
@@ -7500,7 +7500,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>部分組織只允許系統管理員核准應用程式。此時登入時會要求系統管理員核准，您才能繼續。</value>
   </data>
   <data name="Integrations.MicrosoftCalendar.Config.ClientIdDescription" xml:space="preserve">
-    <value>留空即可透過 Macro Deck 的應用程式登入。若要使用您自己的應用程式，請在 Azure 入口網站的「應用程式註冊」中註冊，且需位於 Microsoft Entra 目錄中；個人 Microsoft 帳戶需要先取得目錄，例如透過免費的 Azure 帳戶。請新增「行動與桌面應用程式」平台，重新導向 URI 為 {redirectUri}，並加入委派權限 Calendars.Read，然後在此輸入該應用程式的應用程式（用戶端）ID。</value>
+    <value>留空即可透過 DeckLink 的應用程式登入。若要使用您自己的應用程式，請在 Azure 入口網站的「應用程式註冊」中註冊，且需位於 Microsoft Entra 目錄中；個人 Microsoft 帳戶需要先取得目錄，例如透過免費的 Azure 帳戶。請新增「行動與桌面應用程式」平台，重新導向 URI 為 {redirectUri}，並加入委派權限 Calendars.Read，然後在此輸入該應用程式的應用程式（用戶端）ID。</value>
   </data>
   <data name="Integrations.HomeAssistant.Actions.Automation.CommandDisable" xml:space="preserve">
     <value>停用</value>
@@ -7674,7 +7674,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>狀態</value>
   </data>
   <data name="Integrations.HomeAssistant.Actions.GetEntityState.Description" xml:space="preserve">
-    <value>將實體的狀態或屬性讀取到 Macro Deck 變數中</value>
+    <value>將實體的狀態或屬性讀取到 DeckLink 變數中</value>
   </data>
   <data name="Integrations.HomeAssistant.Actions.GetEntityState.EntityLabel" xml:space="preserve">
     <value>實體</value>
@@ -7683,7 +7683,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>取得實體狀態</value>
   </data>
   <data name="Integrations.HomeAssistant.Actions.GetEntityState.VariableDescription" xml:space="preserve">
-    <value>要寫入數值的 Macro Deck 變數名稱。</value>
+    <value>要寫入數值的 DeckLink 變數名稱。</value>
   </data>
   <data name="Integrations.HomeAssistant.Actions.GetEntityState.VariableLabel" xml:space="preserve">
     <value>儲存至變數</value>
@@ -7821,7 +7821,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>Home Assistant 驗證說明文件</value>
   </data>
   <data name="Integrations.HomeAssistant.Config.ConnectDescription" xml:space="preserve">
-    <value>Macro Deck 透過 WebSocket API 與 Home Assistant 通訊，需要長期存取權杖。按下「繼續」時會測試連線。</value>
+    <value>DeckLink 透過 WebSocket API 與 Home Assistant 通訊，需要長期存取權杖。按下「繼續」時會測試連線。</value>
   </data>
   <data name="Integrations.HomeAssistant.Config.ConnectTitle" xml:space="preserve">
     <value>連線 Home Assistant</value>
@@ -7833,13 +7833,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>請從您的 Home Assistant 個人資料輸入長期存取權杖。</value>
   </data>
   <data name="Integrations.HomeAssistant.Config.EntitiesDescription" xml:space="preserve">
-    <value>每個被監看的實體都會取得兩個 Macro Deck 變數：其狀態與屬性，並即時更新。可以選擇整個網域或區域、個別實體，或兩者皆選。未被監看的實體仍可用於動作與觸發器。</value>
+    <value>每個被監看的實體都會取得兩個 DeckLink 變數：其狀態與屬性，並即時更新。可以選擇整個網域或區域、個別實體，或兩者皆選。未被監看的實體仍可用於動作與觸發器。</value>
   </data>
   <data name="Integrations.HomeAssistant.Config.EntitiesTitle" xml:space="preserve">
     <value>監看實體</value>
   </data>
   <data name="Integrations.HomeAssistant.Config.InstructionCreateToken" xml:space="preserve">
-    <value>建立權杖，將其命名為 Macro Deck，並只複製一次。</value>
+    <value>建立權杖，將其命名為 DeckLink，並只複製一次。</value>
   </data>
   <data name="Integrations.HomeAssistant.Config.InstructionOpenProfile" xml:space="preserve">
     <value>在 Home Assistant 中開啟您的個人資料，前往「安全性」頁籤，並捲動到「長期存取權杖」。</value>
@@ -7864,7 +7864,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>選擇電池感測器</value>
   </data>
   <data name="Integrations.HomeAssistant.Config.BatteriesDescription" xml:space="preserve">
-    <value>選擇要在 Macro Deck 中顯示為電池裝置的 Home Assistant 電池感測器。全部不勾選則不顯示任何感測器。</value>
+    <value>選擇要在 DeckLink 中顯示為電池裝置的 Home Assistant 電池感測器。全部不勾選則不顯示任何感測器。</value>
   </data>
   <data name="Integrations.HomeAssistant.Config.BatteriesLabel" xml:space="preserve">
     <value>電池感測器</value>
@@ -7939,7 +7939,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>屬性（JSON）</value>
   </data>
   <data name="Integrations.HomeAssistant.Events.ConnectedDescription" xml:space="preserve">
-    <value>Macro Deck 已連線至 Home Assistant。</value>
+    <value>DeckLink 已連線至 Home Assistant。</value>
   </data>
   <data name="Integrations.HomeAssistant.Events.ConnectionCategory" xml:space="preserve">
     <value>連線</value>
@@ -8031,7 +8031,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>開啟設定</value>
   </data>
   <data name="Integrations.HomeAssistant.Issues.UnreachableDescription" xml:space="preserve">
-    <value>Macro Deck 已有一段時間無法連線至 {uri}。Macro Deck 會在背景持續嘗試。</value>
+    <value>DeckLink 已有一段時間無法連線至 {uri}。DeckLink 會在背景持續嘗試。</value>
   </data>
   <data name="Integrations.HomeAssistant.Issues.UnreachableTitle" xml:space="preserve">
     <value>無法連線至 Home Assistant</value>
@@ -8241,13 +8241,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>如果帳戶使用兩步驟驗證，請在電子郵件服務供應商的安全性設定中建立應用程式密碼，並將其輸入為密碼。</value>
   </data>
   <data name="Integrations.Imap.Config.CertificateFailed" xml:space="preserve">
-    <value>無法驗證 {host} 的安全性憑證，因此 Macro Deck 未連線。</value>
+    <value>無法驗證 {host} 的安全性憑證，因此 DeckLink 未連線。</value>
   </data>
   <data name="Integrations.Imap.Config.ConfigurationNamePlaceholder" xml:space="preserve">
     <value>例如：工作</value>
   </data>
   <data name="Integrations.Imap.Config.ConnectDescription" xml:space="preserve">
-    <value>Macro Deck 透過 IMAP 讀取帳戶中的一個資料夾來顯示新郵件。它絕不會變更、移動或刪除郵件。</value>
+    <value>DeckLink 透過 IMAP 讀取帳戶中的一個資料夾來顯示新郵件。它絕不會變更、移動或刪除郵件。</value>
   </data>
   <data name="Integrations.Imap.Config.ConnectTitle" xml:space="preserve">
     <value>連接電子郵件帳戶</value>
@@ -8331,7 +8331,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>使用者名稱</value>
   </data>
   <data name="Integrations.Imap.Issues.CertificateFailedDescription" xml:space="preserve">
-    <value>無法驗證 {host} 的安全性憑證，Macro Deck 不會連線到該伺服器。請在帳戶旁選擇「編輯連線」，並依憑證上的名稱準確輸入伺服器名稱。</value>
+    <value>無法驗證 {host} 的安全性憑證，DeckLink 不會連線到該伺服器。請在帳戶旁選擇「編輯連線」，並依憑證上的名稱準確輸入伺服器名稱。</value>
   </data>
   <data name="Integrations.Imap.Issues.CertificateFailedTitle" xml:space="preserve">
     <value>{account} 的郵件伺服器憑證不受信任</value>
@@ -8364,13 +8364,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>登入失敗。請在帳戶旁選擇「編輯連線」，並輸入目前的密碼或應用程式密碼。</value>
   </data>
   <data name="Integrations.Imap.Status.Unreachable" xml:space="preserve">
-    <value>無法連線到 {host}。Macro Deck 會繼續嘗試。</value>
+    <value>無法連線到 {host}。DeckLink 會繼續嘗試。</value>
   </data>
   <data name="Integrations.Issues.AccessibilityPermissionGranted" xml:space="preserve">
     <value>已授予輔助使用權限。</value>
   </data>
   <data name="Integrations.Issues.ApproveAccessibilityPermission" xml:space="preserve">
-    <value>請在「系統設定 &gt; 隱私權與安全性 &gt; 輔助使用」中核准 Macro Deck。</value>
+    <value>請在「系統設定 &gt; 隱私權與安全性 &gt; 輔助使用」中核准 DeckLink。</value>
   </data>
   <data name="Integrations.Issues.CannotResolveAutomatically" xml:space="preserve">
     <value>此問題無法自動解決。</value>
@@ -8460,7 +8460,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>登入方式</value>
   </data>
   <data name="Integrations.Jellyfin.Config.ConnectDescription" xml:space="preserve">
-    <value>輸入您的 Jellyfin 伺服器位址，以及 Macro Deck 的登入方式。</value>
+    <value>輸入您的 Jellyfin 伺服器位址，以及 DeckLink 的登入方式。</value>
   </data>
   <data name="Integrations.Jellyfin.Config.ConnectTitle" xml:space="preserve">
     <value>連線至 Jellyfin</value>
@@ -8487,10 +8487,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>請輸入位址，例如 http://192.168.1.10:8096。</value>
   </data>
   <data name="Integrations.Jellyfin.Config.InstructionApiKey" xml:space="preserve">
-    <value>由管理員提供的 API 金鑰，可讓 Macro Deck 查看並控制伺服器上的每個工作階段。</value>
+    <value>由管理員提供的 API 金鑰，可讓 DeckLink 查看並控制伺服器上的每個工作階段。</value>
   </data>
   <data name="Integrations.Jellyfin.Config.InstructionLogin" xml:space="preserve">
-    <value>使用使用者名稱與密碼時，Macro Deck 只會看到該帳戶可控制的工作階段。密碼只會使用一次，不會儲存。</value>
+    <value>使用使用者名稱與密碼時，DeckLink 只會看到該帳戶可控制的工作階段。密碼只會使用一次，不會儲存。</value>
   </data>
   <data name="Integrations.Jellyfin.Config.LoginRejected" xml:space="preserve">
     <value>Jellyfin 不接受此使用者名稱與密碼。</value>
@@ -8586,7 +8586,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>重新設定</value>
   </data>
   <data name="Integrations.Jellyfin.Issues.UnreachableDescription" xml:space="preserve">
-    <value>Macro Deck 無法連線至：{servers}。它會在背景持續嘗試。</value>
+    <value>DeckLink 無法連線至：{servers}。它會在背景持續嘗試。</value>
   </data>
   <data name="Integrations.Jellyfin.Issues.UnreachableTitle" xml:space="preserve">
     <value>無法連線至 Jellyfin 伺服器</value>
@@ -8812,7 +8812,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法讀取按鍵序列。</value>
   </data>
   <data name="Integrations.Keyboard.Errors.TargetApplicationFocusFailed" xml:space="preserve">
-    <value>已找到目標應用程式，但無法將其視窗帶到前景。若它以系統管理員身分執行，Macro Deck 也必須以系統管理員身分執行。</value>
+    <value>已找到目標應用程式，但無法將其視窗帶到前景。若它以系統管理員身分執行，DeckLink 也必須以系統管理員身分執行。</value>
   </data>
   <data name="Integrations.Keyboard.Errors.TargetApplicationNotFound" xml:space="preserve">
     <value>找不到目標應用程式。</value>
@@ -8965,7 +8965,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>我了解風險，並要繼續</value>
   </data>
   <data name="Integrations.Meld.Config.ConnectDescription" xml:space="preserve">
-    <value>Macro Deck 會透過 Meld Studio 的 WebSocket／WebChannel API 控制它。按下繼續時會測試連線。</value>
+    <value>DeckLink 會透過 Meld Studio 的 WebSocket／WebChannel API 控制它。按下繼續時會測試連線。</value>
   </data>
   <data name="Integrations.Meld.Config.ConnectTitle" xml:space="preserve">
     <value>連線到 Meld Studio</value>
@@ -9122,7 +9122,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>開啟設定</value>
   </data>
   <data name="Integrations.Meld.Issues.WrongEndpointDescription" xml:space="preserve">
-    <value>Macro Deck 已連到設定的位址，但對方沒有以 Meld Studio 的身分回應。請在 Meld Studio 的「設定」→「進階」中檢查，並確認 WebSocket 伺服器已啟用。</value>
+    <value>DeckLink 已連到設定的位址，但對方沒有以 Meld Studio 的身分回應。請在 Meld Studio 的「設定」→「進階」中檢查，並確認 WebSocket 伺服器已啟用。</value>
   </data>
   <data name="Integrations.Meld.Issues.WrongEndpointTitle" xml:space="preserve">
     <value>不是 Meld Studio 的 WebSocket 伺服器</value>
@@ -10221,16 +10221,16 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>要解除安裝外掛嗎？</value>
   </data>
   <data name="Integrations.Page.UninstallHint" xml:space="preserve">
-    <value>保持關閉即可保留外掛自身的設定，以及為其設定的帳戶和連線，之後重新安裝時會從上次的狀態繼續。開啟後會一併刪除這些內容，包括已儲存的登入憑證。這不會影響 Macro Deck 其他地方中 {name} 的設定。</value>
+    <value>保持關閉即可保留外掛自身的設定，以及為其設定的帳戶和連線，之後重新安裝時會從上次的狀態繼續。開啟後會一併刪除這些內容，包括已儲存的登入憑證。這不會影響 DeckLink 其他地方中 {name} 的設定。</value>
   </data>
   <data name="Integrations.Page.UninstallMenuAction" xml:space="preserve">
     <value>解除安裝…</value>
   </data>
   <data name="Integrations.Page.UninstallMessage" xml:space="preserve">
-    <value>解除安裝會從 Macro Deck 移除 {name}。它的動作和變數將停止運作，使用它們的按鈕和自動化也將無法執行。</value>
+    <value>解除安裝會從 DeckLink 移除 {name}。它的動作和變數將停止運作，使用它們的按鈕和自動化也將無法執行。</value>
   </data>
   <data name="Integrations.Page.UninstallNote" xml:space="preserve">
-    <value>這與停用不同。停用會停止外掛，但仍保留安裝；解除安裝則會將它從 Macro Deck 移除。</value>
+    <value>這與停用不同。停用會停止外掛，但仍保留安裝；解除安裝則會將它從 DeckLink 移除。</value>
   </data>
   <data name="Integrations.Page.Uninstalled" xml:space="preserve">
     <value>已解除安裝 {name}</value>
@@ -10433,10 +10433,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>切換靜音</value>
   </data>
   <data name="Integrations.SoundPad.Config.Description" xml:space="preserve">
-    <value>Macro Deck 會透過 SoundPad 的遙控介面，控制這台電腦上的 SoundPad。</value>
+    <value>DeckLink 會透過 SoundPad 的遙控介面，控制這台電腦上的 SoundPad。</value>
   </data>
   <data name="Integrations.SoundPad.Config.KeepRunning" xml:space="preserve">
-    <value>從 Macro Deck 控制時，請保持 SoundPad 執行。</value>
+    <value>從 DeckLink 控制時，請保持 SoundPad 執行。</value>
   </data>
   <data name="Integrations.SoundPad.Config.NotReachable" xml:space="preserve">
     <value>SoundPad 沒有回應。請確認它正在這台電腦上執行，然後再試一次。</value>
@@ -10454,7 +10454,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>SoundPad 網站</value>
   </data>
   <data name="Integrations.SoundPad.Migration.SetUpIntegration" xml:space="preserve">
-    <value>請在 SoundPad 執行時，於 Macro Deck 的「整合」中設定 SoundPad 整合。</value>
+    <value>請在 SoundPad 執行時，於 DeckLink 的「整合」中設定 SoundPad 整合。</value>
   </data>
   <data name="Integrations.SoundPad.Variables.CurrentArtist" xml:space="preserve">
     <value>目前藝人</value>
@@ -10577,40 +10577,40 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>等待 Spotify</value>
   </data>
   <data name="Integrations.Spotify.Issues.CredentialsInvalidDescription" xml:space="preserve">
-    <value>Macro Deck 無法連線到 Spotify。你的登入資料可能已過期或已被撤銷。請重新連線以恢復播放控制。</value>
+    <value>DeckLink 無法連線到 Spotify。你的登入資料可能已過期或已被撤銷。請重新連線以恢復播放控制。</value>
   </data>
   <data name="Integrations.Spotify.Issues.CredentialsInvalidTitle" xml:space="preserve">
     <value>Spotify 連線問題</value>
   </data>
   <data name="Integrations.Spotify.Issues.NotRespondingDescription" xml:space="preserve">
-    <value>Spotify 自 {since} 起就沒有回應。Macro Deck 會持續自動重試；播放狀態可能已過時。</value>
+    <value>Spotify 自 {since} 起就沒有回應。DeckLink 會持續自動重試；播放狀態可能已過時。</value>
   </data>
   <data name="Integrations.Spotify.Issues.NotRespondingTitle" xml:space="preserve">
     <value>Spotify 沒有回應</value>
   </data>
   <data name="Integrations.Spotify.Issues.PremiumRequiredDescription" xml:space="preserve">
-    <value>因為所連線的帳戶不是 Premium，Spotify 拒絕了播放指令。透過 Web API 控制播放需要 Spotify Premium；這是 Spotify 的限制，並非 Macro Deck 的問題。請使用 Premium 帳戶重新連線，才能使用此整合。了解更多：{url}</value>
+    <value>因為所連線的帳戶不是 Premium，Spotify 拒絕了播放指令。透過 Web API 控制播放需要 Spotify Premium；這是 Spotify 的限制，並非 DeckLink 的問題。請使用 Premium 帳戶重新連線，才能使用此整合。了解更多：{url}</value>
   </data>
   <data name="Integrations.Spotify.Issues.PremiumRequiredTitle" xml:space="preserve">
     <value>需要 Spotify Premium</value>
   </data>
   <data name="Integrations.Spotify.Issues.QuotaReachedDescriptionOtherDay" xml:space="preserve">
-    <value>此 Spotify 應用程式已用盡其要求配額，因此 Spotify 停止回應。Macro Deck 已於 {pausedAt} 暫停 Spotify 要求，並將於 {resumesDate} {resumesTime} 恢復。在此之前，播放狀態可能已過時。此限制會計入所有使用這些 Spotify 應用程式憑證的應用程式，因此暫時關閉或中斷此 Spotify 帳戶上其他應用程式的連線，通常就能解除。</value>
+    <value>此 Spotify 應用程式已用盡其要求配額，因此 Spotify 停止回應。DeckLink 已於 {pausedAt} 暫停 Spotify 要求，並將於 {resumesDate} {resumesTime} 恢復。在此之前，播放狀態可能已過時。此限制會計入所有使用這些 Spotify 應用程式憑證的應用程式，因此暫時關閉或中斷此 Spotify 帳戶上其他應用程式的連線，通常就能解除。</value>
   </data>
   <data name="Integrations.Spotify.Issues.QuotaReachedDescriptionSameDay" xml:space="preserve">
-    <value>此 Spotify 應用程式已用盡其要求配額，因此 Spotify 停止回應。Macro Deck 已於 {pausedAt} 暫停 Spotify 要求，並將於 {resumesAt} 恢復。在此之前，播放狀態可能已過時。此限制會計入所有使用這些 Spotify 應用程式憑證的應用程式，因此暫時關閉或中斷此 Spotify 帳戶上其他應用程式的連線，通常就能解除。</value>
+    <value>此 Spotify 應用程式已用盡其要求配額，因此 Spotify 停止回應。DeckLink 已於 {pausedAt} 暫停 Spotify 要求，並將於 {resumesAt} 恢復。在此之前，播放狀態可能已過時。此限制會計入所有使用這些 Spotify 應用程式憑證的應用程式，因此暫時關閉或中斷此 Spotify 帳戶上其他應用程式的連線，通常就能解除。</value>
   </data>
   <data name="Integrations.Spotify.Issues.QuotaReachedTitle" xml:space="preserve">
     <value>已達到 Spotify 配額</value>
   </data>
   <data name="Integrations.Spotify.Issues.RateLimitedDescriptionOtherDay" xml:space="preserve">
-    <value>因為短時間內要求過多，Spotify 停止回應。Macro Deck 已於 {pausedAt} 暫停 Spotify 要求，並將於 {resumesDate} {resumesTime} 恢復。在此之前，播放狀態可能已過時。此限制會計入所有使用這些 Spotify 應用程式憑證的應用程式，因此暫時關閉或中斷此 Spotify 帳戶上其他應用程式的連線，通常就能解除。</value>
+    <value>因為短時間內要求過多，Spotify 停止回應。DeckLink 已於 {pausedAt} 暫停 Spotify 要求，並將於 {resumesDate} {resumesTime} 恢復。在此之前，播放狀態可能已過時。此限制會計入所有使用這些 Spotify 應用程式憑證的應用程式，因此暫時關閉或中斷此 Spotify 帳戶上其他應用程式的連線，通常就能解除。</value>
   </data>
   <data name="Integrations.Spotify.Issues.RateLimitedDescriptionSameDay" xml:space="preserve">
-    <value>因為短時間內要求過多，Spotify 停止回應。Macro Deck 已於 {pausedAt} 暫停 Spotify 要求，並將於 {resumesAt} 恢復。在此之前，播放狀態可能已過時。此限制會計入所有使用這些 Spotify 應用程式憑證的應用程式，因此暫時關閉或中斷此 Spotify 帳戶上其他應用程式的連線，通常就能解除。</value>
+    <value>因為短時間內要求過多，Spotify 停止回應。DeckLink 已於 {pausedAt} 暫停 Spotify 要求，並將於 {resumesAt} 恢復。在此之前，播放狀態可能已過時。此限制會計入所有使用這些 Spotify 應用程式憑證的應用程式，因此暫時關閉或中斷此 Spotify 帳戶上其他應用程式的連線，通常就能解除。</value>
   </data>
   <data name="Integrations.Spotify.Issues.RateLimitedTitle" xml:space="preserve">
-    <value>Spotify 正在限制 Macro Deck</value>
+    <value>Spotify 正在限制 DeckLink</value>
   </data>
   <data name="Integrations.Spotify.Issues.ReconnectAction" xml:space="preserve">
     <value>重新連線</value>
@@ -10625,7 +10625,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>請重新輸入你的 Spotify 登入資料。</value>
   </data>
   <data name="Integrations.Spotify.Issues.ScopesOutdatedDescription" xml:space="preserve">
-    <value>Macro Deck 新增了需要你尚未授予之權限的 Spotify 功能。請重新連線以啟用它們。</value>
+    <value>DeckLink 新增了需要你尚未授予之權限的 Spotify 功能。請重新連線以啟用它們。</value>
   </data>
   <data name="Integrations.Spotify.Issues.ScopesOutdatedTitle" xml:space="preserve">
     <value>Spotify 需要新權限</value>
@@ -10718,7 +10718,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>執行程式碼觸發器</value>
   </data>
   <data name="Integrations.Streamerbot.Actions.GetGlobalVariableDescription" xml:space="preserve">
-    <value>將 Streamer.bot 全域變數讀取到 Macro Deck 變數中</value>
+    <value>將 Streamer.bot 全域變數讀取到 DeckLink 變數中</value>
   </data>
   <data name="Integrations.Streamerbot.Actions.GetGlobalVariableName" xml:space="preserve">
     <value>取得全域變數</value>
@@ -10739,7 +10739,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>平台</value>
   </data>
   <data name="Integrations.Streamerbot.Actions.SaveToVariableDescription" xml:space="preserve">
-    <value>要寫入值的 Macro Deck 變數名稱。</value>
+    <value>要寫入值的 DeckLink 變數名稱。</value>
   </data>
   <data name="Integrations.Streamerbot.Actions.SaveToVariableLabel" xml:space="preserve">
     <value>儲存到變數</value>
@@ -10851,7 +10851,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>任何來源</value>
   </data>
   <data name="Integrations.Streamerbot.Events.ConnectedDescription" xml:space="preserve">
-    <value>Macro Deck 已連線至 Streamer.bot。</value>
+    <value>DeckLink 已連線至 Streamer.bot。</value>
   </data>
   <data name="Integrations.Streamerbot.Events.ConnectionCategory" xml:space="preserve">
     <value>連線</value>
@@ -11043,7 +11043,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>API 權杖</value>
   </data>
   <data name="Integrations.StreamlabsDesktop.Config.ConnectDescription" xml:space="preserve">
-    <value>Macro Deck 透過遠端控制 API 控制 Streamlabs Desktop（前身為 Streamlabs OBS）。按下「繼續」後會測試連線。</value>
+    <value>DeckLink 透過遠端控制 API 控制 Streamlabs Desktop（前身為 Streamlabs OBS）。按下「繼續」後會測試連線。</value>
   </data>
   <data name="Integrations.StreamlabsDesktop.Config.ConnectTitle" xml:space="preserve">
     <value>連線 Streamlabs Desktop</value>
@@ -11526,10 +11526,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>標題</value>
   </data>
   <data name="Integrations.System.Actions.ShowNotification.Name" xml:space="preserve">
-    <value>顯示 Macro Deck 通知</value>
+    <value>顯示 DeckLink 通知</value>
   </data>
   <data name="Integrations.System.Actions.ShowNotification.Description" xml:space="preserve">
-    <value>在已連線的裝置和應用程式的 Macro Deck 中以簡短訊息或對話方塊顯示一則訊息，並可選擇保留在通知清單中。</value>
+    <value>在已連線的裝置和應用程式的 DeckLink 中以簡短訊息或對話方塊顯示一則訊息，並可選擇保留在通知清單中。</value>
   </data>
   <data name="Integrations.System.Actions.ShowNotification.TitleLabel" xml:space="preserve">
     <value>標題</value>
@@ -11683,13 +11683,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此版本的 macOS 無法鎖定螢幕。</value>
   </data>
   <data name="Integrations.System.Errors.Power.MacOsRestartDenied" xml:space="preserve">
-    <value>重新啟動遭拒。請在「系統設定」→「隱私權與安全性」→「自動化」中，授予 Macro Deck 對 System Events 的權限。</value>
+    <value>重新啟動遭拒。請在「系統設定」→「隱私權與安全性」→「自動化」中，授予 DeckLink 對 System Events 的權限。</value>
   </data>
   <data name="Integrations.System.Errors.Power.MacOsScreenLockFailed" xml:space="preserve">
     <value>無法鎖定螢幕。</value>
   </data>
   <data name="Integrations.System.Errors.Power.MacOsShutDownDenied" xml:space="preserve">
-    <value>關機遭拒。請在「系統設定」→「隱私權與安全性」→「自動化」中，授予 Macro Deck 對 System Events 的權限。</value>
+    <value>關機遭拒。請在「系統設定」→「隱私權與安全性」→「自動化」中，授予 DeckLink 對 System Events 的權限。</value>
   </data>
   <data name="Integrations.System.Errors.Power.NotSupportedOnOs" xml:space="preserve">
     <value>此作業系統不支援電源控制。</value>
@@ -12421,13 +12421,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>核准存取權限。</value>
   </data>
   <data name="Integrations.Twitch.Config.ClientIdDescription" xml:space="preserve">
-    <value>留空即可使用 Macro Deck 自有的 Twitch 應用程式。僅在要使用自行註冊的應用程式時才填寫；該應用程式的用戶端類型必須為「公開」。</value>
+    <value>留空即可使用 DeckLink 自有的 Twitch 應用程式。僅在要使用自行註冊的應用程式時才填寫；該應用程式的用戶端類型必須為「公開」。</value>
   </data>
   <data name="Integrations.Twitch.Config.ClientIdLabel" xml:space="preserve">
     <value>自有 Client ID（進階）</value>
   </data>
   <data name="Integrations.Twitch.Config.ClientIdRejected" xml:space="preserve">
-    <value>Twitch 不接受此 Client ID。請確認已正確複製，且應用程式的用戶端類型設定為「公開」。清空此欄位即可改用 Macro Deck 自有的應用程式。</value>
+    <value>Twitch 不接受此 Client ID。請確認已正確複製，且應用程式的用戶端類型設定為「公開」。清空此欄位即可改用 DeckLink 自有的應用程式。</value>
   </data>
   <data name="Integrations.Twitch.Config.ComeBackPressContinueInstruction" xml:space="preserve">
     <value>回到此處，然後按下「繼續」。</value>
@@ -12436,7 +12436,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法連線至 Twitch。請檢查網路連線，然後按下「繼續」再試一次。</value>
   </data>
   <data name="Integrations.Twitch.Config.DefaultApplicationRejected" xml:space="preserve">
-    <value>Twitch 不接受 Macro Deck 的應用程式。請輸入您自行建立的 Twitch 應用程式的 Client ID 以繼續。</value>
+    <value>Twitch 不接受 DeckLink 的應用程式。請輸入您自行建立的 Twitch 應用程式的 Client ID 以繼續。</value>
   </data>
   <data name="Integrations.Twitch.Config.DeveloperConsoleLinkLabel" xml:space="preserve">
     <value>Twitch 開發人員控制台</value>
@@ -12509,7 +12509,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>Twitch 未建立精華片段。頻道必須正在直播中。</value>
   </data>
   <data name="Integrations.Twitch.Errors.MissingScopePermission" xml:space="preserve">
-    <value>Twitch 未授予 Macro Deck 執行此動作的權限。請重新連線帳戶以授予權限。</value>
+    <value>Twitch 未授予 DeckLink 執行此動作的權限。請重新連線帳戶以授予權限。</value>
   </data>
   <data name="Integrations.Twitch.Errors.RequestRejected" xml:space="preserve">
     <value>Twitch 拒絕了此請求。</value>
@@ -12545,7 +12545,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>匿名</value>
   </data>
   <data name="Integrations.Twitch.Events.AnyDescription" xml:space="preserve">
-    <value>所有 Twitch 事件，包括 Macro Deck 尚未建模的事件。可依類型篩選，並讀取原始資料。</value>
+    <value>所有 Twitch 事件，包括 DeckLink 尚未建模的事件。可依類型篩選，並讀取原始資料。</value>
   </data>
   <data name="Integrations.Twitch.Events.AnyEventPlaceholder" xml:space="preserve">
     <value>任何事件</value>
@@ -12632,7 +12632,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>社群</value>
   </data>
   <data name="Integrations.Twitch.Events.ConnectedDescription" xml:space="preserve">
-    <value>Macro Deck 已將帳戶連線至 Twitch。</value>
+    <value>DeckLink 已將帳戶連線至 Twitch。</value>
   </data>
   <data name="Integrations.Twitch.Events.ConnectionCategory" xml:space="preserve">
     <value>連線</value>
@@ -13100,7 +13100,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法取得 {account} 的聊天者人數</value>
   </data>
   <data name="Integrations.Twitch.Issues.MissingScopeDescription" xml:space="preserve">
-    <value>Twitch 未授予 Macro Deck 要求的所有權限，因此這些事件不會觸發：{events}。請重新連線此帳戶以授予權限。</value>
+    <value>Twitch 未授予 DeckLink 要求的所有權限，因此這些事件不會觸發：{events}。請重新連線此帳戶以授予權限。</value>
   </data>
   <data name="Integrations.Twitch.Issues.MissingScopeTitle" xml:space="preserve">
     <value>{account} 的部分 Twitch 事件無法使用</value>
@@ -13112,7 +13112,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>重新連線</value>
   </data>
   <data name="Integrations.Twitch.Issues.SignInExpiredDescription" xml:space="preserve">
-    <value>Macro Deck 無法再使用此 Twitch 帳戶。這可能是因為 30 天未使用，或存取權已在 Twitch 上撤銷。請重新連線以恢復。</value>
+    <value>DeckLink 無法再使用此 Twitch 帳戶。這可能是因為 30 天未使用，或存取權已在 Twitch 上撤銷。請重新連線以恢復。</value>
   </data>
   <data name="Integrations.Twitch.Issues.SignInExpiredTitle" xml:space="preserve">
     <value>{account} 的 Twitch 登入已過期</value>
@@ -13700,7 +13700,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>軌道</value>
   </data>
   <data name="Integrations.Voicemeeter.Issues.InstallInstructions" xml:space="preserve">
-    <value>請從 vb-audio.com 安裝 Voicemeeter，然後重新啟動 Macro Deck。</value>
+    <value>請從 vb-audio.com 安裝 Voicemeeter，然後重新啟動 DeckLink。</value>
   </data>
   <data name="Integrations.Voicemeeter.Issues.LibraryLoadFailedReason" xml:space="preserve">
     <value>無法載入位於「{path}」的 Voicemeeter 遠端程式庫。</value>
@@ -13877,13 +13877,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>溫度</value>
   </data>
   <data name="Integrations.WebNowPlaying.Issues.PortInUseDescription" xml:space="preserve">
-    <value>另一個應用程式已在連接埠 {port} 上監聽，因此 WebNowPlaying 瀏覽器擴充功能無法連線至 Macro Deck。請關閉該應用程式，例如附有 WebNowPlaying 外掛的 Macro Deck 2，然後將此整合關閉再重新開啟。</value>
+    <value>另一個應用程式已在連接埠 {port} 上監聽，因此 WebNowPlaying 瀏覽器擴充功能無法連線至 DeckLink。請關閉該應用程式，例如附有 WebNowPlaying 外掛的 DeckLink 2，然後將此整合關閉再重新開啟。</value>
   </data>
   <data name="Integrations.WebNowPlaying.Issues.PortInUseTitle" xml:space="preserve">
     <value>WebNowPlaying 連接埠已被佔用</value>
   </data>
   <data name="Integrations.WebNowPlaying.Migration.EnableIntegration" xml:space="preserve">
-    <value>請在 Macro Deck 中啟用 WebNowPlaying 整合，然後在 WebNowPlaying 瀏覽器擴充功能的介接器設定中開啟 Macro Deck 介接器（連接埠 8698）。</value>
+    <value>請在 DeckLink 中啟用 WebNowPlaying 整合，然後在 WebNowPlaying 瀏覽器擴充功能的介接器設定中開啟 DeckLink 介接器（連接埠 8698）。</value>
   </data>
   <data name="Integrations.WebNowPlaying.Variables.AlbumArtUrl" xml:space="preserve">
     <value>專輯封面網址</value>
@@ -14277,10 +14277,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>按下「繼續」會在 YouTube Music 桌面版中開啟核准視窗。您有 30 秒的時間允許。</value>
   </data>
   <data name="Integrations.YtmDesktop.Config.AuthorizeTitle" xml:space="preserve">
-    <value>允許 Macro Deck</value>
+    <value>允許 DeckLink</value>
   </data>
   <data name="Integrations.YtmDesktop.Config.CheckCodeInstruction" xml:space="preserve">
-    <value>YouTube Music 桌面版會開啟一個視窗，顯示 Macro Deck 與一組代碼。請確認代碼與此處相符：</value>
+    <value>YouTube Music 桌面版會開啟一個視窗，顯示 DeckLink 與一組代碼。請確認代碼與此處相符：</value>
   </data>
   <data name="Integrations.YtmDesktop.Config.ClickAllowInstruction" xml:space="preserve">
     <value>按一下「允許」。</value>
@@ -14298,13 +14298,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>配套伺服器說明文件</value>
   </data>
   <data name="Integrations.YtmDesktop.Config.EnableCompanionAuthorizationInstruction" xml:space="preserve">
-    <value>開啟配套授權。您允許 Macro Deck 後，應用程式會自動將其關閉。</value>
+    <value>開啟配套授權。您允許 DeckLink 後，應用程式會自動將其關閉。</value>
   </data>
   <data name="Integrations.YtmDesktop.Config.EnableCompanionServerInstruction" xml:space="preserve">
     <value>開啟配套伺服器。</value>
   </data>
   <data name="Integrations.YtmDesktop.Config.EnableDescription" xml:space="preserve">
-    <value>Macro Deck 透過配套伺服器控制 YouTube Music 桌面版。需要 2.0.6 或更新版本；版本 1 沒有配套伺服器。</value>
+    <value>DeckLink 透過配套伺服器控制 YouTube Music 桌面版。需要 2.0.6 或更新版本；版本 1 沒有配套伺服器。</value>
   </data>
   <data name="Integrations.YtmDesktop.Config.EnableTitle" xml:space="preserve">
     <value>啟用配套伺服器</value>
@@ -14406,7 +14406,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>影片 ID</value>
   </data>
   <data name="Integrations.YtmDesktop.Issues.AuthorizationRejectedDescription" xml:space="preserve">
-    <value>存取權已在 YouTube Music 桌面版中移除，或已被其他應用程式取代。請重新執行設定以授權 Macro Deck。</value>
+    <value>存取權已在 YouTube Music 桌面版中移除，或已被其他應用程式取代。請重新執行設定以授權 DeckLink。</value>
   </data>
   <data name="Integrations.YtmDesktop.Issues.AuthorizationRejectedTitle" xml:space="preserve">
     <value>YouTube Music 桌面版拒絕了授權</value>
@@ -14478,7 +14478,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>音量</value>
   </data>
   <data name="KeyRing.Unlock.Description" xml:space="preserve">
-    <value>Macro Deck 無法取得解除鎖定已儲存機密所需的金鑰。請輸入備份復原金鑰以還原它。</value>
+    <value>DeckLink 無法取得解除鎖定已儲存機密所需的金鑰。請輸入備份復原金鑰以還原它。</value>
   </data>
   <data name="KeyRing.Unlock.Reason.EscrowMissing" xml:space="preserve">
     <value>缺少可用來還原金鑰的復原檔案，因此無法復原已儲存的機密。</value>
@@ -14490,13 +14490,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>這台電腦的機密儲存區中的金鑰，與保護您機密時所用的金鑰不同。</value>
   </data>
   <data name="KeyRing.Unlock.Reason.KeystoreUnavailable" xml:space="preserve">
-    <value>Macro Deck 無法連線到這台電腦的機密儲存區。</value>
+    <value>DeckLink 無法連線到這台電腦的機密儲存區。</value>
   </data>
   <data name="KeyRing.Unlock.RestartRequired" xml:space="preserve">
-    <value>正在重新啟動 Macro Deck 以完成解除鎖定。</value>
+    <value>正在重新啟動 DeckLink 以完成解除鎖定。</value>
   </data>
   <data name="KeyRing.Unlock.RestartUnsupported" xml:space="preserve">
-    <value>請重新啟動 Macro Deck 以完成解除鎖定。</value>
+    <value>請重新啟動 DeckLink 以完成解除鎖定。</value>
   </data>
   <data name="KeyRing.Unlock.Submit" xml:space="preserve">
     <value>解除鎖定</value>
@@ -14505,7 +14505,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>輸入您的復原金鑰</value>
   </data>
   <data name="KeyRing.Unlock.WebClient" xml:space="preserve">
-    <value>Macro Deck 已鎖定。請在桌面應用程式中解除鎖定後再繼續。</value>
+    <value>DeckLink 已鎖定。請在桌面應用程式中解除鎖定後再繼續。</value>
   </data>
   <data name="Keyboard.Group.Digits" xml:space="preserve">
     <value>數字</value>
@@ -14600,7 +14600,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>稍後再說</value>
   </data>
   <data name="Migration.Offer.Heading" xml:space="preserve">
-    <value>要從 Macro Deck 2 遷移嗎？</value>
+    <value>要從 DeckLink 2 遷移嗎？</value>
   </data>
   <data name="Migration.Offer.Message" xml:space="preserve">
     <value>現在就將設定檔、資料夾和小工具移過來，或稍後在設定中進行。</value>
@@ -14609,7 +14609,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>這是盡力而為的遷移</value>
   </data>
   <data name="Migration.Preview.BestEffortMessage" xml:space="preserve">
-    <value>Macro Deck 3 採用的技術與 {source} 不同，因此部分功能在這裡的運作方式會有所不同，有些甚至無法移轉。遷移後請檢查您的面板：所有無法完整移轉的項目都列在下方。</value>
+    <value>DeckLink 3 採用的技術與 {source} 不同，因此部分功能在這裡的運作方式會有所不同，有些甚至無法移轉。遷移後請檢查您的面板：所有無法完整移轉的項目都列在下方。</value>
     <comment>[source:string]</comment>
   </data>
   <data name="Migration.Preview.CredentialStatusDecrypted" xml:space="preserve">
@@ -14709,7 +14709,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <comment>[plural]</comment>
   </data>
   <data name="Migration.Settings.Description" xml:space="preserve">
-    <value>從 Macro Deck 2 移入您的設定檔、資料夾、小工具和設定。</value>
+    <value>從 DeckLink 2 移入您的設定檔、資料夾、小工具和設定。</value>
   </data>
   <data name="Migration.Settings.DetectedPath" xml:space="preserve">
     <value>已在 {path} 找到</value>
@@ -14718,7 +14718,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>沒有可遷移的來源</value>
   </data>
   <data name="Migration.Settings.EmptyMessage" xml:space="preserve">
-    <value>目前沒有 Macro Deck 可以遷移的內容。</value>
+    <value>目前沒有 DeckLink 可以遷移的內容。</value>
   </data>
   <data name="Migration.Settings.Heading" xml:space="preserve">
     <value>從其他應用程式遷移</value>
@@ -14736,7 +14736,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>上傳備份檔案</value>
   </data>
   <data name="Migration.Warning.ApplicationFocusNotMigrated" xml:space="preserve">
-    <value>其應用程式焦點規則未遷移，因為它指定的 Macro Deck 2 裝置在這裡並不存在</value>
+    <value>其應用程式焦點規則未遷移，因為它指定的 DeckLink 2 裝置在這裡並不存在</value>
   </data>
   <data name="Migration.Warning.ButtonOutsideGrid" xml:space="preserve">
     <value>位於第 {column} 欄、第 {row} 列的按鈕超出了 {columns} × {rows} 的格線</value>
@@ -14749,76 +14749,76 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法使用此金鑰解密其已儲存的憑證，因此需要您自行設定此整合</value>
   </data>
   <data name="Migration.Warning.Discord.EmbedAuthorDropped" xml:space="preserve">
-    <value>嵌入內容的作者已被捨棄；Macro Deck 3 的 Webhook 動作沒有對應的欄位。</value>
+    <value>嵌入內容的作者已被捨棄；DeckLink 3 的 Webhook 動作沒有對應的欄位。</value>
   </data>
   <data name="Migration.Warning.Discord.EmbedFieldsDropped" xml:space="preserve">
-    <value>嵌入內容的欄位已被捨棄；Macro Deck 3 的 Webhook 動作沒有對應的欄位。</value>
+    <value>嵌入內容的欄位已被捨棄；DeckLink 3 的 Webhook 動作沒有對應的欄位。</value>
   </data>
   <data name="Migration.Warning.Discord.EmbedFooterIconDropped" xml:space="preserve">
-    <value>嵌入內容的頁尾圖示已被捨棄；Macro Deck 3 的 Webhook 動作沒有對應的欄位。</value>
+    <value>嵌入內容的頁尾圖示已被捨棄；DeckLink 3 的 Webhook 動作沒有對應的欄位。</value>
   </data>
   <data name="Migration.Warning.Discord.EmbedsDropped.One" xml:space="preserve">
-    <value>另外 1 個嵌入內容已被捨棄；Macro Deck 3 的 Webhook 動作只能包含一個。</value>
+    <value>另外 1 個嵌入內容已被捨棄；DeckLink 3 的 Webhook 動作只能包含一個。</value>
     <comment>[plural]</comment>
   </data>
   <data name="Migration.Warning.Discord.EmbedsDropped.Other" xml:space="preserve">
-    <value>另外 {count} 個嵌入內容已被捨棄；Macro Deck 3 的 Webhook 動作只能包含一個。</value>
+    <value>另外 {count} 個嵌入內容已被捨棄；DeckLink 3 的 Webhook 動作只能包含一個。</value>
     <comment>[plural]</comment>
   </data>
   <data name="Migration.Warning.Discord.RichPresenceTimingNotMigrated" xml:space="preserve">
-    <value>Macro Deck 2 的延遲啟動與倒數時長沒有對應的功能；經過時間計時器現在會在動作執行時立即開始。</value>
+    <value>DeckLink 2 的延遲啟動與倒數時長沒有對應的功能；經過時間計時器現在會在動作執行時立即開始。</value>
   </data>
   <data name="Migration.Warning.Discord.WebhookUrlNotMigrated" xml:space="preserve">
-    <value>Webhook URL 是依 Macro Deck 2 安裝個別加密的，因此無法移轉；請重新輸入。</value>
+    <value>Webhook URL 是依 DeckLink 2 安裝個別加密的，因此無法移轉；請重新輸入。</value>
   </data>
   <data name="Migration.Warning.DuplicateSettingsFile" xml:space="preserve">
     <value>同一外掛較舊的設定檔已被忽略，改用「{name}」</value>
     <comment>[name:string]</comment>
   </data>
   <data name="Migration.Warning.HotkeyNotMigrated" xml:space="preserve">
-    <value>按鈕的鍵盤快速鍵未遷移，因為 Macro Deck 3 沒有個別按鈕的熱鍵功能</value>
+    <value>按鈕的鍵盤快速鍵未遷移，因為 DeckLink 3 沒有個別按鈕的熱鍵功能</value>
   </data>
   <data name="Migration.Warning.IconImportFailed" xml:space="preserve">
     <value>無法匯入圖片，因此按鈕保留其顏色，但失去圖示</value>
   </data>
   <data name="Migration.Warning.IconPackMissing" xml:space="preserve">
-    <value>Macro Deck 2 已不再包含此按鈕所指向的圖示包，因此按鈕會保留其顏色，但沒有圖片</value>
+    <value>DeckLink 2 已不再包含此按鈕所指向的圖示包，因此按鈕會保留其顏色，但沒有圖片</value>
   </data>
   <data name="Migration.Warning.IconPackNotCreated" xml:space="preserve">
     <value>此處無法建立圖示包，因此其圖示未遷移</value>
   </data>
   <data name="Migration.Warning.IntegrationAlreadyConfigured" xml:space="preserve">
-    <value>此處原有的設定已保留，因此沒有套用 Macro Deck 2 的任何內容，即使是缺少的設定也不例外。若要改為遷移該設定，請移除現有設定後再執行一次。</value>
+    <value>此處原有的設定已保留，因此沒有套用 DeckLink 2 的任何內容，即使是缺少的設定也不例外。若要改為遷移該設定，請移除現有設定後再執行一次。</value>
   </data>
   <data name="Migration.Warning.LongPressReleaseNotMigrated" xml:space="preserve">
-    <value>長按結束時執行的動作會以關閉狀態遷移，因為 Macro Deck 3 沒有此觸發器</value>
+    <value>長按結束時執行的動作會以關閉狀態遷移，因為 DeckLink 3 沒有此觸發器</value>
   </data>
   <data name="Migration.Warning.Obs.DefaultConnectionNotMigrated" xml:space="preserve">
-    <value>此動作使用 Macro Deck 2 的預設 OBS 連線。請選擇它應使用的已設定 OBS 連線。</value>
+    <value>此動作使用 DeckLink 2 的預設 OBS 連線。請選擇它應使用的已設定 OBS 連線。</value>
   </data>
   <data name="Migration.Warning.Obs.NamedConnectionNotMigrated" xml:space="preserve">
-    <value>此動作使用了名為「{name}」的 Macro Deck 2 OBS 連線。請選擇對應的已設定連線。</value>
+    <value>此動作使用了名為「{name}」的 DeckLink 2 OBS 連線。請選擇對應的已設定連線。</value>
     <comment>[name:string]</comment>
   </data>
   <data name="Migration.Warning.ProfileNotCreated" xml:space="preserve">
     <value>無法建立設定檔</value>
   </data>
   <data name="Migration.Warning.SinusBot.ButtonStateSyncAutomatic" xml:space="preserve">
-    <value>Macro Deck 2 會將此按鈕的狀態與播放同步；Macro Deck 3 會自動執行此操作，不需要另外設定。</value>
+    <value>DeckLink 2 會將此按鈕的狀態與播放同步；DeckLink 3 會自動執行此操作，不需要另外設定。</value>
   </data>
   <data name="Migration.Warning.SinusBot.PlaybackVolumeNotMigrated" xml:space="preserve">
-    <value>Macro Deck 2 在播放此檔案前還會將音量設為 {volume}%；Macro Deck 3 的「播放曲目」動作沒有音量參數。</value>
+    <value>DeckLink 2 在播放此檔案前還會將音量設為 {volume}%；DeckLink 3 的「播放曲目」動作沒有音量參數。</value>
     <comment>[volume:int]</comment>
   </data>
   <data name="Migration.Warning.Spotify.PlaylistStartPositionIgnored" xml:space="preserve">
-    <value>Macro Deck 2 會從第 {position} 首曲目開始播放此播放清單；Macro Deck 3 一律從頭開始。</value>
+    <value>DeckLink 2 會從第 {position} 首曲目開始播放此播放清單；DeckLink 3 一律從頭開始。</value>
     <comment>[position:int]</comment>
   </data>
   <data name="Migration.Warning.Streamerbot.ArgumentsNotParsed" xml:space="preserve">
-    <value>Macro Deck 2 的動作引數無法解析為鍵/值組，已被捨棄。</value>
+    <value>DeckLink 2 的動作引數無法解析為鍵/值組，已被捨棄。</value>
   </data>
   <data name="Migration.Warning.Streamerbot.ProfileIgnored" xml:space="preserve">
-    <value>此動作以 Macro Deck 2 的設定檔「{profile}」為目標；Macro Deck 3 只支援一個 Streamer.bot 連線，因此現在會對該連線執行。</value>
+    <value>此動作以 DeckLink 2 的設定檔「{profile}」為目標；DeckLink 3 只支援一個 Streamer.bot 連線，因此現在會對該連線執行。</value>
     <comment>[profile:string]</comment>
   </data>
   <data name="Migration.Warning.StreamlabsDesktop.SceneItemExtrasNotMigrated" xml:space="preserve">
@@ -14828,27 +14828,27 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>場景與來源依名稱配對，因為其 Streamlabs OBS ID 在 Streamlabs Desktop 中不存在；若該處尚未存在，請以相同名稱重新建立</value>
   </data>
   <data name="Migration.Warning.System.CommandOutputTypeIgnored" xml:space="preserve">
-    <value>擷取的輸出已轉換為「{variableType}」變數；Macro Deck 3 一律以文字形式儲存指令輸出。</value>
+    <value>擷取的輸出已轉換為「{variableType}」變數；DeckLink 3 一律以文字形式儲存指令輸出。</value>
     <comment>[variableType:string]</comment>
   </data>
   <data name="Migration.Warning.System.LaunchSyncNotMigrated" xml:space="preserve">
-    <value>此動作會讓按鈕狀態與應用程式是否正在執行保持同步；Macro Deck 3 的啟動動作沒有對應功能。</value>
+    <value>此動作會讓按鈕狀態與應用程式是否正在執行保持同步；DeckLink 3 的啟動動作沒有對應功能。</value>
   </data>
   <data name="Migration.Warning.Twitch.CommercialLengthRounded" xml:space="preserve">
-    <value>Macro Deck 2 設定的廣告時長為 {length} 秒；Twitch 只允許 30/60/90/120/150/180 秒，因此已遷移為 {seconds} 秒。</value>
+    <value>DeckLink 2 設定的廣告時長為 {length} 秒；Twitch 只允許 30/60/90/120/150/180 秒，因此已遷移為 {seconds} 秒。</value>
     <comment>[length:int] [seconds:int]</comment>
   </data>
   <data name="Migration.Warning.VariableAlreadyExists" xml:space="preserve">
     <value>此處已有同名變數，因此保持原樣</value>
   </data>
   <data name="Migration.Warning.VariableNameCollision" xml:space="preserve">
-    <value>其名稱若要在 Macro Deck 3 中表示，就會與另一個變數衝突</value>
+    <value>其名稱若要在 DeckLink 3 中表示，就會與另一個變數衝突</value>
   </data>
   <data name="Migration.Warning.VariableNotCreated" xml:space="preserve">
     <value>無法建立變數</value>
   </data>
   <data name="Migration.Warning.VolumeStepFixed" xml:space="preserve">
-    <value>Macro Deck 2 會以 {value}% 調整音量；Macro Deck 3 則以固定 {step}% 的步進調整。</value>
+    <value>DeckLink 2 會以 {value}% 調整音量；DeckLink 3 則以固定 {step}% 的步進調整。</value>
     <comment>[value:int] [step:int]</comment>
   </data>
   <data name="Migration.Wizard.Heading" xml:space="preserve">
@@ -14915,44 +14915,44 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>受損的檔案已以 .corrupt 副本保留在旁邊。</value>
   </data>
   <data name="Notifications.FilesRecoveredMessage.One" xml:space="preserve">
-    <value>Macro Deck 已從磁碟上最後一次儲存的副本還原 1 個檔案，很可能是因為斷電或未正常關機。關機前剛做的變更可能會遺失。</value>
+    <value>DeckLink 已從磁碟上最後一次儲存的副本還原 1 個檔案，很可能是因為斷電或未正常關機。關機前剛做的變更可能會遺失。</value>
     <comment>[plural]</comment>
   </data>
   <data name="Notifications.FilesRecoveredMessage.Other" xml:space="preserve">
-    <value>Macro Deck 已從磁碟上最後一次儲存的副本還原 {count} 個檔案，很可能是因為斷電或未正常關機。關機前剛做的變更可能會遺失。</value>
+    <value>DeckLink 已從磁碟上最後一次儲存的副本還原 {count} 個檔案，很可能是因為斷電或未正常關機。關機前剛做的變更可能會遺失。</value>
     <comment>[plural]</comment>
   </data>
   <data name="Notifications.FilesUnreadable" xml:space="preserve">
     <value>部分檔案無法讀取</value>
   </data>
   <data name="Notifications.FilesUnreadableMessage.One" xml:space="preserve">
-    <value>Macro Deck 無法讀取 1 個檔案，且沒有可用的備份。無法讀取的檔案已保留原位，以便您檢查或從自己的備份還原。</value>
+    <value>DeckLink 無法讀取 1 個檔案，且沒有可用的備份。無法讀取的檔案已保留原位，以便您檢查或從自己的備份還原。</value>
     <comment>[plural]</comment>
   </data>
   <data name="Notifications.FilesUnreadableMessage.Other" xml:space="preserve">
-    <value>Macro Deck 無法讀取 {count} 個檔案，且沒有可用的備份。無法讀取的檔案已保留原位，以便您檢查或從自己的備份還原。</value>
+    <value>DeckLink 無法讀取 {count} 個檔案，且沒有可用的備份。無法讀取的檔案已保留原位，以便您檢查或從自己的備份還原。</value>
     <comment>[plural]</comment>
   </data>
   <data name="Notifications.CompanionLicenseDownloaded" xml:space="preserve">
     <value>已下載配套應用程式授權</value>
   </data>
   <data name="Notifications.CompanionLicenseDownloadedMessage" xml:space="preserve">
-    <value>Macro Deck 已下載儲存在您 Macro Deck 帳戶中的配套應用程式授權，並將其提供給每個連線的配套應用程式。</value>
+    <value>DeckLink 已下載儲存在您 DeckLink 帳戶中的配套應用程式授權，並將其提供給每個連線的配套應用程式。</value>
   </data>
   <data name="Notifications.CompanionLicenseReceived" xml:space="preserve">
     <value>已收到配套應用程式授權</value>
   </data>
   <data name="Notifications.CompanionLicenseReceivedMessage" xml:space="preserve">
-    <value>Macro Deck 已從某個裝置收到配套應用程式授權，並將其提供給每個連線的配套應用程式。</value>
+    <value>DeckLink 已從某個裝置收到配套應用程式授權，並將其提供給每個連線的配套應用程式。</value>
   </data>
   <data name="Notifications.HttpsNotRunning" xml:space="preserve">
     <value>HTTPS 未在執行</value>
   </data>
   <data name="Notifications.HttpsNotRunningCertificateMessage" xml:space="preserve">
-    <value>Macro Deck 可透過 HTTP 連線，但 HTTPS 監聽器因憑證無法使用而未能啟動。</value>
+    <value>DeckLink 可透過 HTTP 連線，但 HTTPS 監聽器因憑證無法使用而未能啟動。</value>
   </data>
   <data name="Notifications.HttpsNotRunningMessage" xml:space="preserve">
-    <value>Macro Deck 可透過 HTTP 連線，但 HTTPS 監聽器未能啟動。請檢查「設定 &gt; 網路」中的 HTTPS 連接埠與憑證。</value>
+    <value>DeckLink 可透過 HTTP 連線，但 HTTPS 監聽器未能啟動。請檢查「設定 &gt; 網路」中的 HTTPS 連接埠與憑證。</value>
   </data>
   <data name="Notifications.IconImport.CompletedWithWarnings.One" xml:space="preserve">
     <value>已將 {count} 個圖示匯入 {pack}，但有警告</value>
@@ -14989,7 +14989,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法還原備份。資料維持還原前的狀態。</value>
   </data>
   <data name="Notifications.Backup.RestoreRollbackIncompleteMessage" xml:space="preserve">
-    <value>無法還原備份，部分資料尚未放回原位。請重新啟動 Macro Deck 以完成此作業。</value>
+    <value>無法還原備份，部分資料尚未放回原位。請重新啟動 DeckLink 以完成此作業。</value>
   </data>
   <data name="Notifications.IconImport.NothingImportable" xml:space="preserve">
     <value>其中沒有可匯入為圖示的內容。</value>
@@ -15009,23 +15009,23 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <comment>[plural]</comment>
   </data>
   <data name="Notifications.InstallationDamagedMessage" xml:space="preserve">
-    <value>Macro Deck 的部分檔案遺失或與已安裝版本不符。這通常發生在更新中斷時，例如防毒軟體扣留了部分檔案。請下載最新版 Macro Deck 並重新安裝。記錄檔會列出受影響的檔案。</value>
+    <value>DeckLink 的部分檔案遺失或與已安裝版本不符。這通常發生在更新中斷時，例如防毒軟體扣留了部分檔案。請下載最新版 DeckLink 並重新安裝。記錄檔會列出受影響的檔案。</value>
   </data>
   <data name="Notifications.InstallationDamagedPackageMessage" xml:space="preserve">
-    <value>Macro Deck 的部分檔案遺失或與已安裝版本不符。這通常發生在更新中斷時。請使用您安裝時所用的套件管理工具重新安裝 Macro Deck。記錄檔會列出受影響的檔案。</value>
+    <value>DeckLink 的部分檔案遺失或與已安裝版本不符。這通常發生在更新中斷時。請使用您安裝時所用的套件管理工具重新安裝 DeckLink。記錄檔會列出受影響的檔案。</value>
   </data>
   <data name="Notifications.IntegrationStartFailed" xml:space="preserve">
     <value>{name} 啟動失敗</value>
     <comment>[name:string]</comment>
   </data>
   <data name="Notifications.NetworkSettingsPendingManualRestart" xml:space="preserve">
-    <value>Macro Deck 會繼續使用目前的網路設定，直到您重新啟動為止。</value>
+    <value>DeckLink 會繼續使用目前的網路設定，直到您重新啟動為止。</value>
   </data>
   <data name="Notifications.NetworkSettingsPendingRestart" xml:space="preserve">
-    <value>Macro Deck 會繼續使用目前的網路設定，直到重新啟動為止。</value>
+    <value>DeckLink 會繼續使用目前的網路設定，直到重新啟動為止。</value>
   </data>
   <data name="Notifications.NetworkUnreachable" xml:space="preserve">
-    <value>Macro Deck 無法在網路上連線</value>
+    <value>DeckLink 無法在網路上連線</value>
   </data>
   <data name="Notifications.NetworkUnreachableEnvironmentMessage" xml:space="preserve">
     <value>無法開啟由 MACRO_DECK_PORT 環境變數設定的連接埠，因此網路上的任何裝置都無法連線到這台電腦。請清除或變更該變數後重新啟動。</value>
@@ -15034,17 +15034,17 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法開啟公用網路連接埠，因此網路上的任何裝置都無法連線到這台電腦。請在「設定 &gt; 網路」中選擇其他連接埠。</value>
   </data>
   <data name="Notifications.NetworkUnreachableTlsMessage" xml:space="preserve">
-    <value>HTTPS 已設定為取代公用監聽器，但其憑證無法使用，因此網路上的任何裝置都無法連線到這台電腦。Macro Deck 不會退回使用未加密的監聽器。</value>
+    <value>HTTPS 已設定為取代公用監聽器，但其憑證無法使用，因此網路上的任何裝置都無法連線到這台電腦。DeckLink 不會退回使用未加密的監聽器。</value>
   </data>
   <data name="Notifications.PluginAdbAccessRequested" xml:space="preserve">
     <value>外掛想要使用 ADB</value>
   </data>
   <data name="Notifications.PluginAdbAccessRequestedAdbMissingMessage" xml:space="preserve">
-    <value>{name} 需要 ADB 才能與您的 Android 裝置搭配運作。ADB 已開啟，但 Macro Deck 在這台電腦上找不到 adb。要立即設定嗎？</value>
+    <value>{name} 需要 ADB 才能與您的 Android 裝置搭配運作。ADB 已開啟，但 DeckLink 在這台電腦上找不到 adb。要立即設定嗎？</value>
     <comment>[name:string]</comment>
   </data>
   <data name="Notifications.PluginAdbAccessRequestedAdbOffMessage" xml:space="preserve">
-    <value>{name} 需要 ADB 才能與您的 Android 裝置搭配運作，但 Macro Deck 中的 ADB 已關閉。要開啟 ADB 並允許外掛使用它嗎？</value>
+    <value>{name} 需要 ADB 才能與您的 Android 裝置搭配運作，但 DeckLink 中的 ADB 已關閉。要開啟 ADB 並允許外掛使用它嗎？</value>
     <comment>[name:string]</comment>
   </data>
   <data name="Notifications.PluginAdbAccessRequestedMessage" xml:space="preserve">
@@ -15055,7 +15055,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>有外掛想要使用您的 Companion 裝置</value>
   </data>
   <data name="Notifications.PluginCompanionDevicesAccessRequestedMessage" xml:space="preserve">
-    <value>{name} 想要使用透過 Macro Deck Companion 連線的手機和平板，但目前不允許外掛使用這些裝置。要允許外掛使用 Companion 裝置嗎？</value>
+    <value>{name} 想要使用透過 DeckLink Companion 連線的手機和平板，但目前不允許外掛使用這些裝置。要允許外掛使用 Companion 裝置嗎？</value>
     <comment>[name:string]</comment>
   </data>
   <data name="Notifications.PluginIconPackKept" xml:space="preserve">
@@ -15072,14 +15072,14 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>外掛想要配對</value>
   </data>
   <data name="Notifications.PluginPairingRequestedMessage" xml:space="preserve">
-    <value>{name} 正在 Macro Deck 中等待您的核准。</value>
+    <value>{name} 正在 DeckLink 中等待您的核准。</value>
     <comment>[name:string]</comment>
   </data>
   <data name="Notifications.PluginTakeoverRequested" xml:space="preserve">
     <value>開發版本想要接管外掛</value>
   </data>
   <data name="Notifications.PluginTakeoverRequestedMessage" xml:space="preserve">
-    <value>{name} 想要取代已安裝的外掛，並正在 Macro Deck 中等待您的核准。</value>
+    <value>{name} 想要取代已安裝的外掛，並正在 DeckLink 中等待您的核准。</value>
     <comment>[name:string]</comment>
   </data>
   <data name="Notifications.SecretApprovalPendingMessage" xml:space="preserve">
@@ -15166,13 +15166,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>其私密金鑰無法在這台電腦上讀取，這通常發生在資料目錄被移動或還原到另一台機器之後。請產生新的憑證，或在「設定 &gt; 網路」中重新上傳。</value>
   </data>
   <data name="Notifications.TlsCryptographyUnavailableAdvice" xml:space="preserve">
-    <value>作業系統的加密服務無法使用。在 Windows 上，請確認 CNG Key Isolation (KeyIso) 服務正在執行，然後重新啟動 Macro Deck。</value>
+    <value>作業系統的加密服務無法使用。在 Windows 上，請確認 CNG Key Isolation (KeyIso) 服務正在執行，然後重新啟動 DeckLink。</value>
   </data>
   <data name="Notifications.TlsCertificateMissingAdvice" xml:space="preserve">
     <value>請在「設定 &gt; 網路」中新增憑證。</value>
   </data>
   <data name="Notifications.UpdateAvailable" xml:space="preserve">
-    <value>Macro Deck {version} 已可供使用</value>
+    <value>DeckLink {version} 已可供使用</value>
     <comment>[version:string]</comment>
   </data>
   <data name="Notifications.UpdateAvailableMessage" xml:space="preserve">
@@ -15180,15 +15180,15 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <comment>[version:string]</comment>
   </data>
   <data name="Notifications.UpdateDownloading" xml:space="preserve">
-    <value>正在下載 Macro Deck {version}</value>
+    <value>正在下載 DeckLink {version}</value>
     <comment>[version:string]</comment>
   </data>
   <data name="Notifications.UpdateReady" xml:space="preserve">
-    <value>Macro Deck {version} 已準備好安裝</value>
+    <value>DeckLink {version} 已準備好安裝</value>
     <comment>[version:string]</comment>
   </data>
   <data name="Notifications.UpdateFailed" xml:space="preserve">
-    <value>無法完成 Macro Deck {version} 的更新</value>
+    <value>無法完成 DeckLink {version} 的更新</value>
     <comment>[version:string]</comment>
   </data>
   <data name="Notifications.UpdateCheckFailed" xml:space="preserve">
@@ -15243,10 +15243,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>外掛會以一般程式的形式在您的電腦上執行。請僅安裝您信任的發行者所提供的外掛。</value>
   </data>
   <data name="Plugins.SignatureLeadNotSigned" xml:space="preserve">
-    <value>此套件未經簽署，也未經 Macro Deck Creator Portal 審查。</value>
+    <value>此套件未經簽署，也未經 DeckLink Creator Portal 審查。</value>
   </data>
   <data name="Plugins.SignatureLeadUnverified" xml:space="preserve">
-    <value>此套件已簽署，但 Macro Deck 無法驗證其簽章，且未經 Macro Deck Creator Portal 審查。</value>
+    <value>此套件已簽署，但 DeckLink 無法驗證其簽章，且未經 DeckLink Creator Portal 審查。</value>
   </data>
   <data name="Plugins.SigningLabelInvalid" xml:space="preserve">
     <value>簽章無效</value>
@@ -15276,10 +15276,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此套件的簽章與其內容不符。它在簽署後已被修改，或從未以其所指定的金鑰簽署。</value>
   </data>
   <data name="Plugins.TrustRefusal.UntrustedRoot" xml:space="preserve">
-    <value>此套件已簽署，但並非由 Macro Deck 認可的憑證所簽署。</value>
+    <value>此套件已簽署，但並非由 DeckLink 認可的憑證所簽署。</value>
   </data>
   <data name="Plugins.TrustRefusal.VerificationUnavailable" xml:space="preserve">
-    <value>Macro Deck 無法檢查此套件的簽章。</value>
+    <value>DeckLink 無法檢查此套件的簽章。</value>
   </data>
   <data name="Plugins.TrustRefusal.WrongCertificatePurpose" xml:space="preserve">
     <value>此套件的憑證不允許簽署外掛。</value>
@@ -15294,7 +15294,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此套件沒有適用於這台電腦的版本，因此無法在此執行。</value>
   </data>
   <data name="Plugins.UntrustedBlockedReason" xml:space="preserve">
-    <value>Macro Deck 無法確認此套件是可信任的，因此拒絕安裝。</value>
+    <value>DeckLink 無法確認此套件是可信任的，因此拒絕安裝。</value>
   </data>
   <data name="Plugins.UntrustedInstallWarning" xml:space="preserve">
     <value>只有在您信任其開發者時才安裝。外掛會以一般程式的形式在您的電腦上執行，對您的檔案和網路擁有與您相同的存取權限，並且可能執行有害的程式碼。</value>
@@ -15312,19 +15312,19 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>使用 Companion 裝置</value>
   </data>
   <data name="Plugins.UsesCompanionDevicesNote" xml:space="preserve">
-    <value>此外掛會使用透過 Macro Deck Companion 連線的裝置。它可以讀取裝置回報的資訊（例如電量和網路）、傳送命令給裝置並擷取螢幕畫面。擷取整個螢幕仍需在裝置上核准。</value>
+    <value>此外掛會使用透過 DeckLink Companion 連線的裝置。它可以讀取裝置回報的資訊（例如電量和網路）、傳送命令給裝置並擷取螢幕畫面。擷取整個螢幕仍需在裝置上核准。</value>
   </data>
   <data name="Plugins.VerifiedNoPublisherHint" xml:space="preserve">
-    <value>此外掛的簽章已由 Macro Deck Creator Portal 檢查，但其清單未指定作者。</value>
+    <value>此外掛的簽章已由 DeckLink Creator Portal 檢查，但其清單未指定作者。</value>
   </data>
   <data name="Plugins.VerifiedWithPublisherHint" xml:space="preserve">
-    <value>此外掛已簽署，其發行者也已由 Macro Deck Creator Portal 審查。</value>
+    <value>此外掛已簽署，其發行者也已由 DeckLink Creator Portal 審查。</value>
   </data>
   <data name="Portable.ArchivePreview.EncryptedWarning" xml:space="preserve">
     <value>此封存檔已加密。接下來會要求您輸入密碼。</value>
   </data>
   <data name="Portable.ArchivePreview.ExportedWith" xml:space="preserve">
-    <value>由 Macro Deck {version} 匯出</value>
+    <value>由 DeckLink {version} 匯出</value>
   </data>
   <data name="Portable.ArchivePreview.FolderCount.One" xml:space="preserve">
     <value>{count} 個資料夾</value>
@@ -15852,7 +15852,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>授權</value>
   </data>
   <data name="Settings.About.LicenseDescription" xml:space="preserve">
-    <value>Macro Deck 是開放原始碼軟體。</value>
+    <value>DeckLink 是開放原始碼軟體。</value>
   </data>
   <data name="Settings.About.Licenses.AppImageNote" xml:space="preserve">
     <value>Linux AppImage 建置版本還包含一個附加的聲明檔案，列出其所隨附的系統程式庫。</value>
@@ -15912,7 +15912,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>開放原始碼授權</value>
   </data>
   <data name="Settings.About.OpenSourceLicensesDescription" xml:space="preserve">
-    <value>Macro Deck 所包含之第三方元件的授權與聲明。</value>
+    <value>DeckLink 所包含之第三方元件的授權與聲明。</value>
   </data>
   <data name="Settings.About.ViewLicenses" xml:space="preserve">
     <value>檢視授權</value>
@@ -15933,7 +15933,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>複製代碼</value>
   </data>
   <data name="Settings.Account.DefaultSuspensionMessage" xml:space="preserve">
-    <value>您的 Macro Deck 帳戶目前無法使用。</value>
+    <value>您的 DeckLink 帳戶目前無法使用。</value>
   </data>
   <data name="Settings.Account.DeviceCodeHint" xml:space="preserve">
     <value>瀏覽器中已開啟一個頁面，並已填入此代碼。若未開啟，請前往 {url} 並在該處輸入代碼。</value>
@@ -15947,7 +15947,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <comment>[remaining:string]</comment>
   </data>
   <data name="Settings.Account.Heading" xml:space="preserve">
-    <value>Macro Deck 帳戶</value>
+    <value>DeckLink 帳戶</value>
   </data>
   <data name="Settings.Account.Loading" xml:space="preserve">
     <value>正在載入帳戶…</value>
@@ -15975,7 +15975,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法完成登入。</value>
   </data>
   <data name="Settings.Account.SignInUnreachable" xml:space="preserve">
-    <value>登入時無法連線到 Macro Deck Connect。</value>
+    <value>登入時無法連線到 DeckLink Connect。</value>
   </data>
   <data name="Settings.Account.SignOut" xml:space="preserve">
     <value>登出</value>
@@ -15984,7 +15984,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>要登出嗎？</value>
   </data>
   <data name="Settings.Account.SignOutMessage" xml:space="preserve">
-    <value>您將在此裝置上登出您的 Macro Deck 帳戶。</value>
+    <value>您將在此裝置上登出您的 DeckLink 帳戶。</value>
   </data>
   <data name="Settings.Account.SigningInHint" xml:space="preserve">
     <value>瀏覽器中已開啟一個頁面，並已填入代碼。若未開啟，或代碼已過期，請取消後再試一次。</value>
@@ -15993,7 +15993,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>正在等待您在瀏覽器中完成登入…</value>
   </data>
   <data name="Settings.Adb.AllowPluginsDescription" xml:space="preserve">
-    <value>宣告了 ADB 存取權的外掛，可以使用 Macro Deck 的 ADB 連線與您的 Android 裝置搭配運作，例如執行殼層指令、複製檔案或安裝應用程式。</value>
+    <value>宣告了 ADB 存取權的外掛，可以使用 DeckLink 的 ADB 連線與您的 Android 裝置搭配運作，例如執行殼層指令、複製檔案或安裝應用程式。</value>
   </data>
   <data name="Settings.Adb.AllowPluginsLabel" xml:space="preserve">
     <value>允許外掛使用 ADB</value>
@@ -16021,11 +16021,11 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>請輸入 IP 位址或主機名稱加上連接埠，例如 192.168.1.20:5555。</value>
   </data>
   <data name="Settings.Adb.ConnectWifiFailed" xml:space="preserve">
-    <value>Macro Deck 無法連線到 {address}。</value>
+    <value>DeckLink 無法連線到 {address}。</value>
     <comment>[address:string]</comment>
   </data>
   <data name="Settings.Adb.ConnectWifiFailedReason" xml:space="preserve">
-    <value>Macro Deck 無法連線到 {address}：{reason}</value>
+    <value>DeckLink 無法連線到 {address}：{reason}</value>
     <comment>[address:string] [reason:string]</comment>
   </data>
   <data name="Settings.Adb.DefaultDeviceLabel" xml:space="preserve">
@@ -16052,10 +16052,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法下載 Android platform-tools。</value>
   </data>
   <data name="Settings.Adb.DownloadHint" xml:space="preserve">
-    <value>從 Google 下載官方 Android platform-tools（約 15 MB），僅供 Macro Deck 使用。</value>
+    <value>從 Google 下載官方 Android platform-tools（約 15 MB），僅供 DeckLink 使用。</value>
   </data>
   <data name="Settings.Adb.EnableDescription" xml:space="preserve">
-    <value>Macro Deck Android 應用程式透過 USB 連線時需要此功能。它也為 ADB 整合提供支援，該整合會新增用於控制已連線裝置的動作與變數。</value>
+    <value>DeckLink Android 應用程式透過 USB 連線時需要此功能。它也為 ADB 整合提供支援，該整合會新增用於控制已連線裝置的動作與變數。</value>
   </data>
   <data name="Settings.Adb.EnableLabel" xml:space="preserve">
     <value>啟用 ADB</value>
@@ -16094,7 +16094,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>adb 路徑</value>
   </data>
   <data name="Settings.Adb.ProgramDescription" xml:space="preserve">
-    <value>Macro Deck 尋找 adb 的位置，以及可改用的選填路徑。</value>
+    <value>DeckLink 尋找 adb 的位置，以及可改用的選填路徑。</value>
   </data>
   <data name="Settings.Adb.ProgramHeading" xml:space="preserve">
     <value>ADB 程式</value>
@@ -16124,7 +16124,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法儲存 ADB 設定。</value>
   </data>
   <data name="Settings.Adb.ServerDescription" xml:space="preserve">
-    <value>Macro Deck 目前是否能連線到 adb 伺服器。</value>
+    <value>DeckLink 目前是否能連線到 adb 伺服器。</value>
   </data>
   <data name="Settings.Adb.ServerLabel" xml:space="preserve">
     <value>ADB 伺服器</value>
@@ -16172,24 +16172,24 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>狀態</value>
   </data>
   <data name="Settings.Adb.StopServerOnExitDescription" xml:space="preserve">
-    <value>Macro Deck 結束、重新啟動或更新時會停止 ADB 伺服器，但僅限於由 Macro Deck 啟動的情況。其他使用 ADB 的程式（例如 Android Studio）將會失去連線。</value>
+    <value>DeckLink 結束、重新啟動或更新時會停止 ADB 伺服器，但僅限於由 DeckLink 啟動的情況。其他使用 ADB 的程式（例如 Android Studio）將會失去連線。</value>
   </data>
   <data name="Settings.Adb.StopServerOnExitLabel" xml:space="preserve">
-    <value>Macro Deck 結束時停止 ADB 伺服器</value>
+    <value>DeckLink 結束時停止 ADB 伺服器</value>
   </data>
   <data name="Settings.Adb.UncleanShutdown.One" xml:space="preserve">
-    <value>Macro Deck 上次未正常關閉。已清除 {count} 個殘留的 USB 連線。</value>
+    <value>DeckLink 上次未正常關閉。已清除 {count} 個殘留的 USB 連線。</value>
     <comment>[plural][count:int]</comment>
   </data>
   <data name="Settings.Adb.UncleanShutdown.Other" xml:space="preserve">
-    <value>Macro Deck 上次未正常關閉。已清除 {count} 個殘留的 USB 連線。</value>
+    <value>DeckLink 上次未正常關閉。已清除 {count} 個殘留的 USB 連線。</value>
     <comment>[plural][count:int]</comment>
   </data>
   <data name="Settings.Adb.UsbEnableDescription" xml:space="preserve">
     <value>請在手機上開啟 USB 偵錯（設定，然後開發人員選項），並確認允許此電腦的對話方塊。</value>
   </data>
   <data name="Settings.Adb.UsbEnableLabel" xml:space="preserve">
-    <value>允許 Macro Deck Android 透過 USB 連線</value>
+    <value>允許 DeckLink Android 透過 USB 連線</value>
   </data>
   <data name="Settings.Adb.UsbHeading" xml:space="preserve">
     <value>Android USB 連線</value>
@@ -16202,7 +16202,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <comment>[port:int]</comment>
   </data>
   <data name="Settings.Adb.VersionDescription" xml:space="preserve">
-    <value>Macro Deck 偵測到的 adb 版本。</value>
+    <value>DeckLink 偵測到的 adb 版本。</value>
   </data>
   <data name="Settings.Adb.VersionLabel" xml:space="preserve">
     <value>版本</value>
@@ -16226,7 +16226,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>深色</value>
   </data>
   <data name="Settings.Appearance.FontDescription" xml:space="preserve">
-    <value>用於 Macro Deck 與所有已連線用戶端的字體。</value>
+    <value>用於 DeckLink 與所有已連線用戶端的字體。</value>
   </data>
   <data name="Settings.Appearance.FontHeading" xml:space="preserve">
     <value>字型</value>
@@ -16259,7 +16259,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>要還原預設顏色嗎？</value>
   </data>
   <data name="Settings.Appearance.PaletteRestoreConfirmMessage" xml:space="preserve">
-    <value>調色盤將替換為 Macro Deck 的預設顏色，已新增的顏色會從中移除。</value>
+    <value>調色盤將替換為 DeckLink 的預設顏色，已新增的顏色會從中移除。</value>
   </data>
   <data name="Settings.Appearance.PaletteRestoreDefaults" xml:space="preserve">
     <value>還原預設顏色</value>
@@ -16268,7 +16268,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>系統</value>
   </data>
   <data name="Settings.Appearance.ThemeDescription" xml:space="preserve">
-    <value>選擇 Macro Deck 的外觀。「系統」會依循您作業系統的偏好設定。</value>
+    <value>選擇 DeckLink 的外觀。「系統」會依循您作業系統的偏好設定。</value>
   </data>
   <data name="Settings.Appearance.ThemeHeading" xml:space="preserve">
     <value>佈景主題</value>
@@ -16280,10 +16280,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>佈景主題模式</value>
   </data>
   <data name="Settings.Backups.BeforeHostUpdateDescription" xml:space="preserve">
-    <value>安裝 Macro Deck 更新前建立安全備份。</value>
+    <value>安裝 DeckLink 更新前建立安全備份。</value>
   </data>
   <data name="Settings.Backups.BeforeHostUpdateLabel" xml:space="preserve">
-    <value>Macro Deck 更新前</value>
+    <value>DeckLink 更新前</value>
   </data>
   <data name="Settings.Backups.BeforePluginUpdateDescription" xml:space="preserve">
     <value>安裝外掛更新前建立安全備份。</value>
@@ -16389,10 +16389,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>備份頁面</value>
   </data>
   <data name="Settings.Backups.PendingRestoreNotice" xml:space="preserve">
-    <value>已暫存還原。Macro Deck 會在啟動期間套用還原，早於載入任何資料之前。</value>
+    <value>已暫存還原。DeckLink 會在啟動期間套用還原，早於載入任何資料之前。</value>
   </data>
   <data name="Settings.Backups.PendingRestoreQuitNotice" xml:space="preserve">
-    <value>請結束 Macro Deck 並重新啟動，以完成還原。</value>
+    <value>請結束 DeckLink 並重新啟動，以完成還原。</value>
   </data>
   <data name="Settings.Backups.PreviousPage" xml:space="preserve">
     <value>上一頁</value>
@@ -16431,13 +16431,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>遠端</value>
   </data>
   <data name="Settings.Backups.RestartFailedDetail" xml:space="preserve">
-    <value>請關閉 Macro Deck 並重新啟動，以完成套用還原。</value>
+    <value>請關閉 DeckLink 並重新啟動，以完成套用還原。</value>
   </data>
   <data name="Settings.Backups.RestartFailedToast" xml:space="preserve">
-    <value>Macro Deck 無法自行重新啟動</value>
+    <value>DeckLink 無法自行重新啟動</value>
   </data>
   <data name="Settings.Backups.RestoreAdoptsRecoveryKey" xml:space="preserve">
-    <value>還原後，Macro Deck 將使用您剛輸入的復原金鑰。截至目前，此安裝所建立的備份只能以其目前的復原金鑰開啟，因此請確認您已在繼續前儲存該金鑰。</value>
+    <value>還原後，DeckLink 將使用您剛輸入的復原金鑰。截至目前，此安裝所建立的備份只能以其目前的復原金鑰開啟，因此請確認您已在繼續前儲存該金鑰。</value>
   </data>
   <data name="Settings.Backups.RestoreButton" xml:space="preserve">
     <value>還原…</value>
@@ -16530,7 +16530,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>繼續</value>
   </data>
   <data name="Settings.ClientTargets.Description" xml:space="preserve">
-    <value>設定一台會執行您自行建置之 Macro Deck 網頁用戶端的裝置。</value>
+    <value>設定一台會執行您自行建置之 DeckLink 網頁用戶端的裝置。</value>
   </data>
   <data name="Settings.ClientTargets.Retry" xml:space="preserve">
     <value>重試</value>
@@ -16554,7 +16554,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>APK 已儲存。</value>
   </data>
   <data name="Settings.CompanionApp.AutoUpdateDescription" xml:space="preserve">
-    <value>更新透過 ADB 連接、且是由 Macro Deck 安裝的裝置上的應用程式。Google Play 會自行更新它安裝的版本。</value>
+    <value>更新透過 ADB 連接、且是由 DeckLink 安裝的裝置上的應用程式。Google Play 會自行更新它安裝的版本。</value>
   </data>
   <data name="Settings.CompanionApp.AutoUpdateLabel" xml:space="preserve">
     <value>自動安裝更新</value>
@@ -16634,7 +16634,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <comment>[name:string]</comment>
   </data>
   <data name="Settings.CompanionApp.InstallDescription" xml:space="preserve">
-    <value>在透過 ADB 連接的 Android 裝置上安裝 Macro Deck 配套應用程式，並保持其為最新版本。</value>
+    <value>在透過 ADB 連接的 Android 裝置上安裝 DeckLink 配套應用程式，並保持其為最新版本。</value>
   </data>
   <data name="Settings.CompanionApp.InstallHeading" xml:space="preserve">
     <value>安裝到裝置</value>
@@ -16737,13 +16737,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>要啟用開發人員模式嗎？</value>
   </data>
   <data name="Settings.Developer.EnableConfirmMessage" xml:space="preserve">
-    <value>開發人員模式允許您自行執行的應用程式與 Macro Deck 配對並註冊為外掛，也允許安裝未經簽署的外掛。請僅在您了解這會讓外掛可以做什麼時才開啟。</value>
+    <value>開發人員模式允許您自行執行的應用程式與 DeckLink 配對並註冊為外掛，也允許安裝未經簽署的外掛。請僅在您了解這會讓外掛可以做什麼時才開啟。</value>
   </data>
   <data name="Settings.Developer.Heading" xml:space="preserve">
     <value>開發人員</value>
   </data>
   <data name="Settings.Developer.ModeDescription" xml:space="preserve">
-    <value>互動式外掛配對需要此模式：您正在開發或自行執行的外掛可以要求配對，您可以在 Macro Deck 中核准或拒絕。除非您正在開發外掛，否則請保持關閉。</value>
+    <value>互動式外掛配對需要此模式：您正在開發或自行執行的外掛可以要求配對，您可以在 DeckLink 中核准或拒絕。除非您正在開發外掛，否則請保持關閉。</value>
   </data>
   <data name="Settings.Developer.ModeLabel" xml:space="preserve">
     <value>開發人員模式</value>
@@ -16778,7 +16778,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>尚無裝置</value>
   </data>
   <data name="Settings.Devices.EmptyMessage" xml:space="preserve">
-    <value>登入 Macro Deck 的裝置會顯示在這裡。</value>
+    <value>登入 DeckLink 的裝置會顯示在這裡。</value>
   </data>
   <data name="Settings.Devices.LastSeenPrefix" xml:space="preserve">
     <value>上次上線時間 {time}</value>
@@ -16993,7 +16993,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>更新</value>
   </data>
   <data name="Settings.Http.Description" xml:space="preserve">
-    <value>Macro Deck 內建整合所發出的 HTTP 要求與連線的設定。</value>
+    <value>DeckLink 內建整合所發出的 HTTP 要求與連線的設定。</value>
   </data>
   <data name="Settings.Http.Heading" xml:space="preserve">
     <value>HTTP</value>
@@ -17024,7 +17024,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>目前語言</value>
   </data>
   <data name="Settings.Language.Description" xml:space="preserve">
-    <value>選擇 Macro Deck 在所有已連線用戶端中使用的語言。</value>
+    <value>選擇 DeckLink 在所有已連線用戶端中使用的語言。</value>
   </data>
   <data name="Settings.Language.SystemOption" xml:space="preserve">
     <value>系統</value>
@@ -17037,16 +17037,16 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>時間格式</value>
   </data>
   <data name="Settings.License.AccountSignedOut" xml:space="preserve">
-    <value>登入您的 Macro Deck 帳戶，即可也在其他電腦上使用此授權。</value>
+    <value>登入您的 DeckLink 帳戶，即可也在其他電腦上使用此授權。</value>
   </data>
   <data name="Settings.License.AccountSynced" xml:space="preserve">
-    <value>已儲存至您的 Macro Deck 帳戶。已登入此帳戶的其他電腦若沒有授權，會收到此授權。</value>
+    <value>已儲存至您的 DeckLink 帳戶。已登入此帳戶的其他電腦若沒有授權，會收到此授權。</value>
   </data>
   <data name="Settings.License.BillingIdLabel" xml:space="preserve">
     <value>帳單 ID</value>
   </data>
   <data name="Settings.License.Description" xml:space="preserve">
-    <value>此主機持有的 Macro Deck 配套應用程式授權。主機會將它提供給每個連線的配套應用程式。</value>
+    <value>此主機持有的 DeckLink 配套應用程式授權。主機會將它提供給每個連線的配套應用程式。</value>
   </data>
   <data name="Settings.License.HideDetails" xml:space="preserve">
     <value>隱藏詳細資料</value>
@@ -17055,7 +17055,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>授權</value>
   </data>
   <data name="Settings.License.IssuePending" xml:space="preserve">
-    <value>您的購買項目正在轉換為授權。這需要網路連線，Macro Deck 會自動持續嘗試。</value>
+    <value>您的購買項目正在轉換為授權。這需要網路連線，DeckLink 會自動持續嘗試。</value>
   </data>
   <data name="Settings.License.IssuedAtLabel" xml:space="preserve">
     <value>核發時間</value>
@@ -17085,7 +17085,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>兌換優惠代碼</value>
   </data>
   <data name="Settings.License.Redeem.Description" xml:space="preserve">
-    <value>有配套應用程式的優惠代碼嗎？請在此輸入，為您的 Macro Deck 帳戶解鎖授權。</value>
+    <value>有配套應用程式的優惠代碼嗎？請在此輸入，為您的 DeckLink 帳戶解鎖授權。</value>
   </data>
   <data name="Settings.License.Redeem.CodeLabel" xml:space="preserve">
     <value>優惠代碼</value>
@@ -17103,7 +17103,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此處不接受 Google Play 和 App Store 的代碼。請在 Google Play 或 App Store 中兌換。</value>
   </data>
   <data name="Settings.License.Redeem.Result.AccountLicenseExists" xml:space="preserve">
-    <value>您的 Macro Deck 帳戶已有配套應用程式授權，現已在此使用。</value>
+    <value>您的 DeckLink 帳戶已有配套應用程式授權，現已在此使用。</value>
   </data>
   <data name="Settings.License.Redeem.Result.AlreadyLicensed" xml:space="preserve">
     <value>此電腦已有配套應用程式授權，因此未使用此代碼。</value>
@@ -17121,7 +17121,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此優惠代碼所對應的授權已不再有效。</value>
   </data>
   <data name="Settings.License.Redeem.Result.AccountSuspended" xml:space="preserve">
-    <value>您的 Macro Deck 帳戶已停用，因此無法兌換優惠代碼。</value>
+    <value>您的 DeckLink 帳戶已停用，因此無法兌換優惠代碼。</value>
   </data>
   <data name="Settings.License.Redeem.Result.RateLimited" xml:space="preserve">
     <value>嘗試次數過多。請於 {time} 後再試。</value>
@@ -17133,7 +17133,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>目前無法兌換優惠代碼。請稍後再試。</value>
   </data>
   <data name="Settings.License.Redeem.Result.SignedOut" xml:space="preserve">
-    <value>請登入您的 Macro Deck 帳戶以兌換優惠代碼。</value>
+    <value>請登入您的 DeckLink 帳戶以兌換優惠代碼。</value>
   </data>
   <data name="Settings.License.Redeem.Result.Failed" xml:space="preserve">
     <value>無法兌換優惠代碼。請再試一次。</value>
@@ -17169,7 +17169,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>測試授權。僅在開發人員模式開啟時有效，且只會解鎖配套應用程式的偵錯版本。</value>
   </data>
   <data name="Settings.Logging.Description" xml:space="preserve">
-    <value>控制 Macro Deck 執行時記錄的詳細程度。</value>
+    <value>控制 DeckLink 執行時記錄的詳細程度。</value>
   </data>
   <data name="Settings.Logging.Level.Debug" xml:space="preserve">
     <value>偵錯</value>
@@ -17203,7 +17203,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>下載 Claude Desktop 擴充功能</value>
   </data>
   <data name="Settings.Mcp.ClaudeDesktopHint" xml:space="preserve">
-    <value>在 Claude Desktop 中開啟下載的檔案，即可在其中安裝 Macro Deck。此檔案包含這個權杖，安裝後請將其刪除。</value>
+    <value>在 Claude Desktop 中開啟下載的檔案，即可在其中安裝 DeckLink。此檔案包含這個權杖，安裝後請將其刪除。</value>
   </data>
   <data name="Settings.Mcp.ClaudeDesktopSaveFailed" xml:space="preserve">
     <value>無法儲存 Claude Desktop 擴充功能</value>
@@ -17238,7 +17238,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>尚無存取權杖</value>
   </data>
   <data name="Settings.Mcp.EmptyMessage" xml:space="preserve">
-    <value>建立一個權杖並加入 AI 用戶端，即可連線到 Macro Deck。</value>
+    <value>建立一個權杖並加入 AI 用戶端，即可連線到 DeckLink。</value>
   </data>
   <data name="Settings.Mcp.EndpointHint" xml:space="preserve">
     <value>在此電腦上使用此位址。在網路中的其他電腦上，請將 127.0.0.1 替換為此電腦的網路位址。每個連線都需要存取權杖。</value>
@@ -17301,7 +17301,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>未知的用戶端</value>
   </data>
   <data name="Settings.Modal.AccountDefaultName" xml:space="preserve">
-    <value>Macro Deck 帳戶</value>
+    <value>DeckLink 帳戶</value>
   </data>
   <data name="Settings.Modal.AccountNavLabel" xml:space="preserve">
     <value>帳戶</value>
@@ -17319,23 +17319,23 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>立即重新啟動</value>
   </data>
   <data name="Settings.Network.ConfiguredPortIgnoredNote" xml:space="preserve">
-    <value>上次啟動時無法使用連接埠 {configuredPort}，因此 Macro Deck 正在監聽 {activePort}。請選擇其他連接埠。</value>
+    <value>上次啟動時無法使用連接埠 {configuredPort}，因此 DeckLink 正在監聽 {activePort}。請選擇其他連接埠。</value>
     <comment>[configuredPort:int][activePort:int]</comment>
   </data>
   <data name="Settings.Network.Description" xml:space="preserve">
-    <value>Macro Deck 用來接聽您網路上手機、平板和瀏覽器連線的連接埠。</value>
+    <value>DeckLink 用來接聽您網路上手機、平板和瀏覽器連線的連接埠。</value>
   </data>
   <data name="Settings.Network.IdentityDescription" xml:space="preserve">
-    <value>當手機或平板透過輸入此電腦的位址連線時，Macro Deck 應用程式會顯示相同的代碼。只有兩者相符時才在該處登入。</value>
+    <value>當手機或平板透過輸入此電腦的位址連線時，DeckLink 應用程式會顯示相同的代碼。只有兩者相符時才在該處登入。</value>
   </data>
   <data name="Settings.Network.DiscoveryDescription" xml:space="preserve">
-    <value>讓手機和平板上的 Macro Deck 應用程式自動找到此電腦。網路上的其他裝置可以看到它的名稱和版本。</value>
+    <value>讓手機和平板上的 DeckLink 應用程式自動找到此電腦。網路上的其他裝置可以看到它的名稱和版本。</value>
   </data>
   <data name="Settings.Network.DiscoveryLabel" xml:space="preserve">
     <value>在區域網路上顯示</value>
   </data>
   <data name="Settings.Network.ReverseProxyDescription" xml:space="preserve">
-    <value>僅在此電腦上執行 nginx、Caddy 或 Traefik 等反向 Proxy，並將連線轉送給 Macro Deck 時才開啟。開啟後，Macro Deck 會使用 Proxy 回報的每個用戶端位址與 HTTPS 狀態。</value>
+    <value>僅在此電腦上執行 nginx、Caddy 或 Traefik 等反向 Proxy，並將連線轉送給 DeckLink 時才開啟。開啟後，DeckLink 會使用 Proxy 回報的每個用戶端位址與 HTTPS 狀態。</value>
   </data>
   <data name="Settings.Network.ReverseProxyLabel" xml:space="preserve">
     <value>位於此電腦上的反向 Proxy 之後</value>
@@ -17345,13 +17345,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <comment>[port:int]</comment>
   </data>
   <data name="Settings.Network.ListenerUnavailableChoosePort" xml:space="preserve">
-    <value>請在下方選擇其他連接埠，然後重新啟動 Macro Deck。</value>
+    <value>請在下方選擇其他連接埠，然後重新啟動 DeckLink。</value>
   </data>
   <data name="Settings.Network.ListenerUnavailableClearOverride" xml:space="preserve">
-    <value>請清除 MACRO_DECK_PORT，或將其設為可用的連接埠，然後重新啟動 Macro Deck。</value>
+    <value>請清除 MACRO_DECK_PORT，或將其設為可用的連接埠，然後重新啟動 DeckLink。</value>
   </data>
   <data name="Settings.Network.ListenerUnavailableNote" xml:space="preserve">
-    <value>Macro Deck 無法開啟連接埠 {port} 以接受網路連線，因此手機、平板和瀏覽器無法連到此電腦。可能是其他程式正在使用該連接埠，或作業系統已保留它。</value>
+    <value>DeckLink 無法開啟連接埠 {port} 以接受網路連線，因此手機、平板和瀏覽器無法連到此電腦。可能是其他程式正在使用該連接埠，或作業系統已保留它。</value>
     <comment>[port:int]</comment>
   </data>
   <data name="Settings.Network.ListeningPortDescriptionListening" xml:space="preserve">
@@ -17376,23 +17376,23 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法儲存連接埠。</value>
   </data>
   <data name="Settings.Network.RestartConfirmHeading" xml:space="preserve">
-    <value>要重新啟動 Macro Deck 嗎？</value>
+    <value>要重新啟動 DeckLink 嗎？</value>
   </data>
   <data name="Settings.Network.RestartConfirmLater" xml:space="preserve">
     <value>稍後</value>
   </data>
   <data name="Settings.Network.RestartConfirmMessage" xml:space="preserve">
-    <value>Macro Deck 將重新啟動，以便在新的連接埠上監聽。已連線的裝置會中斷連線，並在新的連接埠上重新連線。</value>
+    <value>DeckLink 將重新啟動，以便在新的連接埠上監聽。已連線的裝置會中斷連線，並在新的連接埠上重新連線。</value>
   </data>
   <data name="Settings.Network.RestartNowAction" xml:space="preserve">
     <value>立即重新啟動</value>
   </data>
   <data name="Settings.Network.RestartRequiredNote" xml:space="preserve">
-    <value>連接埠 {configuredPort} 會在 Macro Deck 重新啟動後生效。在此之前，用戶端仍會透過連接埠 {activePort} 連線。</value>
+    <value>連接埠 {configuredPort} 會在 DeckLink 重新啟動後生效。在此之前，用戶端仍會透過連接埠 {activePort} 連線。</value>
     <comment>[configuredPort:int][activePort:int]</comment>
   </data>
   <data name="Settings.Network.Tls.AuthorityDescription" xml:space="preserve">
-    <value>Macro Deck 會以此憑證授權單位簽發自己的憑證。裝置只需安裝一次，之後憑證更新時仍可正常運作。</value>
+    <value>DeckLink 會以此憑證授權單位簽發自己的憑證。裝置只需安裝一次，之後憑證更新時仍可正常運作。</value>
   </data>
   <data name="Settings.Network.Tls.AuthorityFingerprintLabel" xml:space="preserve">
     <value>授權單位指紋</value>
@@ -17437,7 +17437,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>已儲存的憑證無效，無法使用。</value>
   </data>
   <data name="Settings.Network.Tls.FailureCryptographyUnavailable" xml:space="preserve">
-    <value>由於作業系統的加密服務無法使用，HTTPS 已關閉。在 Windows 上，請確認 CNG Key Isolation (KeyIso) 服務正在執行，然後重新啟動 Macro Deck。</value>
+    <value>由於作業系統的加密服務無法使用，HTTPS 已關閉。在 Windows 上，請確認 CNG Key Isolation (KeyIso) 服務正在執行，然後重新啟動 DeckLink。</value>
   </data>
   <data name="Settings.Network.Tls.FailureGeneric" xml:space="preserve">
     <value>無法使用此憑證。請在下方更換。</value>
@@ -17470,7 +17470,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>取代 HTTP 監聽器</value>
   </data>
   <data name="Settings.Network.Tls.PortConflictsWithPublicPort" xml:space="preserve">
-    <value>HTTPS 連接埠必須與 Macro Deck 已在使用的連接埠不同。</value>
+    <value>HTTPS 連接埠必須與 DeckLink 已在使用的連接埠不同。</value>
   </data>
   <data name="Settings.Network.Tls.PortDefault" xml:space="preserve">
     <value>預設為 {port}。</value>
@@ -17493,19 +17493,19 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>要建立新的憑證授權單位嗎？</value>
   </data>
   <data name="Settings.Network.Tls.RegenerateAuthorityConfirmMessage" xml:space="preserve">
-    <value>每台裝置都必須安裝並信任新的憑證，才能再次透過安全連線連上 Macro Deck。</value>
+    <value>每台裝置都必須安裝並信任新的憑證，才能再次透過安全連線連上 DeckLink。</value>
   </data>
   <data name="Settings.Network.Tls.RegenerateConfirmHeading" xml:space="preserve">
     <value>要重新產生憑證嗎？</value>
   </data>
   <data name="Settings.Network.Tls.RegenerateConfirmMessage" xml:space="preserve">
-    <value>新的主機憑證會由同一個本機憑證授權單位簽發。已信任 Macro Deck 的裝置會繼續正常運作。</value>
+    <value>新的主機憑證會由同一個本機憑證授權單位簽發。已信任 DeckLink 的裝置會繼續正常運作。</value>
   </data>
   <data name="Settings.Network.Tls.ReissueAction" xml:space="preserve">
     <value>重新簽發主機憑證</value>
   </data>
   <data name="Settings.Network.Tls.ReissueDescription" xml:space="preserve">
-    <value>建立由同一憑證授權單位簽署的新主機憑證。已信任 Macro Deck 的裝置會繼續正常運作。</value>
+    <value>建立由同一憑證授權單位簽署的新主機憑證。已信任 DeckLink 的裝置會繼續正常運作。</value>
   </data>
   <data name="Settings.Network.Tls.ReissueFailed" xml:space="preserve">
     <value>無法重新簽發主機憑證。</value>
@@ -17514,16 +17514,16 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法套用 HTTPS 設定。請檢查下方的連接埠。</value>
   </data>
   <data name="Settings.Network.Tls.RejectionHttpsPortConflictsWithLoopbackPort" xml:space="preserve">
-    <value>HTTPS 連接埠已被 Macro Deck 本身使用。</value>
+    <value>HTTPS 連接埠已被 DeckLink 本身使用。</value>
   </data>
   <data name="Settings.Network.Tls.RejectionHttpsPortConflictsWithPublicPort" xml:space="preserve">
-    <value>HTTPS 連接埠與 Macro Deck 已在使用的連接埠衝突。</value>
+    <value>HTTPS 連接埠與 DeckLink 已在使用的連接埠衝突。</value>
   </data>
   <data name="Settings.Network.Tls.RejectionNoCertificate" xml:space="preserve">
     <value>開啟 HTTPS 之前，請先新增憑證。</value>
   </data>
   <data name="Settings.Network.Tls.ReplaceModeWarning" xml:space="preserve">
-    <value>以 HTTPS 取代 HTTP 監聽器會產生以下影響：尚未安裝 Macro Deck 憑證的裝置將無法再下載它，因此請先完成這些裝置的設定；整合使用的登入重新導向位址會變更為 https://127.0.0.1:{port}/api/integrations/oauth/callback，必須在各服務供應商處重新註冊（例如 Spotify，部分供應商拒絕在 127.0.0.1 上使用 https）；透過 USB 連接的手機也會改以 HTTPS 連到 Macro Deck，並且必須信任該憑證。</value>
+    <value>以 HTTPS 取代 HTTP 監聽器會產生以下影響：尚未安裝 DeckLink 憑證的裝置將無法再下載它，因此請先完成這些裝置的設定；整合使用的登入重新導向位址會變更為 https://127.0.0.1:{port}/api/integrations/oauth/callback，必須在各服務供應商處重新註冊（例如 Spotify，部分供應商拒絕在 127.0.0.1 上使用 https）；透過 USB 連接的手機也會改以 HTTPS 連到 DeckLink，並且必須信任該憑證。</value>
     <comment>[port:int]</comment>
   </data>
   <data name="Settings.Network.Tls.SaveFailed" xml:space="preserve">
@@ -17536,7 +17536,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>來源</value>
   </data>
   <data name="Settings.Network.Tls.SourceLocalCa" xml:space="preserve">
-    <value>由 Macro Deck 本機憑證授權單位簽發</value>
+    <value>由 DeckLink 本機憑證授權單位簽發</value>
   </data>
   <data name="Settings.Network.Tls.SourceSelfSigned" xml:space="preserve">
     <value>自行簽署</value>
@@ -17551,7 +17551,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>憑證 PEM</value>
   </data>
   <data name="Settings.Network.Tls.UploadDescription" xml:space="preserve">
-    <value>請以 PEM 格式提供憑證及其對應的私密金鑰，可以貼上內容或選擇檔案。Macro Deck 會先檢查這組憑證與金鑰是否有效，並能作為 TLS 伺服器憑證載入，然後才會取代目前的憑證。</value>
+    <value>請以 PEM 格式提供憑證及其對應的私密金鑰，可以貼上內容或選擇檔案。DeckLink 會先檢查這組憑證與金鑰是否有效，並能作為 TLS 伺服器憑證載入，然後才會取代目前的憑證。</value>
   </data>
   <data name="Settings.Network.Tls.UploadHeading" xml:space="preserve">
     <value>上傳憑證</value>
@@ -17650,7 +17650,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>金鑰環保護</value>
   </data>
   <data name="Settings.Security.KeyRing.Unprotected.NoKeystore" xml:space="preserve">
-    <value>此系統未提供 Macro Deck 可用的機密儲存空間，因此金鑰環會以可直接讀取的方式保存在磁碟上。</value>
+    <value>此系統未提供 DeckLink 可用的機密儲存空間，因此金鑰環會以可直接讀取的方式保存在磁碟上。</value>
   </data>
   <data name="Settings.Security.KeyRing.Unprotected.Portable" xml:space="preserve">
     <value>可攜式安裝會讓金鑰環保持可直接讀取，因此仍可在另一台電腦上使用。</value>
@@ -17659,7 +17659,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>請匯出您的備份復原金鑰以保護金鑰環。在此之前，它會以可直接讀取的方式保存在磁碟上。</value>
   </data>
   <data name="Settings.Security.LockScreenDescription" xml:space="preserve">
-    <value>無論您在此選擇什麼，只要此電腦處於鎖定狀態，就會封鎖動作執行。在 Linux 上，Macro Deck 無法偵測此電腦是否已鎖定，因此動作會繼續執行，已連線的用戶端也不會被鎖定。</value>
+    <value>無論您在此選擇什麼，只要此電腦處於鎖定狀態，就會封鎖動作執行。在 Linux 上，DeckLink 無法偵測此電腦是否已鎖定，因此動作會繼續執行，已連線的用戶端也不會被鎖定。</value>
   </data>
   <data name="Settings.Security.LockScreenHeading" xml:space="preserve">
     <value>鎖定畫面</value>
@@ -17701,7 +17701,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>重設密碼</value>
   </data>
   <data name="Settings.Security.ResetPasswordDescription" xml:space="preserve">
-    <value>您目前就在執行 Macro Deck 的電腦上，因此不需要目前的密碼即可設定新密碼。這會登出所有遠端工作階段。</value>
+    <value>您目前就在執行 DeckLink 的電腦上，因此不需要目前的密碼即可設定新密碼。這會登出所有遠端工作階段。</value>
   </data>
   <data name="Settings.Security.SignOutAction" xml:space="preserve">
     <value>登出</value>
@@ -17710,7 +17710,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>要登出嗎？</value>
   </data>
   <data name="Settings.Security.SignOutConfirmMessage" xml:space="preserve">
-    <value>此工作階段將結束，Macro Deck 會返回登入畫面。</value>
+    <value>此工作階段將結束，DeckLink 會返回登入畫面。</value>
   </data>
   <data name="Settings.Security.SignOutDescription" xml:space="preserve">
     <value>結束此工作階段。之後需要重新登入。</value>
@@ -17734,16 +17734,16 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>使用者名稱</value>
   </data>
   <data name="Settings.Startup.BackgroundDescription" xml:space="preserve">
-    <value>控制 Macro Deck 在沒有視窗、仍持續執行時的顯示方式。</value>
+    <value>控制 DeckLink 在沒有視窗、仍持續執行時的顯示方式。</value>
   </data>
   <data name="Settings.Startup.BackgroundHeading" xml:space="preserve">
     <value>背景</value>
   </data>
   <data name="Settings.Startup.Description" xml:space="preserve">
-    <value>控制登入電腦時是否自動啟動 Macro Deck。</value>
+    <value>控制登入電腦時是否自動啟動 DeckLink。</value>
   </data>
   <data name="Settings.Startup.HideDockIconDescription" xml:space="preserve">
-    <value>關閉視窗時，從 Dock 移除 Macro Deck，並保留在選單列中。最小化時會保留 Dock 圖示，而在登入時隱藏啟動的程式則不會顯示圖示。</value>
+    <value>關閉視窗時，從 Dock 移除 DeckLink，並保留在選單列中。最小化時會保留 Dock 圖示，而在登入時隱藏啟動的程式則不會顯示圖示。</value>
   </data>
   <data name="Settings.Startup.HideDockIconLabel" xml:space="preserve">
     <value>在背景執行時隱藏 Dock 圖示</value>
@@ -17755,20 +17755,20 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>啟動時最小化到系統匣</value>
   </data>
   <data name="Settings.Startup.StartWithSystemDescription" xml:space="preserve">
-    <value>登入後自動啟動 Macro Deck。</value>
+    <value>登入後自動啟動 DeckLink。</value>
   </data>
   <data name="Settings.Startup.StartWithSystemLabel" xml:space="preserve">
     <value>隨系統啟動</value>
   </data>
   <data name="Settings.Startup.Unsupported" xml:space="preserve">
-    <value>自動啟動僅適用於已安裝的 Macro Deck 應用程式。</value>
+    <value>自動啟動僅適用於已安裝的 DeckLink 應用程式。</value>
   </data>
   <data name="Settings.Update.AvailableApt" xml:space="preserve">
     <value>版本 {version} 已可用。發布到 APT 套件庫後，請執行 sudo apt update &amp;&amp; sudo apt upgrade。測試版只會透過 beta 套件組合提供。</value>
     <comment>[version:string]</comment>
   </data>
   <data name="Settings.Update.AvailableExternal" xml:space="preserve">
-    <value>版本 {version} 已可用。請從 Macro Deck 網站下載，以更新您的 AppImage、DEB 或 RPM 安裝版本。</value>
+    <value>版本 {version} 已可用。請從 DeckLink 網站下載，以更新您的 AppImage、DEB 或 RPM 安裝版本。</value>
     <comment>[version:string]</comment>
   </data>
   <data name="Settings.Update.AvailableInApp" xml:space="preserve">
@@ -17810,7 +17810,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>正在檢查更新…</value>
   </data>
   <data name="Settings.Update.Description" xml:space="preserve">
-    <value>保持 Macro Deck 為最新版本。</value>
+    <value>保持 DeckLink 為最新版本。</value>
   </data>
   <data name="Settings.Update.DownloadInstallAction" xml:space="preserve">
     <value>下載並安裝</value>
@@ -17828,7 +17828,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>更新</value>
   </data>
   <data name="Settings.Update.IdleStatus" xml:space="preserve">
-    <value>檢查是否有較新版本的 Macro Deck 可用。</value>
+    <value>檢查是否有較新版本的 DeckLink 可用。</value>
   </data>
   <data name="Settings.Update.InstallConfirmAction" xml:space="preserve">
     <value>下載並重新啟動</value>
@@ -17837,20 +17837,20 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>安裝更新</value>
   </data>
   <data name="Settings.Update.InstallConfirmMessage" xml:space="preserve">
-    <value>Macro Deck 將下載版本 {version} 並重新啟動以完成安裝。您的設定會自動儲存。</value>
+    <value>DeckLink 將下載版本 {version} 並重新啟動以完成安裝。您的設定會自動儲存。</value>
     <comment>[version:string]</comment>
   </data>
   <data name="Settings.Update.InstallFailed" xml:space="preserve">
     <value>無法安裝更新。請再試一次。</value>
   </data>
   <data name="Settings.Update.Installing" xml:space="preserve">
-    <value>正在下載並安裝更新。Macro Deck 將會重新啟動。</value>
+    <value>正在下載並安裝更新。DeckLink 將會重新啟動。</value>
   </data>
   <data name="Settings.Update.ModeAutomatic" xml:space="preserve">
     <value>自動</value>
   </data>
   <data name="Settings.Update.ModeAutomaticDescription" xml:space="preserve">
-    <value>Macro Deck 會在背景下載更新，並在您結束程式時安裝。</value>
+    <value>DeckLink 會在背景下載更新，並在您結束程式時安裝。</value>
   </data>
   <data name="Settings.Update.ModeChangeFailed" xml:space="preserve">
     <value>無法變更更新設定。請再試一次。</value>
@@ -17862,13 +17862,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>僅通知</value>
   </data>
   <data name="Settings.Update.ModeNotifyOnlyDescription" xml:space="preserve">
-    <value>Macro Deck 會檢查更新，並在下載和安裝前詢問您。</value>
+    <value>DeckLink 會檢查更新，並在下載和安裝前詢問您。</value>
   </data>
   <data name="Settings.Update.ModeOff" xml:space="preserve">
     <value>關閉</value>
   </data>
   <data name="Settings.Update.ModeOffDescription" xml:space="preserve">
-    <value>Macro Deck 絕不會自行檢查更新。您隨時仍可在此檢查。</value>
+    <value>DeckLink 絕不會自行檢查更新。您隨時仍可在此檢查。</value>
   </data>
   <data name="Settings.Update.NotNowAction" xml:space="preserve">
     <value>稍後再說</value>
@@ -17893,7 +17893,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此版本不提供自動更新。</value>
   </data>
   <data name="Settings.Update.UpToDateBeta" xml:space="preserve">
-    <value>您正在使用測試版。Macro Deck 會提供比此版本更新的下一個穩定版。</value>
+    <value>您正在使用測試版。DeckLink 會提供比此版本更新的下一個穩定版。</value>
   </data>
   <data name="Settings.Update.UpToDateNoVersion" xml:space="preserve">
     <value>您已是最新版本。</value>
@@ -17921,7 +17921,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>目前無法連接此裝置。請拔除後重新插入。</value>
   </data>
   <data name="Settings.Usb.ConnectHint" xml:space="preserve">
-    <value>連線期間，手機不提供檔案傳輸。若未安裝 Macro Deck 應用程式，手機會詢問要開啟哪個應用程式。</value>
+    <value>連線期間，手機不提供檔案傳輸。若未安裝 DeckLink 應用程式，手機會詢問要開啟哪個應用程式。</value>
   </data>
   <data name="Settings.Usb.DevicesHeading" xml:space="preserve">
     <value>裝置</value>
@@ -17933,7 +17933,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>在您開啟之前一律關閉，且並非所有手機都支援此功能。ADB 和 Wi-Fi 仍會照常運作。</value>
   </data>
   <data name="Settings.Usb.FeatureDescription" xml:space="preserve">
-    <value>無需在手機上進行開發人員設定，即可透過 USB 傳輸線連接 Macro Deck 應用程式。</value>
+    <value>無需在手機上進行開發人員設定，即可透過 USB 傳輸線連接 DeckLink 應用程式。</value>
   </data>
   <data name="Settings.Usb.FeatureTitle" xml:space="preserve">
     <value>免偵錯的 USB 連線</value>
@@ -17945,13 +17945,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>USB 連線</value>
   </data>
   <data name="Settings.Usb.HttpsOnly" xml:space="preserve">
-    <value>Macro Deck 僅接受 HTTPS 時無法使用。請在 設定 &gt; 網路 中，將監聽器模式設為「使用額外的 HTTPS 連接埠」，或關閉 HTTPS。</value>
+    <value>DeckLink 僅接受 HTTPS 時無法使用。請在 設定 &gt; 網路 中，將監聽器模式設為「使用額外的 HTTPS 連接埠」，或關閉 HTTPS。</value>
   </data>
   <data name="Settings.Usb.IosDescription" xml:space="preserve">
     <value>在 Windows 上安裝 Apple 裝置 應用程式，或在 Linux 上安裝 usbmuxd 服務。</value>
   </data>
   <data name="Settings.Usb.IosHint" xml:space="preserve">
-    <value>iPhone 或 iPad 在 Macro Deck 開啟時會連接。</value>
+    <value>iPhone 或 iPad 在 DeckLink 開啟時會連接。</value>
   </data>
   <data name="Settings.Usb.IosLabel" xml:space="preserve">
     <value>iPhone 與 iPad</value>
@@ -17966,7 +17966,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>請以可傳輸資料的 USB 傳輸線連接手機或平板。</value>
   </data>
   <data name="Settings.Usb.NoPublicListener" xml:space="preserve">
-    <value>Macro Deck 沒有網路監聽器時無法使用。請在 設定 &gt; 網路 中檢查連接埠。</value>
+    <value>DeckLink 沒有網路監聽器時無法使用。請在 設定 &gt; 網路 中檢查連接埠。</value>
   </data>
   <data name="Settings.Usb.NoRemembered" xml:space="preserve">
     <value>尚未記住任何裝置。</value>
@@ -18002,7 +18002,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>等待應用程式</value>
   </data>
   <data name="Settings.Usb.StateConnectingHint" xml:space="preserve">
-    <value>請在 iPhone 或 iPad 上開啟 Macro Deck。</value>
+    <value>請在 iPhone 或 iPad 上開啟 DeckLink。</value>
   </data>
   <data name="Settings.Usb.StateLinked" xml:space="preserve">
     <value>已連線</value>
@@ -18023,7 +18023,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>等待連線</value>
   </data>
   <data name="Settings.Usb.StateWaitingForApp" xml:space="preserve">
-    <value>等待 Macro Deck 應用程式</value>
+    <value>等待 DeckLink 應用程式</value>
   </data>
   <data name="Settings.Usb.StatusHeading" xml:space="preserve">
     <value>狀態</value>
@@ -18068,7 +18068,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>建立您的帳戶。之後您可以用它從瀏覽器或其他裝置登入。</value>
   </data>
   <data name="Setup.Welcome.Title" xml:space="preserve">
-    <value>歡迎使用 Macro Deck</value>
+    <value>歡迎使用 DeckLink</value>
   </data>
   <data name="Shell.ConnectionPanel.Addresses" xml:space="preserve">
     <value>位址</value>
@@ -18104,13 +18104,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>{time} 後到期</value>
   </data>
   <data name="Shell.ConnectionPanel.PublicListenerUnavailable" xml:space="preserve">
-    <value>Macro Deck 目前無法在網路上連線：無法開啟任何公開監聽器。請在 設定 &gt; 網路 中檢查連接埠與 HTTPS 設定，然後重新啟動 Macro Deck。</value>
+    <value>DeckLink 目前無法在網路上連線：無法開啟任何公開監聽器。請在 設定 &gt; 網路 中檢查連接埠與 HTTPS 設定，然後重新啟動 DeckLink。</value>
   </data>
   <data name="Shell.ConnectionPanel.QrAlt" xml:space="preserve">
     <value>連線 QR 碼</value>
   </data>
   <data name="Shell.ConnectionPanel.ScanHint" xml:space="preserve">
-    <value>使用 Macro Deck 應用程式掃描</value>
+    <value>使用 DeckLink 應用程式掃描</value>
   </data>
   <data name="Shell.ConnectionPanel.SelfSignedHint" xml:space="preserve">
     <value>自行簽署的憑證會讓瀏覽器和應用程式在首次 HTTPS 連線時顯示警告。</value>
@@ -18149,10 +18149,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>版本 {version}</value>
   </data>
   <data name="Shell.GitHubStarPrompt.Heading" xml:space="preserve">
-    <value>您喜歡 Macro Deck 嗎？</value>
+    <value>您喜歡 DeckLink 嗎？</value>
   </data>
   <data name="Shell.GitHubStarPrompt.AskText" xml:space="preserve">
-    <value>您已經使用 Macro Deck 一段時間了。</value>
+    <value>您已經使用 DeckLink 一段時間了。</value>
   </data>
   <data name="Shell.GitHubStarPrompt.YesAction" xml:space="preserve">
     <value>喜歡！</value>
@@ -18161,7 +18161,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>不太喜歡</value>
   </data>
   <data name="Shell.GitHubStarPrompt.StarText" xml:space="preserve">
-    <value>在 GitHub 上為專案加星，能幫助其他人找到 Macro Deck，也是對專案的支持。</value>
+    <value>在 GitHub 上為專案加星，能幫助其他人找到 DeckLink，也是對專案的支持。</value>
   </data>
   <data name="Shell.GitHubStarPrompt.StarAction" xml:space="preserve">
     <value>在 GitHub 上加星</value>
@@ -18170,7 +18170,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>不用了，謝謝</value>
   </data>
   <data name="Shell.GitHubStarPrompt.FeedbackText" xml:space="preserve">
-    <value>在 GitHub 上分享缺少什麼功能或讓您困擾的問題，幫助我們讓 Macro Deck 變得更好。</value>
+    <value>在 GitHub 上分享缺少什麼功能或讓您困擾的問題，幫助我們讓 DeckLink 變得更好。</value>
   </data>
   <data name="Shell.GitHubStarPrompt.FeedbackAction" xml:space="preserve">
     <value>提供意見回饋</value>
@@ -18266,23 +18266,23 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>正在處理 {processed}／{total}</value>
   </data>
   <data name="Shell.RestartNotice.CannotRestartHere" xml:space="preserve">
-    <value>Macro Deck 無法在此處自行重新啟動。</value>
+    <value>DeckLink 無法在此處自行重新啟動。</value>
   </data>
   <data name="Shell.RestartNotice.HttpsChanging" xml:space="preserve">
     <value>新的 HTTPS 設定將於重新啟動後生效。</value>
   </data>
   <data name="Shell.RestartNotice.HttpsRetry" xml:space="preserve">
-    <value>HTTPS 未在執行。Macro Deck 重新啟動時會嘗試使用連接埠 {port}。</value>
+    <value>HTTPS 未在執行。DeckLink 重新啟動時會嘗試使用連接埠 {port}。</value>
     <comment>[port:int]</comment>
   </data>
   <data name="Shell.RestartNotice.PortChanging" xml:space="preserve">
-    <value>Macro Deck 將持續監聽連接埠 {activePort}，直到重新啟動並改用連接埠 {port}。</value>
+    <value>DeckLink 將持續監聽連接埠 {activePort}，直到重新啟動並改用連接埠 {port}。</value>
   </data>
   <data name="Shell.RestartNotice.PortRetry" xml:space="preserve">
-    <value>Macro Deck 無法開啟連接埠 {port}；重新啟動時會再次嘗試。</value>
+    <value>DeckLink 無法開啟連接埠 {port}；重新啟動時會再次嘗試。</value>
   </data>
   <data name="Shell.RestartNotice.RestartFailed" xml:space="preserve">
-    <value>Macro Deck 無法重新啟動。</value>
+    <value>DeckLink 無法重新啟動。</value>
   </data>
   <data name="Shell.Splash.PreparingUpdate" xml:space="preserve">
     <value>正在準備更新…</value>
@@ -18307,7 +18307,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>正在安裝更新…</value>
   </data>
   <data name="Shell.Splash.Stopping" xml:space="preserve">
-    <value>正在停止 Macro Deck…</value>
+    <value>正在停止 DeckLink…</value>
   </data>
   <data name="Shell.Statusbar.DevelopmentBuild" xml:space="preserve">
     <value>開發版本</value>
@@ -18335,7 +18335,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>由社群製作</value>
   </data>
   <data name="Store.CommunityNotice.NoMacroDeckIssues" xml:space="preserve">
-    <value>請勿在 Macro Deck 官方存放庫中回報外掛或圖示包的問題。</value>
+    <value>請勿在 DeckLink 官方存放庫中回報外掛或圖示包的問題。</value>
   </data>
   <data name="Store.CommunityNotice.Responsibility" xml:space="preserve">
     <value>商店中的所有內容皆由社群製作。若發生故障或無法運作，製作者須負責。</value>
@@ -18360,7 +18360,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>下載中</value>
   </data>
   <data name="Store.Error.ArtifactTooLarge" xml:space="preserve">
-    <value>此套件大於 Macro Deck 會下載的大小上限。</value>
+    <value>此套件大於 DeckLink 會下載的大小上限。</value>
   </data>
   <data name="Store.Error.Cancelled" xml:space="preserve">
     <value>安裝已取消。</value>
@@ -18375,13 +18375,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>安裝失敗。</value>
   </data>
   <data name="Store.Error.Incompatible" xml:space="preserve">
-    <value>此版本無法與目前版本的 Macro Deck 搭配使用。</value>
+    <value>此版本無法與目前版本的 DeckLink 搭配使用。</value>
   </data>
   <data name="Store.Error.RequiresNewerMacroDeck" xml:space="preserve">
-    <value>此版本需要較新版本的 Macro Deck。</value>
+    <value>此版本需要較新版本的 DeckLink。</value>
   </data>
   <data name="Store.Error.Interrupted" xml:space="preserve">
-    <value>Macro Deck 在執行期間停止了。</value>
+    <value>DeckLink 在執行期間停止了。</value>
   </data>
   <data name="Store.Error.MalformedPackage" xml:space="preserve">
     <value>無法讀取此套件。</value>
@@ -18396,13 +18396,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>目前無法使用商店登錄檔。</value>
   </data>
   <data name="Store.Error.SignatureUnverifiable" xml:space="preserve">
-    <value>Macro Deck 無法驗證此套件的發布者，因此未安裝。</value>
+    <value>DeckLink 無法驗證此套件的發布者，因此未安裝。</value>
   </data>
   <data name="Store.Error.TrustDowngrade" xml:space="preserve">
     <value>此更新的可信度低於您目前已有的版本，因此未安裝。</value>
   </data>
   <data name="Store.Error.UnsignedNotPermitted" xml:space="preserve">
-    <value>此套件未經簽署，因此 Macro Deck 無法驗證其發布者，也無法確認其自上次簽署後未被更動。未安裝。</value>
+    <value>此套件未經簽署，因此 DeckLink 無法驗證其發布者，也無法確認其自上次簽署後未被更動。未安裝。</value>
   </data>
   <data name="Store.Error.VersionNotFound" xml:space="preserve">
     <value>商店中沒有此版本。</value>
@@ -18411,7 +18411,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此擴充功能不支援此平台。</value>
   </data>
   <data name="Store.Error.SignInRequired" xml:space="preserve">
-    <value>請登入您的 Macro Deck Connect 帳戶以安裝此項目。</value>
+    <value>請登入您的 DeckLink Connect 帳戶以安裝此項目。</value>
   </data>
   <data name="Store.Error.TestBuildUnavailable" xml:space="preserve">
     <value>此測試版本已不再提供。</value>
@@ -18442,7 +18442,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>失敗</value>
   </data>
   <data name="Store.Footer.Copyright" xml:space="preserve">
-    <value>© {year} Macro Deck。</value>
+    <value>© {year} DeckLink。</value>
   </data>
   <data name="Store.Footer.CreatorPortalAction" xml:space="preserve">
     <value>開啟創作者入口網站</value>
@@ -18454,10 +18454,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>法律資訊</value>
   </data>
   <data name="Store.Footer.PublishBody" xml:space="preserve">
-    <value>製作了外掛或圖示包嗎？請透過創作者入口網站提交，與所有使用 Macro Deck 的人分享。</value>
+    <value>製作了外掛或圖示包嗎？請透過創作者入口網站提交，與所有使用 DeckLink 的人分享。</value>
   </data>
   <data name="Store.Footer.PublishHeading" xml:space="preserve">
-    <value>在 Macro Deck 上發布</value>
+    <value>在 DeckLink 上發布</value>
   </data>
   <data name="Store.Guidelines.Heading" xml:space="preserve">
     <value>商店準則</value>
@@ -18585,7 +18585,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <comment>[publisher:string]</comment>
   </data>
   <data name="Store.Page.CompatibilityCheckedHint" xml:space="preserve">
-    <value>安裝時會檢查與此 Macro Deck 版本的相容性。</value>
+    <value>安裝時會檢查與此 DeckLink 版本的相容性。</value>
   </data>
   <data name="Store.Page.CompatibilityField" xml:space="preserve">
     <value>相容性</value>
@@ -18641,10 +18641,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>精選</value>
   </data>
   <data name="Store.Page.FeaturedSectionSubheading" xml:space="preserve">
-    <value>由 Macro Deck 團隊挑選</value>
+    <value>由 DeckLink 團隊挑選</value>
   </data>
   <data name="Store.Page.HeroHeading" xml:space="preserve">
-    <value>擴充您的 Macro Deck</value>
+    <value>擴充您的 DeckLink</value>
   </data>
   <data name="Store.Page.HeroSubheading" xml:space="preserve">
     <value>尋找外掛與圖示包，為您的面板帶來新的動作、小工具與外觀。</value>
@@ -18960,7 +18960,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>商店設定</value>
   </data>
   <data name="Store.Page.Subtitle" xml:space="preserve">
-    <value>瀏覽 Macro Deck 登錄庫中的外掛與圖示包</value>
+    <value>瀏覽 DeckLink 登錄庫中的外掛與圖示包</value>
   </data>
   <data name="Store.Page.SupportedOnPlatform" xml:space="preserve">
     <value>適用於此平台</value>
@@ -19079,16 +19079,16 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>感謝您的評分。</value>
   </data>
   <data name="Store.RegistryRefresh.Error.BudgetExceeded" xml:space="preserve">
-    <value>登錄庫的大小超過 Macro Deck 允許下載的上限。</value>
+    <value>登錄庫的大小超過 DeckLink 允許下載的上限。</value>
   </data>
   <data name="Store.RegistryRefresh.Error.CertificateUntrusted" xml:space="preserve">
-    <value>登錄庫使用 Macro Deck 不信任的憑證簽署。</value>
+    <value>登錄庫使用 DeckLink 不信任的憑證簽署。</value>
   </data>
   <data name="Store.RegistryRefresh.Error.Disabled" xml:space="preserve">
     <value>商店已關閉。</value>
   </data>
   <data name="Store.RegistryRefresh.Error.Malformed" xml:space="preserve">
-    <value>登錄庫傳送了 Macro Deck 無法讀取的資料。</value>
+    <value>登錄庫傳送了 DeckLink 無法讀取的資料。</value>
   </data>
   <data name="Store.RegistryRefresh.Error.NetworkFailure" xml:space="preserve">
     <value>無法連線到登錄庫。</value>
@@ -19142,7 +19142,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>目錄已更新至版本 {sequence}</value>
   </data>
   <data name="Store.RegistryRefresh.Step.Cancelled" xml:space="preserve">
-    <value>因 Macro Deck 正在關閉而取消</value>
+    <value>因 DeckLink 正在關閉而取消</value>
   </data>
   <data name="Store.RegistryRefresh.Step.DownloadingFiles.One" xml:space="preserve">
     <value>正在下載 {count} 個檔案</value>
@@ -19254,7 +19254,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>外掛會以一般程式的方式在您的電腦上執行，並擁有與您相同的檔案與網路存取權，而且可能執行有害的程式碼。只有在您信任其開發者時才安裝。</value>
   </data>
   <data name="Store.UnsignedWarningLead" xml:space="preserve">
-    <value>{name} 未經簽署。Macro Deck 無法驗證發行者身分，也無法確認它自發布後未被修改。</value>
+    <value>{name} 未經簽署。DeckLink 無法驗證發行者身分，也無法確認它自發布後未被修改。</value>
   </data>
   <data name="Store.Unsupported" xml:space="preserve">
     <value>不支援</value>
@@ -19275,7 +19275,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>已下架</value>
   </data>
   <data name="Store.WhatMacroDeckReported" xml:space="preserve">
-    <value>Macro Deck 回報的內容</value>
+    <value>DeckLink 回報的內容</value>
   </data>
   <data name="Store.Why" xml:space="preserve">
     <value>原因？</value>
@@ -19609,10 +19609,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>重新載入選項</value>
   </data>
   <data name="UiRender.UnsupportedField" xml:space="preserve">
-    <value>此版本的 Macro Deck 不支援此欄位</value>
+    <value>此版本的 DeckLink 不支援此欄位</value>
   </data>
   <data name="Update.Details.VersionHeading" xml:space="preserve">
-    <value>Macro Deck {version}</value>
+    <value>DeckLink {version}</value>
     <comment>[version:string]</comment>
   </data>
   <data name="Update.Details.CurrentVersion" xml:space="preserve">
@@ -19636,10 +19636,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <comment>[percent:int]</comment>
   </data>
   <data name="Update.Details.ReadyStatus" xml:space="preserve">
-    <value>準備安裝。Macro Deck 將重新啟動以完成安裝。</value>
+    <value>準備安裝。DeckLink 將重新啟動以完成安裝。</value>
   </data>
   <data name="Update.Details.InstallOnQuitStatus" xml:space="preserve">
-    <value>準備安裝。Macro Deck 會在您結束時安裝。</value>
+    <value>準備安裝。DeckLink 會在您結束時安裝。</value>
   </data>
   <data name="Update.Details.KeepInBackgroundNote" xml:space="preserve">
     <value>您可以關閉此視窗，下載會繼續在通知中心進行。</value>
@@ -19662,7 +19662,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>立即安裝</value>
   </data>
   <data name="Update.WhatsNew.Heading" xml:space="preserve">
-    <value>Macro Deck {version} 有什麼新功能</value>
+    <value>DeckLink {version} 有什麼新功能</value>
     <comment>[version:string]</comment>
   </data>
   <data name="Update.WhatsNew.CloseAction" xml:space="preserve">
@@ -19882,7 +19882,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <comment>[plural]</comment>
   </data>
   <data name="Variables.Manager.ShareAction" xml:space="preserve">
-    <value>與其他 Macro Deck 共用</value>
+    <value>與其他 DeckLink 共用</value>
   </data>
   <data name="Variables.Manager.StopSharingAction" xml:space="preserve">
     <value>停止共用</value>
@@ -19891,7 +19891,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>已共用</value>
   </data>
   <data name="Variables.Manager.SharedTooltip" xml:space="preserve">
-    <value>透過 Macro Deck Delegate 連線的其他 Macro Deck 可以讀取及變更此變數</value>
+    <value>透過 DeckLink Delegate 連線的其他 DeckLink 可以讀取及變更此變數</value>
   </data>
   <data name="Variables.Manager.SourceField" xml:space="preserve">
     <value>來源</value>
@@ -19903,7 +19903,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>從檔案讀取</value>
   </data>
   <data name="Variables.Manager.SourceHintOwnValue" xml:space="preserve">
-    <value>Macro Deck 會儲存此值。</value>
+    <value>DeckLink 會儲存此值。</value>
   </data>
   <data name="Variables.Manager.SourceHintFile" xml:space="preserve">
     <value>此值為檔案內容，會隨檔案的每次變更而更新。</value>
@@ -19915,7 +19915,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>允許回寫</value>
   </data>
   <data name="Variables.Manager.AllowWriteBackHint" xml:space="preserve">
-    <value>在 Macro Deck 中所做的變更（例如使用滑桿）會寫入檔案。</value>
+    <value>在 DeckLink 中所做的變更（例如使用滑桿）會寫入檔案。</value>
   </data>
   <data name="Variables.Manager.FileSettings" xml:space="preserve">
     <value>檔案設定</value>
@@ -20014,7 +20014,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>已登入</value>
   </data>
   <data name="WebClient.Connecting" xml:space="preserve">
-    <value>正在連線到 Macro Deck…</value>
+    <value>正在連線到 DeckLink…</value>
   </data>
   <data name="WebClient.DeviceSetup.AndroidHeading" xml:space="preserve">
     <value>在 Android 上安裝</value>
@@ -20035,13 +20035,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>回到這裡，然後再次檢查。</value>
   </data>
   <data name="WebClient.DeviceSetup.AppBlocked" xml:space="preserve">
-    <value>請先安裝憑證，此裝置才能將 Macro Deck 加入主畫面。</value>
+    <value>請先安裝憑證，此裝置才能將 DeckLink 加入主畫面。</value>
   </data>
   <data name="WebClient.DeviceSetup.AppInstalled" xml:space="preserve">
-    <value>Macro Deck 已安裝在此裝置上。</value>
+    <value>DeckLink 已安裝在此裝置上。</value>
   </data>
   <data name="WebClient.DeviceSetup.AppReady" xml:space="preserve">
-    <value>Macro Deck 已準備好安裝。</value>
+    <value>DeckLink 已準備好安裝。</value>
   </data>
   <data name="WebClient.DeviceSetup.BannerAction" xml:space="preserve">
     <value>設定</value>
@@ -20050,31 +20050,31 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>暫不</value>
   </data>
   <data name="WebClient.DeviceSetup.BannerMessage" xml:space="preserve">
-    <value>此裝置尚未信任 Macro Deck 的憑證。</value>
+    <value>此裝置尚未信任 DeckLink 的憑證。</value>
   </data>
   <data name="WebClient.DeviceSetup.CertificateAddressNotCovered" xml:space="preserve">
-    <value>Macro Deck 的憑證不涵蓋位址 {address}。請使用其他位址連線到 Macro Deck，或從桌面應用程式重新發行憑證。</value>
+    <value>DeckLink 的憑證不涵蓋位址 {address}。請使用其他位址連線到 DeckLink，或從桌面應用程式重新發行憑證。</value>
   </data>
   <data name="WebClient.DeviceSetup.CertificateChecking" xml:space="preserve">
-    <value>正在檢查此裝置是否信任 Macro Deck…</value>
+    <value>正在檢查此裝置是否信任 DeckLink…</value>
   </data>
   <data name="WebClient.DeviceSetup.CertificateNotApplicable" xml:space="preserve">
-    <value>Macro Deck 未提供安全位址，因此不需要憑證。</value>
+    <value>DeckLink 未提供安全位址，因此不需要憑證。</value>
   </data>
   <data name="WebClient.DeviceSetup.CertificateProbeFailed" xml:space="preserve">
-    <value>無法連線到安全位址。請確認此裝置與 Macro Deck 位於同一個網路。</value>
+    <value>無法連線到安全位址。請確認此裝置與 DeckLink 位於同一個網路。</value>
   </data>
   <data name="WebClient.DeviceSetup.CertificateRequired" xml:space="preserve">
-    <value>此裝置尚未信任 Macro Deck 的憑證。</value>
+    <value>此裝置尚未信任 DeckLink 的憑證。</value>
   </data>
   <data name="WebClient.DeviceSetup.CertificateTrusted" xml:space="preserve">
-    <value>此裝置信任 Macro Deck 的憑證。</value>
+    <value>此裝置信任 DeckLink 的憑證。</value>
   </data>
   <data name="WebClient.DeviceSetup.CertificateUnavailable" xml:space="preserve">
-    <value>Macro Deck 目前沒有可安裝的憑證。請開啟桌面應用程式以建立憑證。</value>
+    <value>DeckLink 目前沒有可安裝的憑證。請開啟桌面應用程式以建立憑證。</value>
   </data>
   <data name="WebClient.DeviceSetup.Description" xml:space="preserve">
-    <value>安裝 Macro Deck 的憑證，讓此裝置信任連線，然後將應用程式加入主畫面。</value>
+    <value>安裝 DeckLink 的憑證，讓此裝置信任連線，然後將應用程式加入主畫面。</value>
   </data>
   <data name="WebClient.DeviceSetup.DesktopBody" xml:space="preserve">
     <value>下載憑證並加入系統的受信任根憑證，然後重新啟動瀏覽器。</value>
@@ -20089,7 +20089,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>已下載。請依照以下步驟操作，然後回來再次檢查。</value>
   </data>
   <data name="WebClient.DeviceSetup.FingerprintHint" xml:space="preserve">
-    <value>請將此指紋與 Macro Deck 桌面應用程式中「設定」→「網路」下顯示的指紋比對。</value>
+    <value>請將此指紋與 DeckLink 桌面應用程式中「設定」→「網路」下顯示的指紋比對。</value>
   </data>
   <data name="WebClient.DeviceSetup.IosHeading" xml:space="preserve">
     <value>在 iPhone 或 iPad 上安裝</value>
@@ -20119,10 +20119,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>開啟安全位址</value>
   </data>
   <data name="WebClient.DeviceSetup.OsStepWarning" xml:space="preserve">
-    <value>此裝置會在其安全性設定中要求確認。Macro Deck 無法代您變更這些設定。</value>
+    <value>此裝置會在其安全性設定中要求確認。DeckLink 無法代您變更這些設定。</value>
   </data>
   <data name="WebClient.DeviceSetup.PrivateKeyNote" xml:space="preserve">
-    <value>只會分享公開憑證。Macro Deck 的私密金鑰絕不會離開執行它的電腦。</value>
+    <value>只會分享公開憑證。DeckLink 的私密金鑰絕不會離開執行它的電腦。</value>
   </data>
   <data name="WebClient.DeviceSetup.RecheckAction" xml:space="preserve">
     <value>再次檢查</value>
@@ -20140,16 +20140,16 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>憑證</value>
   </data>
   <data name="WebClient.DeviceSetup.StepConnection" xml:space="preserve">
-    <value>已連線到 Macro Deck</value>
+    <value>已連線到 DeckLink</value>
   </data>
   <data name="WebClient.DeviceSetup.StepConnectionDone" xml:space="preserve">
     <value>已連線到 {instance}。</value>
   </data>
   <data name="WebClient.DeviceSetup.Title" xml:space="preserve">
-    <value>在此裝置上設定 Macro Deck</value>
+    <value>在此裝置上設定 DeckLink</value>
   </data>
   <data name="WebClient.DeviceSetup.WhyBody" xml:space="preserve">
-    <value>Macro Deck 在您自己的網路上運作，因此其安全連線使用此裝置從未見過的憑證。安裝後，瀏覽器會將 Macro Deck 視為受信任的網站，並提供安裝應用程式的選項。</value>
+    <value>DeckLink 在您自己的網路上運作，因此其安全連線使用此裝置從未見過的憑證。安裝後，瀏覽器會將 DeckLink 視為受信任的網站，並提供安裝應用程式的選項。</value>
   </data>
   <data name="WebClient.DeviceSetup.WhyHeading" xml:space="preserve">
     <value>為何需要這樣做</value>
@@ -20173,13 +20173,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>{size} 像素</value>
   </data>
   <data name="WebClient.Install.CanInstall" xml:space="preserve">
-    <value>可從此瀏覽器的選單安裝 Macro Deck，取得全螢幕、隨時運作的應用程式。</value>
+    <value>可從此瀏覽器的選單安裝 DeckLink，取得全螢幕、隨時運作的應用程式。</value>
   </data>
   <data name="WebClient.Install.InstallAction" xml:space="preserve">
     <value>安裝</value>
   </data>
   <data name="WebClient.Install.InstallDismissed" xml:space="preserve">
-    <value>已取消安裝。您可以隨時安裝 Macro Deck。</value>
+    <value>已取消安裝。您可以隨時安裝 DeckLink。</value>
   </data>
   <data name="WebClient.Install.Installed" xml:space="preserve">
     <value>正在以已安裝的應用程式執行。</value>
@@ -20191,7 +20191,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>安裝</value>
   </data>
   <data name="WebClient.Install.RequiresHttps" xml:space="preserve">
-    <value>此位址無法使用。請開啟 https:// 位址的 Macro Deck 以進行安裝。</value>
+    <value>此位址無法使用。請開啟 https:// 位址的 DeckLink 以進行安裝。</value>
   </data>
   <data name="WebClient.Install.SectionTitle" xml:space="preserve">
     <value>應用程式</value>
@@ -20200,7 +20200,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>正在瀏覽器分頁中執行。</value>
   </data>
   <data name="WebClient.Install.Unsupported" xml:space="preserve">
-    <value>此瀏覽器不支援將 Macro Deck 安裝為應用程式。</value>
+    <value>此瀏覽器不支援將 DeckLink 安裝為應用程式。</value>
   </data>
   <data name="WebClient.Install.UpdateDescription" xml:space="preserve">
     <value>新版應用程式已準備好安裝。</value>
@@ -20221,7 +20221,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此面板開啟時，防止平板進入睡眠。會耗用較多電量。</value>
   </data>
   <data name="WebClient.KeepAwake.InsecureOrigin" xml:space="preserve">
-    <value>此位址無法保持螢幕喚醒。請開啟 https:// 位址的 Macro Deck，並在此裝置上信任其憑證。</value>
+    <value>此位址無法保持螢幕喚醒。請開啟 https:// 位址的 DeckLink，並在此裝置上信任其憑證。</value>
   </data>
   <data name="WebClient.KeepAwake.Label" xml:space="preserve">
     <value>保持螢幕喚醒</value>
@@ -20236,10 +20236,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此瀏覽器不支援保持螢幕喚醒。</value>
   </data>
   <data name="WebClient.Legacy.InstallHint" xml:space="preserve">
-    <value>仍可從瀏覽器選單將 Macro Deck 加入主畫面。</value>
+    <value>仍可從瀏覽器選單將 DeckLink 加入主畫面。</value>
   </data>
   <data name="WebClient.Legacy.Notice" xml:space="preserve">
-    <value>此瀏覽器缺少完整版 Macro Deck 用戶端所需的功能，因此正在執行簡化版。所有功能都可使用，但外觀較為簡樸。</value>
+    <value>此瀏覽器缺少完整版 DeckLink 用戶端所需的功能，因此正在執行簡化版。所有功能都可使用，但外觀較為簡樸。</value>
   </data>
   <data name="WebClient.Legacy.SectionTitle" xml:space="preserve">
     <value>相容模式</value>
@@ -20251,7 +20251,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>電腦已鎖定</value>
   </data>
   <data name="WebClient.Meta.Title" xml:space="preserve">
-    <value>網頁用戶端 - Macro Deck</value>
+    <value>網頁用戶端 - DeckLink</value>
   </data>
   <data name="WebClient.OpenLink.Blocked" xml:space="preserve">
     <value>瀏覽器封鎖了連結</value>
@@ -20266,7 +20266,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此頁面已過時</value>
   </data>
   <data name="WebClient.Reconnecting.Body" xml:space="preserve">
-    <value>與 Macro Deck 的連線已中斷。只要 Macro Deck 再次可以連線，此面板就會自動恢復。</value>
+    <value>與 DeckLink 的連線已中斷。只要 DeckLink 再次可以連線，此面板就會自動恢復。</value>
   </data>
   <data name="WebClient.Reconnecting.Title" xml:space="preserve">
     <value>正在重新連線…</value>
@@ -20305,13 +20305,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>開放原始碼授權</value>
   </data>
   <data name="WebClient.Settings.OpenSettings" xml:space="preserve">
-    <value>開啟 Macro Deck 設定</value>
+    <value>開啟 DeckLink 設定</value>
   </data>
   <data name="WebClient.Settings.Sidebar" xml:space="preserve">
     <value>側邊面板</value>
   </data>
   <data name="WebClient.Setup.Body" xml:space="preserve">
-    <value>請在 Macro Deck 桌面應用程式中完成首次設定，然後重新載入此頁面。</value>
+    <value>請在 DeckLink 桌面應用程式中完成首次設定，然後重新載入此頁面。</value>
   </data>
   <data name="WebClient.Update.ApplyFailed" xml:space="preserve">
     <value>無法安裝更新。請重新載入此頁面再試一次。</value>
@@ -20323,7 +20323,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>檢查更新</value>
   </data>
   <data name="WebClient.Update.CheckFailed" xml:space="preserve">
-    <value>檢查更新失敗。請檢查與 Macro Deck 的連線，然後再試一次。</value>
+    <value>檢查更新失敗。請檢查與 DeckLink 的連線，然後再試一次。</value>
   </data>
   <data name="WebClient.Update.Checking" xml:space="preserve">
     <value>正在檢查更新…</value>
@@ -20332,7 +20332,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>正在重新啟動以完成更新…</value>
   </data>
   <data name="WebClient.Update.UpToDate" xml:space="preserve">
-    <value>Macro Deck 已是最新版本。</value>
+    <value>DeckLink 已是最新版本。</value>
   </data>
   <data name="WebClient.Widgets.ActionButton.Description" xml:space="preserve">
     <value>可自訂圖片與標籤的按鈕</value>
@@ -20713,7 +20713,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>{startDate}，{startTime} – {endDate}，{endTime}</value>
   </data>
   <data name="Widgets.Calendar.Details.MeetingOpened" xml:space="preserve">
-    <value>會議連結已交給執行 Macro Deck 的電腦。</value>
+    <value>會議連結已交給執行 DeckLink 的電腦。</value>
   </data>
   <data name="Widgets.Calendar.Details.Unavailable" xml:space="preserve">
     <value>此事件已無法使用。</value>
@@ -21531,7 +21531,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>裝置</value>
   </data>
   <data name="Widgets.Folder.FocusRule.DeviceHint" xml:space="preserve">
-    <value>僅列出已登入此 Macro Deck 的裝置。此桌面視窗本身不是裝置，請改選已登入管理介面的遠端瀏覽器。</value>
+    <value>僅列出已登入此 DeckLink 的裝置。此桌面視窗本身不是裝置，請改選已登入管理介面的遠端瀏覽器。</value>
   </data>
   <data name="Widgets.Folder.FocusRule.DeviceOffline" xml:space="preserve">
     <value>{name}（離線）</value>
@@ -21979,10 +21979,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法使用</value>
   </data>
   <data name="Widgets.MusicPlayer.UnavailableHint" xml:space="preserve">
-    <value>{label} 暫時無法使用，Macro Deck 將持續重試。</value>
+    <value>{label} 暫時無法使用，DeckLink 將持續重試。</value>
   </data>
   <data name="Widgets.MusicPlayer.UnavailableHintWithStatus" xml:space="preserve">
-    <value>{label} 暫時無法使用（{status}），Macro Deck 將持續重試。</value>
+    <value>{label} 暫時無法使用（{status}），DeckLink 將持續重試。</value>
   </data>
   <data name="Widgets.Profile.CopyName" xml:space="preserve">
     <value>{name}（複本）</value>
@@ -22160,7 +22160,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法儲存我的最愛。</value>
   </data>
   <data name="Widgets.TypeSelector.GroupBuiltIn" xml:space="preserve">
-    <value>Macro Deck</value>
+    <value>DeckLink</value>
   </data>
   <data name="Widgets.TypeSelector.GroupFavorites" xml:space="preserve">
     <value>我的最愛</value>
@@ -22868,16 +22868,16 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <comment>[current:int] [total:int] Screen reader label for the onboarding step indicator.</comment>
   </data>
   <data name="Onboarding.Welcome.Title" xml:space="preserve">
-    <value>歡迎使用 Macro Deck 3</value>
+    <value>歡迎使用 DeckLink 3</value>
   </data>
   <data name="Onboarding.Welcome.Body" xml:space="preserve">
-    <value>Macro Deck 可以把手機、平板或瀏覽器變成這台電腦的控制面板。先在這裡建立你的面板，然後在網路上的任何裝置開啟它。</value>
+    <value>DeckLink 可以把手機、平板或瀏覽器變成這台電腦的控制面板。先在這裡建立你的面板，然後在網路上的任何裝置開啟它。</value>
   </data>
   <data name="Onboarding.Connect.Title" xml:space="preserve">
-    <value>連線到 Macro Deck</value>
+    <value>連線到 DeckLink</value>
   </data>
   <data name="Onboarding.Connect.Subtitle" xml:space="preserve">
-    <value>以下說明如何從其他裝置連到這台 Macro Deck。</value>
+    <value>以下說明如何從其他裝置連到這台 DeckLink。</value>
   </data>
   <data name="Onboarding.Connect.DesktopUiDescription" xml:space="preserve">
     <value>在瀏覽器中開啟這個設定介面，即可從其他電腦建立和編輯你的面板。</value>
@@ -22907,7 +22907,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>原始碼、版本發佈與問題追蹤。</value>
   </data>
   <data name="Onboarding.Links.DonateDescription" xml:space="preserve">
-    <value>支持 Macro Deck 的開發。</value>
+    <value>支持 DeckLink 的開發。</value>
   </data>
   <data name="Onboarding.Links.Discord" xml:space="preserve">
     <value>Discord</value>
@@ -22919,28 +22919,28 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>Google Play 上的 Companion 應用程式</value>
   </data>
   <data name="Onboarding.Links.CompanionPlayStoreDescription" xml:space="preserve">
-    <value>在 Android 手機或平板電腦上使用 Macro Deck。</value>
+    <value>在 Android 手機或平板電腦上使用 DeckLink。</value>
   </data>
   <data name="Onboarding.Links.CompanionAppStore" xml:space="preserve">
     <value>App Store 上的 Companion 應用程式</value>
   </data>
   <data name="Onboarding.Links.CompanionAppStoreDescription" xml:space="preserve">
-    <value>在 iPhone 或 iPad 上使用 Macro Deck。</value>
+    <value>在 iPhone 或 iPad 上使用 DeckLink。</value>
   </data>
   <data name="Onboarding.RecoveryKey.Title" xml:space="preserve">
     <value>備份復原金鑰</value>
   </data>
   <data name="Onboarding.RecoveryKey.Subtitle" xml:space="preserve">
-    <value>Macro Deck 會加密它建立的每一份備份。這組復原金鑰用來再次解密備份。</value>
+    <value>DeckLink 會加密它建立的每一份備份。這組復原金鑰用來再次解密備份。</value>
   </data>
   <data name="Onboarding.RecoveryKey.OtherComputer" xml:space="preserve">
     <value>若要在另一台電腦上還原備份，需要這組金鑰。</value>
   </data>
   <data name="Onboarding.RecoveryKey.Reinstall" xml:space="preserve">
-    <value>重新安裝作業系統後，你在這台電腦上也可能需要它：Macro Deck 為自己保存的副本存放在系統金鑰儲存區中，而重新安裝可能會留下它。</value>
+    <value>重新安裝作業系統後，你在這台電腦上也可能需要它：DeckLink 為自己保存的副本存放在系統金鑰儲存區中，而重新安裝可能會留下它。</value>
   </data>
   <data name="Onboarding.RecoveryKey.Loss" xml:space="preserve">
-    <value>如果遺失這組金鑰，它所保護的備份將永遠保持加密狀態，沒有人能為你解鎖，包括 Macro Deck 本身。</value>
+    <value>如果遺失這組金鑰，它所保護的備份將永遠保持加密狀態，沒有人能為你解鎖，包括 DeckLink 本身。</value>
   </data>
   <data name="Onboarding.RecoveryKey.Saved" xml:space="preserve">
     <value>已顯示你的復原金鑰。之後可以隨時在「設定 › 備份」中再次顯示。</value>
@@ -22958,10 +22958,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法載入復原金鑰的狀態。</value>
   </data>
   <data name="Onboarding.RecoveryKey.RevealUnavailable" xml:space="preserve">
-    <value>只能在執行 Macro Deck 的電腦上顯示金鑰。</value>
+    <value>只能在執行 DeckLink 的電腦上顯示金鑰。</value>
   </data>
   <data name="Settings.Network.PortUsedByMacroDeck" xml:space="preserve">
-    <value>此連接埠已被 Macro Deck 本身使用，請選擇其他連接埠。</value>
+    <value>此連接埠已被 DeckLink 本身使用，請選擇其他連接埠。</value>
   </data>
   <data name="Settings.Network.Tls.UploadCertificateRequired" xml:space="preserve">
     <value>需要憑證 PEM。</value>
@@ -22976,16 +22976,16 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>無法載入憑證或私密金鑰。請確認兩者是有效的 PEM 編碼 X.509 憑證，以及相符且未加密的 PKCS#8 私密金鑰。</value>
   </data>
   <data name="Integrations.Companion.Name" xml:space="preserve">
-    <value>Macro Deck Companion</value>
+    <value>DeckLink Companion</value>
   </data>
   <data name="Integrations.Companion.Config.ConnectTitle" xml:space="preserve">
     <value>連接裝置</value>
   </data>
   <data name="Integrations.Companion.Config.ConnectDescription" xml:space="preserve">
-    <value>每台執行 Macro Deck Companion 應用程式的手機或平板，都會有各自的設定。</value>
+    <value>每台執行 DeckLink Companion 應用程式的手機或平板，都會有各自的設定。</value>
   </data>
   <data name="Integrations.Companion.Config.InstructionConnect" xml:space="preserve">
-    <value>在你的裝置上開啟 Macro Deck Companion 應用程式，並將它連到這台 Macro Deck。裝置隨後會自動出現在這裡。</value>
+    <value>在你的裝置上開啟 DeckLink Companion 應用程式，並將它連到這台 DeckLink。裝置隨後會自動出現在這裡。</value>
   </data>
   <data name="Integrations.Companion.Config.VariableIdentityExhausted" xml:space="preserve">
     <value>無法建立不重複的變數名稱。請重新命名此設定後再試一次。</value>
@@ -23078,7 +23078,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>開啟螢幕</value>
   </data>
   <data name="Integrations.Companion.Actions.ScreenOn.Description" xml:space="preserve">
-    <value>開啟 Companion 裝置的螢幕，並顯示這台 Macro Deck。</value>
+    <value>開啟 Companion 裝置的螢幕，並顯示這台 DeckLink。</value>
   </data>
   <data name="Integrations.Companion.Actions.ScreenOff.Name" xml:space="preserve">
     <value>關閉螢幕</value>
@@ -23090,7 +23090,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>移至前景</value>
   </data>
   <data name="Integrations.Companion.Actions.FocusHost.Description" xml:space="preserve">
-    <value>在 Companion 裝置上將這台 Macro Deck 的面板顯示在前景。</value>
+    <value>在 Companion 裝置上將這台 DeckLink 的面板顯示在前景。</value>
   </data>
   <data name="Integrations.Companion.Actions.TakeScreenshot.Name" xml:space="preserve">
     <value>擷取螢幕畫面</value>
@@ -23114,10 +23114,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>這台裝置無法關閉螢幕。在 Android 上，請在 Companion 應用程式的設定中啟用裝置管理員或協助工具服務。</value>
   </data>
   <data name="Integrations.Companion.Errors.FocusUnavailable" xml:space="preserve">
-    <value>這台裝置目前無法將 Macro Deck 移至前景。請開啟 Companion 應用程式，或在 Android 上於其設定中開啟背景連線，並允許在其他應用程式上層顯示。</value>
+    <value>這台裝置目前無法將 DeckLink 移至前景。請開啟 Companion 應用程式，或在 Android 上於其設定中開啟背景連線，並允許在其他應用程式上層顯示。</value>
   </data>
   <data name="Integrations.Companion.Errors.DeckNotOnScreen" xml:space="preserve">
-    <value>這台 Macro Deck 的面板不在裝置螢幕上，因此無法擷取。</value>
+    <value>這台 DeckLink 的面板不在裝置螢幕上，因此無法擷取。</value>
   </data>
   <data name="Integrations.Companion.Errors.FullScreenshotUnavailable" xml:space="preserve">
     <value>這台裝置無法擷取整個螢幕。在 Android 上，請在 Companion 應用程式的設定中啟用螢幕擷取或協助工具服務。</value>
@@ -23203,10 +23203,10 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>你的評論</value>
   </data>
   <data name="Store.Reviews.SignInPrompt" xml:space="preserve">
-    <value>登入 Macro Deck Connect 即可為此項目評分與評論。</value>
+    <value>登入 DeckLink Connect 即可為此項目評分與評論。</value>
   </data>
   <data name="Store.Reviews.Suspended" xml:space="preserve">
-    <value>你的 Macro Deck Connect 帳戶已被停用，因此無法評分或評論項目。</value>
+    <value>你的 DeckLink Connect 帳戶已被停用，因此無法評分或評論項目。</value>
   </data>
   <data name="Store.Reviews.NotEntitled" xml:space="preserve">
     <value>請先安裝此項目才能評分。只能評分你已下載的項目。</value>
@@ -23285,13 +23285,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>評論必須介於 3 到 2000 個字元之間。</value>
   </data>
   <data name="Store.Reviews.Error.SignInRequired" xml:space="preserve">
-    <value>請重新登入 Macro Deck Connect 以繼續。</value>
+    <value>請重新登入 DeckLink Connect 以繼續。</value>
   </data>
   <data name="Store.Reviews.Error.DownloadRequired" xml:space="preserve">
     <value>請先安裝此項目再評分。</value>
   </data>
   <data name="Store.Reviews.Error.AccountSuspended" xml:space="preserve">
-    <value>你的 Macro Deck Connect 帳戶已被停用。</value>
+    <value>你的 DeckLink Connect 帳戶已被停用。</value>
   </data>
   <data name="Store.Reviews.Error.Forbidden" xml:space="preserve">
     <value>你無權變更此評論。</value>
@@ -23358,7 +23358,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>檢舉評論</value>
   </data>
   <data name="Store.Report.Intro" xml:space="preserve">
-    <value>你的檢舉會送交 Macro Deck 管理員。在管理員審查之前，不會隱藏任何內容。</value>
+    <value>你的檢舉會送交 DeckLink 管理員。在管理員審查之前，不會隱藏任何內容。</value>
   </data>
   <data name="Store.Report.ReasonLabel" xml:space="preserve">
     <value>原因</value>
@@ -23462,7 +23462,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <comment>Tab and heading for the test builds a creator invited the user to try before review.</comment>
   </data>
   <data name="Store.Tests.Intro" xml:space="preserve">
-    <value>來自邀請你測試其外掛的創作者所提供的版本。Macro Deck 尚未審查這些版本。</value>
+    <value>來自邀請你測試其外掛的創作者所提供的版本。DeckLink 尚未審查這些版本。</value>
   </data>
   <data name="Store.Tests.Loading" xml:space="preserve">
     <value>正在載入你的測試版…</value>
@@ -23477,19 +23477,19 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>登入以查看你的測試版</value>
   </data>
   <data name="Store.Tests.SignInMessage" xml:space="preserve">
-    <value>請重新登入 Macro Deck Connect，以查看你受邀測試的版本。</value>
+    <value>請重新登入 DeckLink Connect，以查看你受邀測試的版本。</value>
   </data>
   <data name="Store.Tests.SuspendedHeading" xml:space="preserve">
     <value>無法使用測試版</value>
   </data>
   <data name="Store.Tests.SuspendedMessage" xml:space="preserve">
-    <value>你的 Macro Deck Connect 帳戶已被停用。</value>
+    <value>你的 DeckLink Connect 帳戶已被停用。</value>
   </data>
   <data name="Store.Tests.UnavailableHeading" xml:space="preserve">
     <value>無法載入測試版</value>
   </data>
   <data name="Store.Tests.UnavailableMessage" xml:space="preserve">
-    <value>無法連線到 Macro Deck 平台。請稍後再試。</value>
+    <value>無法連線到 DeckLink 平台。請稍後再試。</value>
   </data>
   <data name="Store.Tests.RateLimitedMessage" xml:space="preserve">
     <value>送出的要求過多。請稍候再試。</value>
@@ -23526,11 +23526,11 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>要安裝未經審查的版本嗎？</value>
   </data>
   <data name="Store.Tests.ConfirmMessage" xml:space="preserve">
-    <value>{name} {version}（版本 {build}）未經 Macro Deck 審查。它直接來自外掛的創作者，可能不穩定。</value>
+    <value>{name} {version}（版本 {build}）未經 DeckLink 審查。它直接來自外掛的創作者，可能不穩定。</value>
     <comment>[name:string][version:string][build:string]</comment>
   </data>
   <data name="Store.Tests.ConfirmReplaceMessage" xml:space="preserve">
-    <value>{name} {version}（版本 {build}）未經 Macro Deck 審查。它直接來自外掛的創作者，可能不穩定，並且會取代已安裝的版本 {installedVersion}。</value>
+    <value>{name} {version}（版本 {build}）未經 DeckLink 審查。它直接來自外掛的創作者，可能不穩定，並且會取代已安裝的版本 {installedVersion}。</value>
     <comment>[name:string][version:string][build:string][installedVersion:string]</comment>
   </data>
   <data name="Store.TestBuildActive" xml:space="preserve">
@@ -23557,7 +23557,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>這個面板需要更新</value>
   </data>
   <data name="OutdatedUi.Device.Body" xml:space="preserve">
-    <value>你電腦上的 Macro Deck 已更新，但這台裝置仍顯示舊版面板。</value>
+    <value>你電腦上的 DeckLink 已更新，但這台裝置仍顯示舊版面板。</value>
   </data>
   <data name="OutdatedUi.Device.Step.Update" xml:space="preserve">
     <value>選擇「立即更新」以載入目前版本。</value>
@@ -23566,16 +23566,16 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>如果這個畫面再次出現，請在瀏覽器設定中清除此位址的網站資料，或從主畫面移除應用程式後重新加入。</value>
   </data>
   <data name="OutdatedUi.Installation.Title" xml:space="preserve">
-    <value>Macro Deck 未完整更新</value>
+    <value>DeckLink 未完整更新</value>
   </data>
   <data name="OutdatedUi.Installation.Body" xml:space="preserve">
-    <value>Macro Deck 用來顯示此頁面的檔案與已安裝的版本不符。這通常發生在更新中斷時，例如防毒軟體扣留了部分檔案。</value>
+    <value>DeckLink 用來顯示此頁面的檔案與已安裝的版本不符。這通常發生在更新中斷時，例如防毒軟體扣留了部分檔案。</value>
   </data>
   <data name="OutdatedUi.Installation.Step.Reinstall" xml:space="preserve">
-    <value>在電腦上下載最新版本的 Macro Deck，並重新安裝。</value>
+    <value>在電腦上下載最新版本的 DeckLink，並重新安裝。</value>
   </data>
   <data name="OutdatedUi.Installation.Step.Antivirus" xml:space="preserve">
-    <value>如果你的防毒軟體回報某個 Macro Deck 檔案，請允許該檔案，然後重新安裝。</value>
+    <value>如果你的防毒軟體回報某個 DeckLink 檔案，請允許該檔案，然後重新安裝。</value>
   </data>
   <data name="OutdatedUi.Installation.Step.Retry" xml:space="preserve">
     <value>然後選擇「重試」。</value>
@@ -23584,22 +23584,22 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此裝置上的版本：{device} · 電腦上的版本：{computer}</value>
   </data>
   <data name="Shell.OutdatedUi.Device.Title" xml:space="preserve">
-    <value>Macro Deck 需要重新整理</value>
+    <value>DeckLink 需要重新整理</value>
   </data>
   <data name="Shell.OutdatedUi.Device.Body" xml:space="preserve">
-    <value>Macro Deck 已更新，但此視窗仍顯示舊版介面。</value>
+    <value>DeckLink 已更新，但此視窗仍顯示舊版介面。</value>
   </data>
   <data name="Shell.OutdatedUi.Device.Step.Refresh" xml:space="preserve">
     <value>選擇「重新整理」以載入目前版本。</value>
   </data>
   <data name="Shell.OutdatedUi.Device.Step.Restart" xml:space="preserve">
-    <value>如果這個畫面再次出現，請完全結束 Macro Deck，然後重新開啟。</value>
+    <value>如果這個畫面再次出現，請完全結束 DeckLink，然後重新開啟。</value>
   </data>
   <data name="Shell.OutdatedUi.Installation.Step.Reinstall" xml:space="preserve">
-    <value>下載最新版本的 Macro Deck，並重新安裝。</value>
+    <value>下載最新版本的 DeckLink，並重新安裝。</value>
   </data>
   <data name="Shell.OutdatedUi.Versions" xml:space="preserve">
-    <value>介面版本：{device} · Macro Deck 版本：{computer}</value>
+    <value>介面版本：{device} · DeckLink 版本：{computer}</value>
   </data>
   <data name="Integrations.YouTube.ChatWidget.Name" xml:space="preserve">
     <value>YouTube 聊天室</value>
@@ -23623,7 +23623,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>YouTube 拒絕了此操作，例如因為該聊天者是頻道擁有者或管理員。</value>
   </data>
   <data name="Integrations.YouTube.ChatDialog.Unsupported" xml:space="preserve">
-    <value>Macro Deck 只能解除在本次直播期間由它設定的封鎖。請在 YouTube Studio 中解除此封鎖。</value>
+    <value>DeckLink 只能解除在本次直播期間由它設定的封鎖。請在 YouTube Studio 中解除此封鎖。</value>
   </data>
   <data name="Integrations.YouTube.StatsWidget.Name" xml:space="preserve">
     <value>YouTube 直播統計</value>
@@ -23755,7 +23755,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>YouTube 登入已過期。請重新連線頻道後再使用。</value>
   </data>
   <data name="Integrations.YouTube.Errors.MissingPermission" xml:space="preserve">
-    <value>YouTube 未授予 Macro Deck 執行此操作的權限。請重新連線頻道以授予權限。</value>
+    <value>YouTube 未授予 DeckLink 執行此操作的權限。請重新連線頻道以授予權限。</value>
   </data>
   <data name="Integrations.YouTube.Errors.Unreachable" xml:space="preserve">
     <value>無法連線到 YouTube。請檢查網路連線後再試一次。</value>
@@ -23821,7 +23821,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>{account} 的 YouTube 登入已過期</value>
   </data>
   <data name="Integrations.YouTube.Issues.SignInExpiredDescription" xml:space="preserve">
-    <value>Macro Deck 無法再使用此 YouTube 頻道。當你的 Google Cloud 專案處於測試模式時，Google 會在 7 天後結束登入。請使用相同的用戶端 ID 與用戶端密碼重新連線以恢復。</value>
+    <value>DeckLink 無法再使用此 YouTube 頻道。當你的 Google Cloud 專案處於測試模式時，Google 會在 7 天後結束登入。請使用相同的用戶端 ID 與用戶端密碼重新連線以恢復。</value>
   </data>
   <data name="Integrations.YouTube.Issues.ReconnectAction" xml:space="preserve">
     <value>重新連線</value>
@@ -23833,13 +23833,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>YouTube 配額已用完</value>
   </data>
   <data name="Integrations.YouTube.Issues.QuotaExhaustedDescription" xml:space="preserve">
-    <value>你的 Google Cloud 專案已用完今日的 YouTube 配額，因此 Macro Deck 已暫停直播狀態與聊天室更新。配額會在太平洋時間午夜由 Google 重設，之後即會恢復。</value>
+    <value>你的 Google Cloud 專案已用完今日的 YouTube 配額，因此 DeckLink 已暫停直播狀態與聊天室更新。配額會在太平洋時間午夜由 Google 重設，之後即會恢復。</value>
   </data>
   <data name="Integrations.YouTube.Issues.ChatPausedTitle" xml:space="preserve">
     <value>YouTube 聊天室已暫停以節省配額</value>
   </data>
   <data name="Integrations.YouTube.Issues.ChatPausedDescription" xml:space="preserve">
-    <value>Google Cloud 專案即將用完今日的 YouTube 配額，因此 Macro Deck 已暫停聊天室更新，並降低直播狀態的讀取頻率。配額會在太平洋時間午夜由 Google 重設，之後聊天室即會恢復。</value>
+    <value>Google Cloud 專案即將用完今日的 YouTube 配額，因此 DeckLink 已暫停聊天室更新，並降低直播狀態的讀取頻率。配額會在太平洋時間午夜由 Google 重設，之後聊天室即會恢復。</value>
   </data>
   <data name="Integrations.YouTube.Issues.DuplicateChannelTitle" xml:space="preserve">
     <value>YouTube 頻道重複連線</value>
@@ -23983,7 +23983,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>連線 YouTube 頻道</value>
   </data>
   <data name="Integrations.YouTube.Config.ClientDescription" xml:space="preserve">
-    <value>Macro Deck 會透過你自己的 Google Cloud 專案連線到 YouTube。設定只需幾分鐘，且只需要做一次。</value>
+    <value>DeckLink 會透過你自己的 Google Cloud 專案連線到 YouTube。設定只需幾分鐘，且只需要做一次。</value>
   </data>
   <data name="Integrations.YouTube.Config.CreateProjectInstruction" xml:space="preserve">
     <value>在 Google Cloud 控制台中建立專案，並為它啟用 YouTube Data API v3。</value>
@@ -24314,7 +24314,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>接受自我簽署憑證</value>
   </data>
   <data name="Integrations.AdGuardHome.Config.AcceptUntrustedCertificateDescription" xml:space="preserve">
-    <value>僅適用於電腦不信任其憑證的 HTTPS 位址。接受後，Macro Deck 將不再驗證對方的身分。</value>
+    <value>僅適用於電腦不信任其憑證的 HTTPS 位址。接受後，DeckLink 將不再驗證對方的身分。</value>
   </data>
   <data name="Integrations.AdGuardHome.Config.EnterName" xml:space="preserve">
     <value>請輸入此執行個體的名稱。</value>
@@ -24664,7 +24664,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>其他遊戲庫資料夾</value>
   </data>
   <data name="Integrations.Steam.Config.LibraryFoldersDescription" xml:space="preserve">
-    <value>Macro Deck 無法自行找到的 Steam 遊戲所在資料夾。Steam 本身的遊戲庫資料夾會自動找到。</value>
+    <value>DeckLink 無法自行找到的 Steam 遊戲所在資料夾。Steam 本身的遊戲庫資料夾會自動找到。</value>
   </data>
   <data name="Integrations.Steam.Config.UnknownStep" xml:space="preserve">
     <value>未知的設定步驟。</value>
@@ -25039,7 +25039,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>{device}（無法使用）</value>
   </data>
   <data name="Widgets.Battery.NoDevicesHint" xml:space="preserve">
-    <value>目前沒有裝置回報電池資訊。請開啟 ADB 整合並連接手機、配對 Macro Deck Companion App、在 Home Assistant 設定中選擇電池感測器，或安裝提供電池資訊的外掛程式。</value>
+    <value>目前沒有裝置回報電池資訊。請開啟 ADB 整合並連接手機、配對 DeckLink Companion App、在 Home Assistant 設定中選擇電池感測器，或安裝提供電池資訊的外掛程式。</value>
   </data>
   <data name="Widgets.Battery.StyleBar" xml:space="preserve">
     <value>長條</value>
@@ -25126,7 +25126,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>新增訂閱來源</value>
   </data>
   <data name="Integrations.Feeds.Config.Description" xml:space="preserve">
-    <value>追蹤 RSS 或 Atom 訂閱來源。Macro Deck 會在儲存訂閱來源前檢查位址。</value>
+    <value>追蹤 RSS 或 Atom 訂閱來源。DeckLink 會在儲存訂閱來源前檢查位址。</value>
   </data>
   <data name="Integrations.Feeds.Config.UrlLabel" xml:space="preserve">
     <value>訂閱來源位址</value>
@@ -25147,7 +25147,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>重新整理間隔（分鐘）</value>
   </data>
   <data name="Integrations.Feeds.Config.RefreshDescription" xml:space="preserve">
-    <value>Macro Deck 檢查訂閱來源新文章的頻率。至少 5 分鐘。</value>
+    <value>DeckLink 檢查訂閱來源新文章的頻率。至少 5 分鐘。</value>
   </data>
   <data name="Integrations.Feeds.Config.IncludeLabel" xml:space="preserve">
     <value>僅限包含下列內容的文章</value>
@@ -25171,7 +25171,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>允許區域網路位址</value>
   </data>
   <data name="Integrations.Feeds.Config.AllowLocalNetworkDescription" xml:space="preserve">
-    <value>僅在訂閱來源由您自己的網路提供（例如 NAS）時才開啟。否則 Macro Deck 會拒絕區域網路和私人網路中的位址。</value>
+    <value>僅在訂閱來源由您自己的網路提供（例如 NAS）時才開啟。否則 DeckLink 會拒絕區域網路和私人網路中的位址。</value>
   </data>
   <data name="Integrations.Feeds.Config.EnterUrl" xml:space="preserve">
     <value>請輸入有效的訂閱來源位址，例如 {exampleUrl}。</value>
@@ -25402,7 +25402,7 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>開啟</value>
   </data>
   <data name="Widgets.Feeds.Dialog.CannotOpen" xml:space="preserve">
-    <value>此裝置無法開啟來自 Macro Deck 的連結。請改為複製位址。</value>
+    <value>此裝置無法開啟來自 DeckLink 的連結。請改為複製位址。</value>
   </data>
   <data name="Widgets.Feeds.Dialog.Unavailable" xml:space="preserve">
     <value>此文章已不在訂閱來源中。</value>
@@ -25438,16 +25438,16 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此要求已回覆或已過期。請讓 AI 用戶端重試。</value>
   </data>
   <data name="Mcp.Confirmation.Lead" xml:space="preserve">
-    <value>{client} 要求 Macro Deck 執行下列操作：</value>
+    <value>{client} 要求 DeckLink 執行下列操作：</value>
   </data>
   <data name="Mcp.Confirmation.PageTitle" xml:space="preserve">
     <value>確認 AI 用戶端要求</value>
   </data>
   <data name="Mcp.Elicitation.Confirm" xml:space="preserve">
-    <value>AI 用戶端繼續之前，Macro Deck 需要您的確認：{details}</value>
+    <value>AI 用戶端繼續之前，DeckLink 需要您的確認：{details}</value>
   </data>
   <data name="Mcp.Elicitation.ConfirmOnPage" xml:space="preserve">
-    <value>請在瀏覽器中開啟的 Macro Deck 頁面上允許或拒絕：{details}</value>
+    <value>請在瀏覽器中開啟的 DeckLink 頁面上允許或拒絕：{details}</value>
   </data>
   <data name="Mcp.Elicitation.ConfirmTitle" xml:space="preserve">
     <value>允許</value>
@@ -25465,13 +25465,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>機密</value>
   </data>
   <data name="Mcp.Elicitation.SetSecret" xml:space="preserve">
-    <value>在瀏覽器中開啟的 Macro Deck 頁面上輸入機密 {label}。該值只會保留在 Macro Deck 中。</value>
+    <value>在瀏覽器中開啟的 DeckLink 頁面上輸入機密 {label}。該值只會保留在 DeckLink 中。</value>
   </data>
   <data name="Mcp.Elicitation.SteeringValue" xml:space="preserve">
     <value>將 {name} 傳給一個已核准且使用機密的區塊</value>
   </data>
   <data name="Mcp.Extension.Description" xml:space="preserve">
-    <value>讓 Claude 使用這部電腦上的 Macro Deck 設定：檢視和建立按鈕、資料夾和自動化，並執行動作。Claude 永遠看不到機密。</value>
+    <value>讓 Claude 使用這部電腦上的 DeckLink 設定：檢視和建立按鈕、資料夾和自動化，並執行動作。Claude 永遠看不到機密。</value>
   </data>
   <data name="Mcp.SecretEntry.EmptyValue" xml:space="preserve">
     <value>請輸入一個值。</value>
@@ -25483,13 +25483,13 @@ Macro Deck 是從其 APT 套件庫安裝的，因此新版本發佈至該套件�
     <value>此連結已使用過或已過期。請讓 AI 用戶端重新要求機密。</value>
   </data>
   <data name="Mcp.SecretEntry.Lead" xml:space="preserve">
-    <value>{client} 要求 Macro Deck 儲存一個機密：{label}</value>
+    <value>{client} 要求 DeckLink 儲存一個機密：{label}</value>
   </data>
   <data name="Mcp.SecretEntry.PageTitle" xml:space="preserve">
     <value>輸入機密</value>
   </data>
   <data name="Mcp.SecretEntry.Privacy" xml:space="preserve">
-    <value>只有 Macro Deck 能看到輸入的內容。{client} 只會取得可在動作中使用的參照，永遠不會取得值本身。</value>
+    <value>只有 DeckLink 能看到輸入的內容。{client} 只會取得可在動作中使用的參照，永遠不會取得值本身。</value>
   </data>
   <data name="Mcp.SecretEntry.SaveAction" xml:space="preserve">
     <value>儲存機密</value>

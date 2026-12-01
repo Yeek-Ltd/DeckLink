@@ -1,11 +1,11 @@
 :root {
-  --color-bg-primary: #121212;
-  --color-bg-secondary: #1a1a1a;
-  --color-bg-tertiary: #242424;
-  --color-border: #333333;
+  --color-bg-primary: #111318;
+  --color-bg-secondary: #161820;
+  --color-bg-tertiary: #1d202a;
+  --color-border: #2d3140;
   --color-text-primary: #ffffff;
-  --color-text-secondary: #a0a0a0;
-  --color-accent: #2196f3;
+  --color-text-secondary: #9ca3af;
+  --color-accent: #2a63eb;
   --color-danger: #ef4444;
   color-scheme: dark;
 }
@@ -159,7 +159,7 @@ body {
   padding-right: 20px;
 }
 
-.update__changelog li + li {
+.update__changelog li+li {
   margin-top: 4px;
 }
 

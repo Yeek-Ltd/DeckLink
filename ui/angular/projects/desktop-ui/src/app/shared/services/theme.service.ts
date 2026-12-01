@@ -9,7 +9,7 @@ const STORAGE_KEY_ACCENT = 'md.appearance.accentColor';
 const STORAGE_KEY_FONT = 'md.appearance.fontFamily';
 
 export const DEFAULT_THEME_MODE: ThemeMode = 'system';
-export const DEFAULT_ACCENT_COLOR = '#2196F3';
+export const DEFAULT_ACCENT_COLOR = '#2A63EB';
 
 @Injectable({ providedIn: 'root' })
 export class UiFontService {

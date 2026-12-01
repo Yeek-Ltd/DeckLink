@@ -1,4 +1,4 @@
-﻿using MacroDeckHost.Application.ThirdParty;
+using MacroDeckHost.Application.ThirdParty;
 using MacroDeckHost.Infrastructure.ThirdParty;
 using MacroDeckHost.Infrastructure.Backups.Storage;
 using MacroDeckHost.Infrastructure.Backups.Retention;
@@ -184,7 +184,6 @@ using MacroDeckHost.Platform.Notifications;
 using MacroDeckHost.Plugins.Pairing;
 using MacroDeckHost.Application.Announcements;
 using MacroDeckHost.Application.HostLocking;
-using MacroDeckHost.Infrastructure.Announcements;
 using MacroDeckHost.Infrastructure.HostLocking;
 
 namespace MacroDeckHost;
@@ -746,7 +745,11 @@ public class Startup
 		// singletons - neither holds request-scoped state - but the trust record repository and baseline
 		// marker sit on the scoped DbContext, so callers that live longer than a request (the installer,
 		// the supervisor) reach them through IServiceScopeFactory instead of the constructor.
-		services.AddSingleton(PluginTrustOptions.Default);
+		var extraRootKeys = ParseAdditionalStoreRootKeys();
+		services.AddSingleton(PluginTrustOptions.Default with
+		{
+			AdditionalRootPublicKeys = extraRootKeys
+		});
 		services.AddSingleton<IPluginRevocationSource, StoreRegistryRevocationSource>();
 		services.AddSingleton<IInstalledPluginSigners, InstalledPluginSigners>();
 		services.AddSingleton<IPluginTrustEvaluator, PluginTrustEvaluator>();
@@ -763,13 +766,9 @@ public class Startup
 				AllowAutoRedirect = false
 			});
 
-		// Extension store (issue #517): the registry fetch/verify pipeline, install pipeline, media
-		// cache and update detector already exist under Application/Store and Infrastructure/Store -
-		// this wires them into DI. Singletons throughout: the catalog and operation tracker hold their
-		// own in-memory snapshots, and StoreInstallExecutor reaches the scoped
-		// IIconPackRestoreService/IProfilePortabilityService through IServiceScopeFactory rather than
-		// taking either directly.
-		services.AddSingleton(StoreRegistryOptions.Default);
+		// Extension store (issue #517): default to the DeckLink Store Registry fork with multi-anchor
+		// verification so all upstream Store plugins remain trusted alongside custom/forked packages.
+		services.AddSingleton(CreateDeckLinkStoreRegistryOptions(extraRootKeys));
 		// The client names must match the internal StoreHttp.RegistryClientName/ArtifactClientName
 		// constants in MacroDeckHost.Infrastructure - that type is internal to its own assembly, so the
 		// literal is duplicated here rather than referenced.
@@ -933,9 +932,10 @@ public class Startup
 		services.AddHttpClient(PlatformLicenseAccountClient.HttpClientName)
 			.ConfigurePrimaryHttpMessageHandler(() => new SocketsHttpHandler { AllowAutoRedirect = false });
 		services.AddSingleton<IPlatformLicenseAccountClient, PlatformLicenseAccountClient>();
-		services.AddHttpClient(PlatformAnnouncementClient.HttpClientName)
-			.ConfigurePrimaryHttpMessageHandler(() => new SocketsHttpHandler { AllowAutoRedirect = false });
-		services.AddSingleton<IPlatformAnnouncementClient, PlatformAnnouncementClient>();
+		// Fetch DeckLink's own announcements from Yeek-Ltd/DeckLink-Store-Registry on GitHub.
+		services.AddHttpClient(DeckLinkGitHubAnnouncementClient.HttpClientName)
+			.ConfigurePrimaryHttpMessageHandler(() => new SocketsHttpHandler { AllowAutoRedirect = true });
+		services.AddSingleton<IPlatformAnnouncementClient, DeckLinkGitHubAnnouncementClient>();
 		services.AddSingleton<IAnnouncementService, AnnouncementService>();
 		services.AddHostedService<AnnouncementRefreshBackgroundService>();
 		services.AddHostedService<AnnouncementBroadcastBackgroundService>();
@@ -1277,5 +1277,130 @@ public class Startup
 				endpoints.MapFallbackToFile("{**path}", "index.html").AllowAnonymous();
 			}
 		});
+	}
+
+	private static List<ReadOnlyMemory<byte>> ParseAdditionalStoreRootKeys()
+	{
+		var raw = Environment.GetEnvironmentVariable("DECKLINK_STORE_ROOT_KEY");
+		if (string.IsNullOrWhiteSpace(raw))
+		{
+			return [];
+		}
+
+		var keys = new List<ReadOnlyMemory<byte>>();
+		foreach (var part in raw.Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
+		{
+			try
+			{
+				var bytes = Convert.FromBase64String(part);
+				if (bytes.Length == 32)
+				{
+					keys.Add(bytes);
+				}
+			}
+			catch (FormatException)
+			{
+			}
+		}
+
+		return keys;
+	}
+
+	private static StoreRegistryOptions CreateDeckLinkStoreRegistryOptions(
+		IReadOnlyList<ReadOnlyMemory<byte>> extraRootKeys)
+	{
+		var rawUrl = Environment.GetEnvironmentVariable("DECKLINK_STORE_REGISTRY_URL")
+			?? Environment.GetEnvironmentVariable("MACRO_DECK_STORE_REGISTRY_URL");
+		var baseUrl = StoreRegistryOptions.DeckLinkBaseUrl;
+		if (!string.IsNullOrWhiteSpace(rawUrl))
+		{
+			var normalized = rawUrl.EndsWith('/') ? rawUrl : $"{rawUrl}/";
+			if (Uri.TryCreate(normalized, UriKind.Absolute, out var parsed)
+				&& (parsed.Scheme == Uri.UriSchemeHttps
+					|| parsed.Scheme == Uri.UriSchemeHttp && parsed.IsLoopback))
+			{
+				baseUrl = parsed;
+			}
+		}
+
+		var allowUnsignedRaw = Environment.GetEnvironmentVariable("DECKLINK_STORE_ALLOW_UNSIGNED");
+		var allowUnsigned = !string.Equals(allowUnsignedRaw, "0", StringComparison.OrdinalIgnoreCase)
+			&& !string.Equals(allowUnsignedRaw, "false", StringComparison.OrdinalIgnoreCase);
+
+		return StoreRegistryOptions.Default with
+		{
+			BaseUrl = baseUrl,
+			MaxSnapshotAge = TimeSpan.FromDays(365),
+			AllowUnsignedRegistry = allowUnsigned,
+			AllowLocalHttp = true,
+			AdditionalRootPublicKeys = extraRootKeys
+		};
+	}
+
+	private sealed class DeckLinkGitHubAnnouncementClient : IPlatformAnnouncementClient
+	{
+		public const string HttpClientName = "decklink-announcements";
+
+		private static readonly Uri _defaultUrl =
+			new("https://raw.githubusercontent.com/Yeek-Ltd/DeckLink-Store-Registry/main/announcements/latest.json");
+
+		private static readonly System.Text.Json.JsonSerializerOptions _json =
+			new(System.Text.Json.JsonSerializerDefaults.Web);
+
+		private readonly IHttpClientFactory _httpClientFactory;
+		private readonly Uri _url;
+
+		public DeckLinkGitHubAnnouncementClient(IHttpClientFactory httpClientFactory)
+		{
+			_httpClientFactory = httpClientFactory;
+			var overrideUrl = Environment.GetEnvironmentVariable("DECKLINK_ANNOUNCEMENTS_URL");
+			_url = !string.IsNullOrWhiteSpace(overrideUrl)
+				&& Uri.TryCreate(overrideUrl.Trim(), UriKind.Absolute, out var parsed)
+				&& parsed.Scheme == Uri.UriSchemeHttps
+				? parsed
+				: _defaultUrl;
+		}
+
+		public async Task<AnnouncementFetch> GetLatest(CancellationToken cancellationToken)
+		{
+			using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
+			timeout.CancelAfter(TimeSpan.FromSeconds(10));
+			try
+			{
+				using var client = _httpClientFactory.CreateClient(HttpClientName);
+				using var response = await client.GetAsync(_url, timeout.Token);
+				if (response.StatusCode is System.Net.HttpStatusCode.NoContent or System.Net.HttpStatusCode.NotFound)
+				{
+					return new AnnouncementFetch.NonePublished();
+				}
+
+				if (response.StatusCode != System.Net.HttpStatusCode.OK)
+				{
+					return new AnnouncementFetch.Failed();
+				}
+
+				var body = await System.Net.Http.Json.HttpContentJsonExtensions
+					.ReadFromJsonAsync<LatestPayload>(response.Content, _json, timeout.Token);
+				return body is { Number: > 0, Title: { } title, Content: { } content, PublishedAt: { } publishedAt }
+					? new AnnouncementFetch.Published(new Announcement(body.Number,
+						title,
+						content,
+						publishedAt,
+						body.UpdatedAt ?? publishedAt))
+					: new AnnouncementFetch.NonePublished();
+			}
+			catch (Exception ex) when (!cancellationToken.IsCancellationRequested
+				&& ex is HttpRequestException or TaskCanceledException or System.Text.Json.JsonException)
+			{
+				return new AnnouncementFetch.Failed();
+			}
+		}
+
+		private sealed record LatestPayload(
+			int Number,
+			string? Title,
+			string? Content,
+			DateTimeOffset? PublishedAt,
+			DateTimeOffset? UpdatedAt);
 	}
 }

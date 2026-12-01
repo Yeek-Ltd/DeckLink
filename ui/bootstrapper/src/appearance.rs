@@ -31,7 +31,7 @@ impl Default for Appearance {
     fn default() -> Self {
         Self {
             theme_mode: ThemeMode::System,
-            accent_color: "#2196f3".to_string(),
+            accent_color: "#2a63eb".to_string(),
         }
     }
 }

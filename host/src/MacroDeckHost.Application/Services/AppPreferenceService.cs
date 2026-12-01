@@ -121,7 +121,7 @@ public partial class AppPreferenceService : IAppPreferenceService
 	public const int MaxExtensionsRefreshIntervalMinutes = 60;
 
 	public const string DefaultThemeMode = "system";
-	public const string DefaultAccentColor = "#2196F3";
+	public const string DefaultAccentColor = "#2A63EB";
 
 	public const bool DefaultAdbUsbConnectionsEnabled = true;
 

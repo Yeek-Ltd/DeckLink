@@ -144,7 +144,7 @@ pub fn create_main_window(app: &AppHandle) {
         .unwrap_or(false);
 
     let mut builder = WebviewWindowBuilder::new(app, MAIN_WINDOW, WebviewUrl::External(url))
-        .title("Macro Deck")
+        .title("DeckLink")
         .inner_size(1280.0, 800.0)
         .min_inner_size(MIN_WINDOW_WIDTH, MIN_WINDOW_HEIGHT)
         .center()
@@ -453,7 +453,7 @@ pub fn setup_tray(app: &AppHandle) -> tauri::Result<()> {
     let mut builder = TrayIconBuilder::with_id(TRAY_ID)
         .icon(icon)
         .icon_as_template(cfg!(target_os = "macos"))
-        .tooltip("Macro Deck")
+        .tooltip("DeckLink")
         .menu(&menu)
         .on_menu_event(|app, event| match event.id().as_ref() {
             "show" => show_main_window(app),

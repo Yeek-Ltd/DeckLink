@@ -33,12 +33,39 @@ public sealed class PluginTrustEvaluator : IPluginTrustEvaluator
 
 		return EvaluateCoreAsync(versionDirectory,
 			revocationCheck,
-			ct => PackageVerifier.VerifyExtractedAsync(versionDirectory,
+			ct => VerifyWithTrustedRootsAsync(versionDirectory, ct),
+			cancellationToken);
+	}
+
+	private async Task<PackageVerifyResult> VerifyWithTrustedRootsAsync(
+		string versionDirectory,
+		CancellationToken cancellationToken)
+	{
+		var primary = await PackageVerifier.VerifyExtractedAsync(versionDirectory,
+			SignablePackageFormat.Plugin,
+			_manifestReader,
+			_options.RootPublicKeyOverride,
+			cancellationToken);
+
+		if (primary.Success || _options.AdditionalRootPublicKeys.Count == 0)
+		{
+			return primary;
+		}
+
+		foreach (var extraRoot in _options.AdditionalRootPublicKeys)
+		{
+			var candidate = await PackageVerifier.VerifyExtractedAsync(versionDirectory,
 				SignablePackageFormat.Plugin,
 				_manifestReader,
-				_options.RootPublicKeyOverride,
-				ct),
-			cancellationToken);
+				extraRoot,
+				cancellationToken);
+			if (candidate.Success)
+			{
+				return candidate;
+			}
+		}
+
+		return primary;
 	}
 
 	private async Task<PluginTrustResult> EvaluateCoreAsync(

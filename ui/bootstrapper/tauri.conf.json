@@ -1,9 +1,9 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Macro Deck Development",
-  "mainBinaryName": "MacroDeckDevelopment",
+  "productName": "DeckLink",
+  "mainBinaryName": "DeckLink",
   "version": "3.0.0",
-  "identifier": "app.macro-deck.macrodeck.development",
+  "identifier": "app.decklink.desktop",
   "build": {
     "devUrl": "http://localhost:4200",
     "frontendDist": "./ui-stub"
@@ -17,14 +17,14 @@
   },
   "bundle": {
     "active": true,
-    "createUpdaterArtifacts": true,
+    "createUpdaterArtifacts": false,
     "category": "Utility",
-    "publisher": "Manuel Mayer",
-    "homepage": "https://macro-deck.app",
+    "publisher": "Yeek Ltd",
+    "homepage": "https://github.com/Yeek-Ltd/DeckLink",
     "license": "Apache-2.0",
-    "copyright": "Copyright © 2026 Manuel Mayer",
+    "copyright": "Copyright © 2026 Yeek Ltd",
     "shortDescription": "Turn a phone, tablet or browser into a control surface for your PC",
-    "longDescription": "Macro Deck turns any phone, tablet or browser into a customizable control surface for your PC. Buttons run macros, launch applications, control media and OBS, and react to events from plugins.",
+    "longDescription": "DeckLink turns any phone, tablet or browser into a customizable open-source control surface for your PC. Buttons run macros, launch applications, control media and OBS, and react to events from plugins.",
     "licenseFile": "../../LICENSE",
     "icon": [
       "icons/32x32.png",
@@ -38,7 +38,7 @@
   "plugins": {
     "updater": {
       "endpoints": [
-        "https://updater.macro-deck.app/releases/development-{{target}}.json"
+        "https://github.com/Yeek-Ltd/DeckLink/releases/latest/download/latest.json"
       ],
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDY1MUI3NjU5QTFBMzkyNzQKUldSMGtxT2hXWFliWlRjK2pUbkI2Q2IrZWlHK0Y4SG5BMUloS0tQb0R3cDBwdVYxTGhFUG5Ub1oK"
     }

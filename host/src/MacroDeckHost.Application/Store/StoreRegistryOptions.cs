@@ -5,6 +5,9 @@ public sealed record StoreRegistryOptions
 	public static readonly Uri OfficialBaseUrl =
 		new("https://raw.githubusercontent.com/Macro-Deck-App/Macro-Deck-Store-Registry/main/");
 
+	public static readonly Uri DeckLinkBaseUrl =
+		new("https://raw.githubusercontent.com/Yeek-Ltd/DeckLink-Store-Registry/main/");
+
 	public static readonly string OfficialOrigin = OfficialBaseUrl.GetLeftPart(UriPartial.Path);
 
 	public static readonly StoreRegistryOptions Default = new();
@@ -50,4 +53,13 @@ public sealed record StoreRegistryOptions
 
 	// Only tests set this; production always anchors on the pinned MacroDeckRootKey.
 	public ReadOnlyMemory<byte>? RootPublicKeyOverride { get; init; }
+
+	// Additional Ed25519 root public keys accepted alongside MacroDeckRootKey for custom/forked registries.
+	public IReadOnlyList<ReadOnlyMemory<byte>> AdditionalRootPublicKeys { get; init; } = [];
+
+	// Opt-in for custom/forked registries without an official signature (manifest SHA-256s are still verified).
+	public bool AllowUnsignedRegistry { get; init; }
+
+	// Opt-in to allow loopback http://localhost / http://127.0.0.1 for local custom registry testing.
+	public bool AllowLocalHttp { get; init; }
 }

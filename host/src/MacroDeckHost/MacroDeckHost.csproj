@@ -35,10 +35,10 @@
          cross-platform; ApplicationIcon (the shared brand icon, single source of truth in the
          bootstrapper) only affects the Windows apphost and is ignored on the linux/macOS apphosts. -->
     <PropertyGroup>
-        <AssemblyTitle>Macro Deck Host</AssemblyTitle>
-        <Product>Macro Deck Host</Product>
-        <Company>Manuel Mayer</Company>
-        <Description>Macro Deck Host background process</Description>
+        <AssemblyTitle>DeckLink Host</AssemblyTitle>
+        <Product>DeckLink Host</Product>
+        <Company>Yeek Ltd</Company>
+        <Description>DeckLink Host background process</Description>
         <ApplicationIcon>..\..\..\ui\bootstrapper\icons\icon.ico</ApplicationIcon>
     </PropertyGroup>
 

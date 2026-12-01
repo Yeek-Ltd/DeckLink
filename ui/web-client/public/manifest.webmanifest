@@ -1,13 +1,13 @@
 {
-  "name": "Macro Deck",
-  "short_name": "Macro Deck",
+  "name": "DeckLink",
+  "short_name": "DeckLink",
   "id": "/",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "any",
-  "theme_color": "#121212",
-  "background_color": "#121212",
+  "theme_color": "#111318",
+  "background_color": "#111318",
   "icons": [
     {
       "src": "icons/icon-192.png",

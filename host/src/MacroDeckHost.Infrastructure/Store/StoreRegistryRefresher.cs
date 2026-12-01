@@ -1,5 +1,6 @@
 using System.Buffers;
 using System.Net;
+using System.Security.Cryptography;
 using System.Text.Json;
 using MacroDeck.Signing;
 using MacroDeck.Signing.Registry;
@@ -317,19 +318,22 @@ public sealed class StoreRegistryRefresher : IStoreRegistryRefresher, IDisposabl
 			_options.MaxRegistryFileBytes,
 			null,
 			cancellationToken);
-		if (!signatureFetch.Success)
+		if (!signatureFetch.Success && !_options.AllowUnsignedRegistry)
 		{
 			return Result.Fail(RegistryRefreshError.NetworkFailure, signatureFetch.FailureMessage);
 		}
 
 		RegistryManifestDocument? manifest;
-		RegistrySignatureFile? signature;
+		RegistrySignatureFile? signature = null;
 		try
 		{
 			manifest = JsonSerializer.Deserialize<RegistryManifestDocument>(manifestFetch.Content!,
 				StoreRegistryJson.Options);
-			signature = JsonSerializer.Deserialize<RegistrySignatureFile>(signatureFetch.Content!,
-				StoreRegistryJson.Options);
+			if (signatureFetch.Success && signatureFetch.Content is not null)
+			{
+				signature = JsonSerializer.Deserialize<RegistrySignatureFile>(signatureFetch.Content,
+					StoreRegistryJson.Options);
+			}
 		}
 		catch (JsonException ex)
 		{
@@ -337,9 +341,9 @@ public sealed class StoreRegistryRefresher : IStoreRegistryRefresher, IDisposabl
 		}
 
 		if (manifest is null
-			|| signature is null
 			|| manifest.Files.Count == 0
-			|| string.IsNullOrWhiteSpace(signature.KeyId))
+			|| !_options.AllowUnsignedRegistry
+			&& (signature is null || string.IsNullOrWhiteSpace(signature.KeyId)))
 		{
 			return Result.Fail(RegistryRefreshError.Malformed, "The registry manifest or signature is unusable.");
 		}
@@ -379,9 +383,12 @@ public sealed class StoreRegistryRefresher : IStoreRegistryRefresher, IDisposabl
 		await File.WriteAllBytesAsync(Path.Combine(staging, ManifestFileName),
 			manifestFetch.Content!,
 			cancellationToken);
-		await File.WriteAllBytesAsync(Path.Combine(staging, SignatureFileName),
-			signatureFetch.Content!,
-			cancellationToken);
+		if (signatureFetch.Success && signatureFetch.Content is not null)
+		{
+			await File.WriteAllBytesAsync(Path.Combine(staging, SignatureFileName),
+				signatureFetch.Content,
+				cancellationToken);
+		}
 
 		_tracker.Log(StoreRegistryRefreshStep.Verifying);
 		var verified = await VerifyTree(staging, accepted, cancellationToken);
@@ -402,7 +409,7 @@ public sealed class StoreRegistryRefresher : IStoreRegistryRefresher, IDisposabl
 		var snapshot = _reader.Read(staging,
 			manifest.Sequence,
 			manifest.GeneratedAt,
-			signature.SignedAt,
+			verified.SignedAt ?? signature?.SignedAt,
 			fetchedAt);
 		if (snapshot is null)
 		{
@@ -421,7 +428,7 @@ public sealed class StoreRegistryRefresher : IStoreRegistryRefresher, IDisposabl
 			AcceptedSequence = manifest.Sequence,
 			ManifestSha256 = manifestFetch.Sha256,
 			CertificateId = verified.CertificateId,
-			SignedAt = signature.SignedAt,
+			SignedAt = verified.SignedAt ?? signature?.SignedAt,
 			LastSuccessAt = fetchedAt
 		});
 
@@ -492,28 +499,33 @@ public sealed class StoreRegistryRefresher : IStoreRegistryRefresher, IDisposabl
 	{
 		var manifestPath = Path.Combine(root, ManifestFileName);
 		var signaturePath = Path.Combine(root, SignatureFileName);
-		if (!File.Exists(manifestPath) || !File.Exists(signaturePath))
+		if (!File.Exists(manifestPath) || !_options.AllowUnsignedRegistry && !File.Exists(signaturePath))
 		{
 			return VerifiedTree.Fail(RegistryRefreshError.Malformed, "The registry snapshot is incomplete.");
 		}
 
 		RegistryManifestDocument? manifest;
-		RegistrySignatureFile? signature;
+		RegistrySignatureFile? signature = null;
 		try
 		{
 			manifest = JsonSerializer.Deserialize<RegistryManifestDocument>(
 				await File.ReadAllBytesAsync(manifestPath, cancellationToken),
 				StoreRegistryJson.Options);
-			signature = JsonSerializer.Deserialize<RegistrySignatureFile>(
-				await File.ReadAllBytesAsync(signaturePath, cancellationToken),
-				StoreRegistryJson.Options);
+			if (File.Exists(signaturePath))
+			{
+				signature = JsonSerializer.Deserialize<RegistrySignatureFile>(
+					await File.ReadAllBytesAsync(signaturePath, cancellationToken),
+					StoreRegistryJson.Options);
+			}
 		}
 		catch (Exception ex) when (ex is JsonException or IOException)
 		{
 			return VerifiedTree.Fail(RegistryRefreshError.Malformed, ex.Message);
 		}
 
-		if (manifest is null || signature is null || string.IsNullOrWhiteSpace(signature.KeyId))
+		if (manifest is null
+			|| !_options.AllowUnsignedRegistry
+			&& (signature is null || string.IsNullOrWhiteSpace(signature.KeyId)))
 		{
 			return VerifiedTree.Fail(RegistryRefreshError.Malformed, "The registry snapshot is unusable.");
 		}
@@ -526,63 +538,187 @@ public sealed class StoreRegistryRefresher : IStoreRegistryRefresher, IDisposabl
 				$"The snapshot is at sequence {manifest.Sequence}, below the accepted {acceptedSequence}.");
 		}
 
-		if (!IsCertificateId(signature.KeyId))
+		if (signature is not null && !string.IsNullOrWhiteSpace(signature.KeyId))
 		{
-			return VerifiedTree.Fail(RegistryRefreshError.Malformed,
-				$"The registry signature names an invalid certificate id '{signature.KeyId}'.");
-		}
-
-		if (await ReadCertificate(root, signature.KeyId, cancellationToken) is not { } certificate)
-		{
-			return VerifiedTree.Fail(RegistryRefreshError.CertificateUntrusted,
-					$"The registry snapshot does not carry certificate '{signature.KeyId}'.") with
-				{
-					CertificateMissing = true
-				};
-		}
-
-		(byte[] Bytes, byte[] Signature)? issuer = null;
-		if (DeclaredIssuer(certificate.Bytes) is { } issuerId)
-		{
-			if (!IsCertificateId(issuerId))
+			if (!IsCertificateId(signature.KeyId))
 			{
-				return VerifiedTree.Fail(RegistryRefreshError.Malformed,
-					$"The registry certificate names an invalid issuer certificate id '{issuerId}'.");
+				if (!_options.AllowUnsignedRegistry)
+				{
+					return VerifiedTree.Fail(RegistryRefreshError.Malformed,
+						$"The registry signature names an invalid certificate id '{signature.KeyId}'.");
+				}
 			}
+			else if (await ReadCertificate(root, signature.KeyId, cancellationToken) is { } certificate)
+			{
+				(byte[] Bytes, byte[] Signature)? issuer = null;
+				var issuerValid = true;
+				if (DeclaredIssuer(certificate.Bytes) is { } issuerId)
+				{
+					if (!IsCertificateId(issuerId))
+					{
+						if (!_options.AllowUnsignedRegistry)
+						{
+							return VerifiedTree.Fail(RegistryRefreshError.Malformed,
+								$"The registry certificate names an invalid issuer certificate id '{issuerId}'.");
+						}
 
-			issuer = await ReadCertificate(root, issuerId, cancellationToken);
-			if (issuer is null)
+						issuerValid = false;
+					}
+					else
+					{
+						issuer = await ReadCertificate(root, issuerId, cancellationToken);
+						if (issuer is null)
+						{
+							if (!_options.AllowUnsignedRegistry)
+							{
+								return VerifiedTree.Fail(RegistryRefreshError.CertificateUntrusted,
+										$"The registry snapshot does not carry issuer certificate '{issuerId}'.") with
+									{
+										CertificateMissing = true
+									};
+							}
+
+							issuerValid = false;
+						}
+					}
+				}
+
+				if (issuerValid)
+				{
+					var result = await VerifyManifestAgainstTrustedRootsAsync(manifestPath,
+						signaturePath,
+						certificate.Bytes,
+						certificate.Signature,
+						issuer?.Bytes,
+						issuer?.Signature,
+						cancellationToken);
+
+					if (result.Success)
+					{
+						return new VerifiedTree
+						{
+							Success = true,
+							Sequence = manifest.Sequence,
+							GeneratedAt = manifest.GeneratedAt,
+							SignedAt = signature.SignedAt,
+							CertificateId = result.CertificateId,
+							IssuerCertificateId = result.IssuerCertificateId
+						};
+					}
+
+					if (!_options.AllowUnsignedRegistry)
+					{
+						return VerifiedTree.Fail(MapSigningError(result.Error),
+							result.Message ?? "Verification failed.");
+					}
+				}
+			}
+			else if (!_options.AllowUnsignedRegistry)
 			{
 				return VerifiedTree.Fail(RegistryRefreshError.CertificateUntrusted,
-						$"The registry snapshot does not carry issuer certificate '{issuerId}'.") with
+						$"The registry snapshot does not carry certificate '{signature.KeyId}'.") with
 					{
 						CertificateMissing = true
 					};
 			}
 		}
 
-		var result = await RegistryManifestVerifier.VerifyAsync(manifestPath,
+		if (!_options.AllowUnsignedRegistry)
+		{
+			return VerifiedTree.Fail(RegistryRefreshError.SignatureInvalid, "Registry signature verification failed.");
+		}
+
+		return await VerifyUnsignedManifestFilesAsync(root, manifest, cancellationToken);
+	}
+
+	private async Task<RegistryManifestVerifyResult> VerifyManifestAgainstTrustedRootsAsync(
+		string manifestPath,
+		string signaturePath,
+		byte[] certificateBytes,
+		byte[] certificateSignature,
+		byte[]? issuerBytes,
+		byte[]? issuerSignature,
+		CancellationToken cancellationToken)
+	{
+		var primary = await RegistryManifestVerifier.VerifyAsync(manifestPath,
 			signaturePath,
-			certificate.Bytes,
-			certificate.Signature,
-			issuer?.Bytes,
-			issuer?.Signature,
+			certificateBytes,
+			certificateSignature,
+			issuerBytes,
+			issuerSignature,
 			_options.RootPublicKeyOverride,
 			cancellationToken);
 
-		if (!result.Success)
+		if (primary.Success || _options.AdditionalRootPublicKeys.Count == 0)
 		{
-			return VerifiedTree.Fail(MapSigningError(result.Error), result.Message ?? "Verification failed.");
+			return primary;
 		}
 
+		foreach (var extraRoot in _options.AdditionalRootPublicKeys)
+		{
+			var candidate = await RegistryManifestVerifier.VerifyAsync(manifestPath,
+				signaturePath,
+				certificateBytes,
+				certificateSignature,
+				issuerBytes,
+				issuerSignature,
+				extraRoot,
+				cancellationToken);
+			if (candidate.Success)
+			{
+				return candidate;
+			}
+		}
+
+		return primary;
+	}
+
+	private async Task<VerifiedTree> VerifyUnsignedManifestFilesAsync(
+		string root,
+		RegistryManifestDocument manifest,
+		CancellationToken cancellationToken)
+	{
+		foreach (var entry in manifest.Files)
+		{
+			if (!IsSafeRelativePath(entry.Path))
+			{
+				return VerifiedTree.Fail(RegistryRefreshError.Malformed,
+					$"The registry manifest declares an unsafe path '{entry.Path}'.");
+			}
+
+			var filePath = Path.Combine(root, Path.Combine(entry.Path.Split('/')));
+			if (!File.Exists(filePath))
+			{
+				return VerifiedTree.Fail(RegistryRefreshError.Malformed,
+					$"The registry snapshot is missing '{entry.Path}'.");
+			}
+
+			var bytes = await File.ReadAllBytesAsync(filePath, cancellationToken);
+			if (entry.Size > 0 && bytes.Length != entry.Size)
+			{
+				return VerifiedTree.Fail(RegistryRefreshError.SizeMismatch,
+					$"'{entry.Path}' has {bytes.Length} bytes, expected {entry.Size}.");
+			}
+
+			if (!string.IsNullOrWhiteSpace(entry.Sha256))
+			{
+				var digest = Convert.ToHexStringLower(SHA256.HashData(bytes));
+				if (!string.Equals(digest, entry.Sha256, StringComparison.OrdinalIgnoreCase))
+				{
+					return VerifiedTree.Fail(RegistryRefreshError.SizeMismatch,
+						$"'{entry.Path}' SHA-256 digest does not match the manifest.");
+				}
+			}
+		}
+
+		_logger.Information("Accepted custom/unsigned DeckLink store registry snapshot at sequence {Sequence}.",
+			manifest.Sequence);
 		return new VerifiedTree
 		{
 			Success = true,
 			Sequence = manifest.Sequence,
 			GeneratedAt = manifest.GeneratedAt,
-			SignedAt = signature.SignedAt,
-			CertificateId = result.CertificateId,
-			IssuerCertificateId = result.IssuerCertificateId
+			SignedAt = manifest.GeneratedAt
 		};
 	}
 
@@ -726,7 +862,8 @@ public sealed class StoreRegistryRefresher : IStoreRegistryRefresher, IDisposabl
 			new Uri(_options.BaseUrl, relativePath),
 			maxBytes,
 			expectedSize,
-			cancellationToken);
+			cancellationToken,
+			_options.AllowLocalHttp);
 	}
 
 	private static bool IsSafeRelativePath(string path)

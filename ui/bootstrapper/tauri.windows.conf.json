@@ -5,20 +5,9 @@
       "host-publish/": "host/"
     },
     "windows": {
-      "signCommand": {
-        "cmd": "pwsh",
-        "args": [
-          "-NoProfile",
-          "-ExecutionPolicy",
-          "Bypass",
-          "-File",
-          "../../ci/signing/sign-windows-file.ps1",
-          "%1"
-        ]
-      },
       "nsis": {
         "installMode": "currentUser",
-        "startMenuFolder": "Macro Deck Development",
+        "startMenuFolder": "DeckLink",
         "installerHooks": "installer/hooks.nsh",
         "installerIcon": "icons/icon.ico",
         "uninstallerIcon": "icons/icon.ico",

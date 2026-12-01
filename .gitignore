@@ -185,3 +185,5 @@ docs/.astro/
 playwright-report/
 test-results/
 e2e/host-logs/
+
+.decklink-wwwroot/

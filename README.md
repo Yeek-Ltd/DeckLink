@@ -1,122 +1,65 @@
 <p align="center">
-  <img src="https://assets.macro-deck.app/branding/Macro%20Deck%20Icon.svg" alt="Macro Deck" width="180" />
+  <img src=".github/images/decklink-logo.png" alt="DeckLink" width="160" />
 </p>
 
-# Macro Deck
-
-[![CI](https://github.com/Macro-Deck-App/Macro-Deck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Macro-Deck-App/Macro-Deck/actions/workflows/ci.yml)
-[![License](https://img.shields.io/github/license/Macro-Deck-App/Macro-Deck)](LICENSE)
-[![OpenSSF Baseline](https://www.bestpractices.dev/projects/15331/baseline)](https://www.bestpractices.dev/projects/15331)
-[![Discord Chat](https://badgen.net/discord/online-members/FNndKDN8py)](https://discord.gg/FNndKDN8py)
-![Platforms](https://badgen.net/static/platforms/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux)
-
-Macro Deck is the open-source macro pad for Windows, macOS and Linux that lets you create fully customizable control surfaces for your workflows. Organize your setup into profiles and folders, then fill them with interactive widgets such as action buttons, sliders, media controls, weather displays and more.
-
-Use Macro Deck from your phone, tablet or compatible hardware to control applications, services and devices from one place.
-
-Macro Deck 3 is currently under active development and may contain incomplete or unstable functionality.
+<h1 align="center">DeckLink</h1>
 
 <p align="center">
-  <img src=".github/images/deck.webp" alt="The Macro Deck 3 deck editor with buttons, a clock, a volume slider, the weather, a music player and a CPU usage graph" width="900" />
+  <strong>The 100% free, open-source control surface for Windows PCs, phones, and older Android tablets.</strong><br />
+  Built by <a href="https://github.com/Yeek-Ltd">Yeek Ltd</a>.
 </p>
 
-## Platforms
+<p align="center">
+  <a href="https://github.com/Yeek-Ltd/DeckLink/releases"><img src="https://img.shields.io/github/v/release/Yeek-Ltd/DeckLink?color=2A63EB" alt="Release" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-6E31F4" alt="Apache-2.0 License" /></a>
+  <img src="https://img.shields.io/badge/platforms-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-1D202A" alt="Platforms" />
+</p>
 
-The Macro Deck host runs on:
+---
 
-- Windows
-- macOS
-- Linux
+**DeckLink** turns any Android phone, older Android tablet, iOS device, or browser on your network into a customizable Stream Deck-style macro pad. Create profiles and folders filled with action buttons, sliders, dials, gauges, media controls, clocks, automations, and community plugins.
 
-### Debian and Ubuntu
+## Ecosystem by [Yeek Ltd](https://github.com/Yeek-Ltd)
 
-Macro Deck is available from its APT repository for 64-bit x86 systems:
+| Repository | Purpose |
+| --- | --- |
+| [**Yeek-Ltd/DeckLink**](https://github.com/Yeek-Ltd/DeckLink) | Desktop Host (.NET 10), Configuration UI (Angular), Web Client, and native Tauri v2 installer *(this repo)* |
+| [**Yeek-Ltd/DeckLink-Mobile**](https://github.com/Yeek-Ltd/DeckLink-Mobile) | Free, open-source Flutter mobile & older-tablet companion app (Android 5.0+ / API 21+, QR pairing, LAN auto-discovery) |
+| [**Yeek-Ltd/DeckLink-Store-Registry**](https://github.com/Yeek-Ltd/DeckLink-Store-Registry) | Plugin & Icon Pack Store Registry (41+ plugins, 6 icon packs) and DeckLink announcements feed |
+| [**Yeek-Ltd/DeckLink-Plugin-Template**](https://github.com/Yeek-Ltd/DeckLink-Plugin-Template) | Starter template for building out-of-process DeckLink plugins |
+| [**Yeek-Ltd/DeckLink-Sample-Plugins**](https://github.com/Yeek-Ltd/DeckLink-Sample-Plugins) | Worked example plugins (Weather, Music Player, REST API, Virtual Profile) |
 
+## Key Features
+
+- **100% Free & Open Source** — Both the desktop host and the native Android mobile/tablet companion app are completely free and open source.
+- **Full Plugin Store Compatibility** — Connects to [Yeek-Ltd/DeckLink-Store-Registry](https://github.com/Yeek-Ltd/DeckLink-Store-Registry) with multi-anchor signature verification so all 41+ Macro Deck 3 plugins and custom DeckLink plugins install seamlessly.
+- **QR Code, 6-Digit Code & LAN Auto-Discovery** — Click the Wi-Fi icon in the top-right corner of DeckLink Desktop to pair your phone or tablet in seconds.
+- **Custom Store & Announcements Overrides:**
+  - `DECKLINK_STORE_REGISTRY_URL` — Point at any custom HTTPS or local loopback Store Registry.
+  - `DECKLINK_STORE_ALLOW_UNSIGNED` — Set to `1` (default) to accept custom/unsigned registries (SHA-256 file hashes are still verified) or `0` to require signatures.
+  - `DECKLINK_STORE_ROOT_KEY` — Optional base64 Ed25519 root public key trusted alongside upstream Store plugins.
+  - `DECKLINK_ANNOUNCEMENTS_URL` — Defaults to `https://raw.githubusercontent.com/Yeek-Ltd/DeckLink-Store-Registry/main/announcements/latest.json`.
+
+## Building from Source
+
+### Requirements
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+- [Node.js 22+](https://nodejs.org/)
+- [Rust & Cargo](https://rustup.rs/) (for the native Tauri v2 desktop app & Windows NSIS installer)
+
+### Build Host & UI
 ```bash
-sudo install -d -m 0755 /etc/apt/keyrings
-sudo curl -fsSLo /etc/apt/keyrings/macro-deck.asc https://packages.macro-deck.app/gpg.asc
-sudo tee /etc/apt/sources.list.d/macro-deck.sources > /dev/null <<'EOF'
-Types: deb
-URIs: https://packages.macro-deck.app
-Suites: stable
-Components: main
-Architectures: amd64
-Signed-By: /etc/apt/keyrings/macro-deck.asc
-EOF
-sudo apt update
-sudo apt install macro-deck
+# 1. Build UI runtime, web client, and Angular desktop UI
+cd ui/runtime && npm ci && npm run build
+cd ../web-client && npm ci && npm run build
+cd ../angular && npm ci && npm run build:prod
+
+# 2. Build .NET 10 host
+cd ../..
+dotnet build host/src/MacroDeckHost/MacroDeckHost.csproj -c Release -warnaserror
 ```
 
-Updates then arrive with `sudo apt upgrade`. Use `Suites: beta` to receive prereleases as well. The
-stable suite carries packages from the first stable Macro Deck 3 release on.
+## License & Attribution
 
-## What makes Macro Deck different
-
-### Flexible by design
-
-Create multiple profiles, organize them using folders and build your control surfaces from interactive widgets. Widgets can be simple action buttons or richer controls and displays such as sliders, media players, weather information and more.
-
-Automate workflows and control supported applications, services and devices through built-in integrations, or extend Macro Deck with plugins using the public plugin SDK and protocol.
-
-### Web-based architecture
-
-Macro Deck is built around a web-based architecture. Configure and control your setup from any modern browser on your network, including browser-based game overlays.
-
-The web client can be used directly as a macro pad without installing a native companion app. With HTTPS enabled, it can also be installed as a PWA, providing an alternative for devices where a native companion app is not available.
-
-Native companion apps and compatible hardware can connect to the same Macro Deck host.
-
-### Companion app
-
-The Macro Deck companion app is optional. It is a native alternative to the web client that offers better performance and additional features.
-
-The companion app is available for a one-time license fee. Buying it directly supports the ongoing development of Macro Deck.
-
-| Platform | Download |
-| --- | --- |
-| Android | [Get it on Google Play](https://play.google.com/store/apps/details?id=app.macrodeck.companion) |
-| iOS | [Download on the App Store](https://apps.apple.com/app/id6810664560) |
-
-### Security-first plugin ecosystem
-
-Content distributed through the official Macro Deck Store is reviewed before publication. Plugins, icon packs, templates and other submitted content are checked for potentially harmful behavior, unexpected data access and other security risks before they are accepted.
-
-Approved packages are hosted by Macro Deck infrastructure and cryptographically signed by the Store. Macro Deck verifies this signature during installation and clearly warns when a plugin or other package does not originate from the trusted Store distribution path.
-
-Because the Store distributes the reviewed package itself rather than relying on a developer-controlled download, an approved package cannot be silently replaced or modified by its developer without going through the Store process again.
-
-Manual installation and development of third-party plugins remain possible, but packages outside the trusted Store distribution path are clearly distinguishable from Store-signed packages.
-
-## Developing for Macro Deck
-
-[![NuGet](https://img.shields.io/nuget/v/MacroDeck.Sdk?label=MacroDeck.Sdk&logo=nuget)](https://www.nuget.org/packages/MacroDeck.Sdk)
-
-Macro Deck provides a public plugin SDK, tooling and documentation for building plugins and integrations.
-
-- [Developer documentation](https://docs.macro-deck.app/)
-- [Plugin template](https://github.com/Macro-Deck-App/Macro-Deck-Plugin-Template)
-- [Agent skills for coding agents](https://github.com/Macro-Deck-App/Macro-Deck-Skills)
-- [Engineering documentation](engineering/README.md)
-- [Development setup](engineering/development/setup.md)
-
-## Contributing and community
-
-Contributions and feedback are welcome. Please read the [contribution guidelines](CONTRIBUTING.md) before submitting changes.
-
-- [GitHub issues](https://github.com/Macro-Deck-App/Macro-Deck/issues)
-- [Discord community](https://discord.macro-deck.app/)
-- [Macro Deck website](https://macro-deck.app/)
-
-## License
-
-Macro Deck is open-source software licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for additional legal notices and [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES) for the third-party components Macro Deck includes and their licenses.
-
-## Trademarks and branding
-
-The Macro Deck name, logo and branding assets are not covered by the Apache License 2.0. They are licensed
-exclusively to the Macro Deck project. Forks and other derived products must use their own name and branding
-and replace the logo, icons and other branding assets. See [NOTICE](NOTICE).
-
-## Special thanks
-
-JetBrains provides licenses used for Macro Deck development.
+DeckLink is licensed under the **Apache License 2.0** (see [LICENSE](LICENSE), [NOTICE](NOTICE), and [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES)).
+DeckLink is built upon the open-source **Macro Deck 3** architecture and remains 100% protocol- and SDK-compatible with its plugin ecosystem.

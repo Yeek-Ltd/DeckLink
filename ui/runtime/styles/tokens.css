@@ -16,14 +16,14 @@
    */
   color-scheme: dark;
 
-  --color-bg-primary:    #121212;
-  --color-bg-secondary:  #1a1a1a;
-  --color-bg-tertiary:   #242424;
-  --color-bg-elevated:   #2a2a2a;
-  --color-bg-hover:      rgba(255, 255, 255, 0.05);
+  --color-bg-primary:    #111318;
+  --color-bg-secondary:  #161820;
+  --color-bg-tertiary:   #1d202a;
+  --color-bg-elevated:   #252936;
+  --color-bg-hover:      rgba(42, 99, 235, 0.12);
 
-  --color-border:        #333333;
-  --color-border-light:  #404040;
+  --color-border:        #2d3140;
+  --color-border-light:  #3b4054;
   /*
    * Slightly dimmed accent outline marking a selected row. Derived from
    * --color-accent via color-mix so it follows the runtime accent. Resting
@@ -43,10 +43,11 @@
   --color-text-secondary: #a0a0a0;
   --color-text-muted:     #666666;
 
-  /* User-selectable accent (default #2196F3). Overridden at runtime by ThemeService. */
-  --color-accent:        #2196f3;
-  --color-accent-hover:  #1565c0;
-  --color-accent-muted:  rgba(33, 150, 243, 0.15);
+  /* User-selectable accent (default #2A63EB). Overridden at runtime by ThemeService. */
+  --color-accent:        #2a63eb;
+  --color-accent-hover:  #1e4ec7;
+  --color-accent-muted:  rgba(42, 99, 235, 0.18);
+  --color-accent-secondary: #6e31f4;
 
   /*
    * Foreground on accent/danger/success/warning fills. Accent colors are strong

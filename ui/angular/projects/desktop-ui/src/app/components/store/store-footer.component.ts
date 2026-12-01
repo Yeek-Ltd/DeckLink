@@ -4,9 +4,9 @@ import { ExternalLinkService } from '../../services/external-link.service';
 import { StoreGuidelinesModalComponent } from './store-guidelines-modal.component';
 
 export const STORE_FOOTER_LINKS = {
-  creatorPortal: 'https://creators.macro-deck.app',
-  imprint: 'https://macro-deck.app/imprint',
-  privacy: 'https://macro-deck.app/privacy/platform',
+  creatorPortal: 'https://github.com/Yeek-Ltd/DeckLink-Store-Registry',
+  imprint: 'https://github.com/Yeek-Ltd',
+  privacy: 'https://github.com/Yeek-Ltd/DeckLink/blob/main/SECURITY.md',
 } as const;
 
 @Component({

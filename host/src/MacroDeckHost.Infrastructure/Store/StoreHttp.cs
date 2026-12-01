@@ -51,14 +51,28 @@ internal static class StoreHttp
 		return uri.IsAbsoluteUri && string.Equals(uri.Scheme, Uri.UriSchemeHttps, StringComparison.Ordinal);
 	}
 
+	public static bool IsAllowedUrl(Uri uri, bool allowLocalHttp)
+	{
+		if (IsHttps(uri))
+		{
+			return true;
+		}
+
+		return allowLocalHttp
+			&& uri.IsAbsoluteUri
+			&& string.Equals(uri.Scheme, Uri.UriSchemeHttp, StringComparison.Ordinal)
+			&& uri.IsLoopback;
+	}
+
 	public static async Task<StoreFetch> Fetch(
 		HttpClient client,
 		Uri url,
 		long maxBytes,
 		long? expectedSize,
-		CancellationToken cancellationToken)
+		CancellationToken cancellationToken,
+		bool allowLocalHttp = false)
 	{
-		if (!IsHttps(url))
+		if (!IsAllowedUrl(url, allowLocalHttp))
 		{
 			return StoreFetch.Fail($"'{url}' is not an https URL.");
 		}

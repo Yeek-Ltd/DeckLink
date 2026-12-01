@@ -8,4 +8,8 @@ public sealed record PluginTrustOptions
 	/// <see langword="null" /> (the default) anchors to the pinned Macro Deck root key. Tests anchor to a
 	/// throwaway root instead so they never depend on - or risk verifying against - the real key.</summary>
 	public ReadOnlyMemory<byte>? RootPublicKeyOverride { get; init; }
+
+	/// <summary>Additional trusted Ed25519 root public keys tried if the primary root does not match,
+	/// allowing DeckLink-signed plugins alongside upstream Store plugins.</summary>
+	public IReadOnlyList<ReadOnlyMemory<byte>> AdditionalRootPublicKeys { get; init; } = [];
 }

@@ -39,7 +39,9 @@ AllowSkipFiles off
 ; would end up hunting the Development host, which never exists (the issue #131 regression). By
 ; the time a macro body expands, the template's own !define is in scope.
 !macro MacroDeckSelectHostBinary
-	!if "${PRODUCTNAME}" == "Macro Deck"
+	!if "${PRODUCTNAME}" == "DeckLink"
+		!define MACRODECK_HOST_BINARY "MacroDeckHost.exe"
+	!else if "${PRODUCTNAME}" == "Macro Deck"
 		!define MACRODECK_HOST_BINARY "MacroDeckHost.exe"
 	!else
 		!define MACRODECK_HOST_BINARY "MacroDeckHostDevelopment.exe"
