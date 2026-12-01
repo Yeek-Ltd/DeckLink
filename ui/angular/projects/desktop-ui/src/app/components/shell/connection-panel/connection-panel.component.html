@@ -80,6 +80,17 @@
             {{ appStrings.Shell.ConnectionPanel.SelfSignedHint | translate }}
           </p>
         }
+
+        <div class="cp-failsafe-card">
+          <span class="cp-label">Older Tablet / iPad / iPhone (No App Required)</span>
+          <p class="cp-failsafe-text">
+            Can't install the APK or using iOS? Open the unlocked <code>http://</code> address above in your browser and enter the 6-digit pairing code.
+          </p>
+          <ul class="cp-failsafe-list">
+            <li><strong>Old iPad / iPhone (Safari):</strong> Tap <strong>Share</strong> &rarr; <strong>Add to Home Screen</strong> for a fullscreen app with the DeckLink icon.</li>
+            <li><strong>Old Android tablet (Chrome):</strong> Tap the <strong>&vellip; menu</strong> &rarr; <strong>Add to Home screen</strong>.</li>
+          </ul>
+        </div>
       }
     } @else {
       <div class="cp-placeholder">{{ appStrings.Shell.ConnectionPanel.Unavailable | translate }}</div>
